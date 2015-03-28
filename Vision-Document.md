@@ -2,6 +2,13 @@
 
 # Membros do Projeto
 
+|     **Nome**     |   **Função Principal**   |       **Contato**          |
+|------------------|:------------------------:|:--------------------------:|
+|   André Guedes   | Desenvolvimento / Gestão | andrebsguedes@gmail.com    |
+| Augusto Modesto  | Desenvolvimento / Gestão | augusto.modestoo@gmail.com |
+| Jonathan Moraes  | Desenvolvimento / Gestão | arkye@hotmail.com.br       |
+| Matheus Ferraz   | Desenvolvimento / Gestão | matheus.herlan@gmail.com   |
+
 # Histórico de Revisão
 
 # Introdução
@@ -62,9 +69,10 @@ A ausência do cadastro positivo impossibilita que as instituições financeiras
 
 Dessa forma, surge o EqLibra - Sistema de Gerenciamento Financeiro, com o intuito de fornecer praticidade e auxílio na administração das finanças pessoais. Tendo em vista os problemas citados anteriormente, o sistema também incluirá dicas de educação financeira.
 
+## Quadro Resumo da Descrição do Problema
+
 
  
-
 
 
 
