@@ -1,1 +1,0 @@
-Modesto Team {T1}
