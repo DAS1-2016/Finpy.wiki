@@ -1,5 +1,7 @@
 > _We write the management artifacts in brazilian portuguese language. If you want a feedback about this artifact, feel free to ask! We'll take an effort to bring an abstract to you ;)_
 
+#EqLibra - Sistema de Gerenciamento Financeiro
+
 # Membros do Projeto
 
 |     **Nome**     |   **Função Principal**   |       **Contato**          |
@@ -8,8 +10,6 @@
 | Augusto Modesto  | Desenvolvimento / Gestão | augusto.modestoo@gmail.com |
 | Jonathan Moraes  | Desenvolvimento / Gestão | arkye@hotmail.com.br       |
 | Matheus Ferraz   | Desenvolvimento / Gestão | matheus.herlan@gmail.com   |
-
-# Histórico de Revisão
 
 # Introdução
 
@@ -69,11 +69,133 @@ A ausência do cadastro positivo impossibilita que as instituições financeiras
 
 Dessa forma, surge o EqLibra - Sistema de Gerenciamento Financeiro, com o intuito de fornecer praticidade e auxílio na administração das finanças pessoais. Tendo em vista os problemas citados anteriormente, o sistema também incluirá dicas de educação financeira.
 
-## Quadro Resumo da Descrição do Problema
+## Resumo da Descrição do Problema
+
+**O Problema:** Deficiência na educação financeira da população brasileira.
+
+**Afeta:** Instituições Financeiras, Poder Público, Agentes de Créditos e a própria população brasileira.
+
+**O impacto desse problema é:** Aumento de endividamento e inadimplência por parte da população. Sem controle efetivo de orçamentos, pessoas assumem volumes de compromissos que não podem arcar.
+
+**Uma solução ideal permitiria:** Controle das entradas e saídas de capital no fluxo de caixa pessoal. Adicionalmente, forneceria dicas de educação financeira e possibilitaria simulações de investimentos para contemplação de metas pessoais.
+
+## Sentença de Posição do Produto
+
+**Para:** População brasileira em geral.
+
+**Que:** Em grande parte, não possui acesso à ferramentas de auxílio de controle de finanças pessoais.
+
+**O produto:** Caracteriza-se como um Web Site.
+
+**Que:** Fornecerá além de um simples controle de fluxo de caixa, dicas financeiras e simulações de metas pessoais (investimentos).
+
+**Diferente:** De grande parte do sistemas de apoio às finanças pessoais, no âmbito mais simples. Desconsidera-se gerenciadores financeiros oferecidos por instituições bancárias através do internet banking, pois são ferramentas robustas mas em todos possuem acesso.
+
+**Nosso Produto:** Fornecerá diretrizes de educação financeira e auxiliará em formação de planos para acúmulos de capital. Adicionalmente, possibilitará geração de gráficos para acompanhamento de históricos.
+
+# Partes Envolvidas
+
+## Resumo dos Envolvidos
+
+* **Primeiro envolvido**
+
+   **Nome:** Disciplina Desenho de Software.
+
+   **Descrição:** O docente responsável pela disciplina requer a implementação da ementa da mesma em forma de projeto de software.
+
+   **Responsabilidades:** Monitorar o andamento do projeto e orientar o time de desenvolvimento em diversos aspectos que envolvem codificação e documentação que culminam no produto final (o software).
+
+* **Segundo envolvido**
+
+   **Nome:** Especialistas no contexto de finanças.
+
+   **Descrição:** Docentes da disciplina Engenharia Econômica do Campus UNB/Gama.
+
+   **Responsabilidades:** Orientação quanto aos aspectos específicos do contexto de finanças.
+
+* **Terceiro envolvido**
+
+   **Nome:** Membros do Projeto - alunos de graduação do curso de Engenharia de Software.
+
+   **Descrição:** Alunos da disciplina Desenho de Software que buscam a obtenção do corrente componente curricular por meio do desenvolvimento da solução de software.
+
+   **Responsabilidades:** Aplicar conceitos adquiridos na disciplina Desenho de Software de forma a sanar problemas reais.
+
+## Resumo dos Usuários
+
+* **Primeiro usuário potencial**
+
+   **Nome:** Membros do Projeto - alunos de graduação do curso de Engenharia de Software .
+
+   **Descrição e Interesse:** Visão holística do produto gerado. Olhar o software e criticar seu desempenho, qualidade, nicho e outros correlatos.
+
+* **Segundo usuário potencial**
+
+   **Nome:** População Brasileira.
+
+   **Descrição e Interesse:** Conjunto de pessoas que utilizarão o software com o objetivo de melhorar a organização das finanças pessoais.
+
+## Principais Necessidades dos Usuários e dos Envolvidos
+
+A organização das finanças pessoais, em muitas ocasiões, caracteriza-se como uma atividade de alto nível de dificuldade pelo simples fato de grande parte das pessoas não terem acesso à educação financeira efetiva. Associado à esse aspecto, algumas soluções de software já existentes no contexto de finanças não possuem fácil acesso ou, em certos casos, não incluem funcionalidades de simulação de investimentos ou até mesmo, dicas financeiras.
+
+A partir dessa problemática, entra a oportunidade de desenvolver uma solução de software, pois assim, é possível resolver um problema real e aplicar técnicas sistemáticas de desenvolvimento de software.
+
+# Descrição da Solução
+
+## Perspectiva do Produto
+
+Como citado nas seções anteriores, com o EqLibra, espera-se fornecer apoio a qualquer pessoa na administração das finanças pessoais. O controle financeiro, de maneira geral, não inclui somente lançamentos de receitas e despesas. É necessário ter indicadores mais consistentes para tomadas de decisões. Nesse sentido, a solução possibilitará geração de gráficos para acompanhamento bem como simulações de acúmulo de capitais e, adicionalmente, dicas de educação financeira.
+
+## Resumo dos Recursos
+
+* **Primeiro recurso**
+
+   **Benefício para o usuário:** Visualização precisa das receitas e despesas.
+
+   **Recursos do Sistema:** Lançamento de receitas e despesas por categoria, possibilitando geração de gráficos para acompanhamento em uma categoria específica.
+
+* **Segundo recurso**
+
+   **Benefício para o usuário:** Assimilação de conceitos de educação financeira.
+
+   **Recursos do Sistema:** Fornecimento de dicas de educação financeira no âmbito pessoal.
+
+* **Terceiro recurso**
+
+   **Benefício para o usuário:** Planejamento futuro de aquisição de bens.
+
+   **Recursos do Sistema:** Simulação de acúmulo de capitais para realização de metas pessoais de vida.
+
+# Restrições do Projeto
+
+O software EqLibra - Sistema de Gerenciamento Financeiro não será desenvolvido com aplicabilidade para dispositivos móveis. Dessa maneira, poderá ser contemplada variação do tempo de execução de atividades de device para device.
+
+# Intervalos de Qualidade
+
+Primeiramente, é importante ressaltar que o produto software que será produzido terá garantia baseada nos testes que serão aplicados. Foi definida uma cobertura mínima de 90% (noventa por cento) de testes sobre o código do software.
+
+Além disso, quanto aos quesitos de robustez e desempenho e por se tratar de uma aplicação web, vários fatores devem ser levados em consideração. É importante considerar o conceito de COWs (Clusters of Workstations). Estes consistem em estações de trabalho padrão conectados por redes. Dessa forma, são amplamente utilizados como servidor web de Internet.
+
+Quando a aplicação estiver hospedada, pode ocorrer uma série de requisições simultâneas para suas páginas. Assim, um bom servidor será um fator importante para um bom desempenho e robustez da aplicação.
+
+O software, por outro lado, será desenvolvido com base em boas práticas de projeto de implementação.
+
+# Protótipos
+
+Os protótipos são pequenas referências do produto final, isto é, consiste em algumas páginas desenvolvidas em ferramentas específicas no qual podem fornecer uma ideia do Web Site a ser criado.
+
+É válido ressaltar que o protótipo se constitui de informações prévias, portanto, poderão ocorrer mudanças ao longo do desenvolvimento.
+
+
+
+
+
+
+
 
 
  
-
 
 
 
