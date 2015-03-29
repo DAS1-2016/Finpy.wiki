@@ -15,7 +15,7 @@
 
 ## Finalidade
 
-Este documento apresenta as principais características do EqLibra - Sistema de Gerenciamento Financeiro, desenvolvido por alunos da disciplina de Desenho de Software UnB-FGA, Gama/DF. O documento se concentra nos recursos necessários aos envolvidos e aos usuários alvo, e na definição dos motivos que levam às suas necessidades. O detalhamento do funcionamento do sistema e de como ele responde às necessidades das partes envolvidas é feito através dos casos de uso e de especificações suplementares.
+<p style='text-align: justify;'>Este documento apresenta as principais características do EqLibra - Sistema de Gerenciamento Financeiro, desenvolvido por alunos da disciplina de Desenho de Software UnB-FGA, Gama/DF. O documento se concentra nos recursos necessários aos envolvidos e aos usuários alvo, e na definição dos motivos que levam às suas necessidades. O detalhamento do funcionamento do sistema e de como ele responde às necessidades das partes envolvidas é feito através dos casos de uso e de especificações suplementares.</p>
 
 ## Escopo
 
@@ -196,7 +196,6 @@ Os protótipos são pequenas referências do produto final, isto é, consiste em
 
 
  
-
 
 
 
