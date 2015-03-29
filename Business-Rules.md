@@ -4,7 +4,5 @@
 
 # Regras de Negócio
 
-## RN01. Detalhamento de Impostos sobre despesas
-
-**Descrição:** 
+## RN01. Validação dos campos de cadastro de usuário
 
