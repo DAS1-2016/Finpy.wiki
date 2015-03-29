@@ -4,7 +4,7 @@
 
 ## Finalidade
 
-Este Plano de Iteração descreve os planos detalhados para a primeira iteração do projeto, única da fase de Concepção. Durante essa iteração, os requisitos do sistema serão definidos e os planejamentos iniciais de execução do projeto serão desenvolvidos. Além disso, por trabalharmos no contexto do AUP, desenvolveremos também a primeira _build_ do sistema.
+Este Plano de Iteração descreve os planos detalhados para a primeira iteração do projeto, única da fase de Concepção. Durante essa iteração, os requisitos do sistema serão definidos e os planejamentos iniciais de execução do projeto serão desenvolvidos. Além disso, por trabalharmos no contexto do [AUP](Glossary#aup), desenvolveremos também a primeira _build_ do sistema.
 
 ## Escopo
 
