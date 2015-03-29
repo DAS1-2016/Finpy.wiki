@@ -4,12 +4,12 @@
 
 # Membros do Projeto
 
-|     **Nome**     |   **Função Principal**   |       **Contato**          |
-|------------------|:------------------------:|:--------------------------:|
-|   André Guedes   | Desenvolvimento / Gestão | andrebsguedes@gmail.com    |
-| Augusto Modesto  | Desenvolvimento / Gestão | augusto.modestoo@gmail.com |
-| Jonathan Moraes  | Desenvolvimento / Gestão | arkye@hotmail.com.br       |
-| Matheus Ferraz   | Desenvolvimento / Gestão | matheus.herlan@gmail.com   |
+|     **Nome**     |   **GitHub**                                       |       **Contato**          |
+|------------------|:--------------------------------------------------:|:--------------------------:|
+|   André Guedes   | [@Kavospus](https://github.com/Kavospus)           | andrebsguedes@gmail.com    |
+| Augusto Modesto  | [@modestoo](https://github.com/modestoo)           | augusto.modestoo@gmail.com |
+| Jonathan Moraes  | [@arkye](https://github.com/arkye)                 | arkye@hotmail.com.br       |
+| Matheus Ferraz   | [@MatheusFerraz](https://github.com/MatheusFerraz) | matheus.herlan@gmail.com   |
 
 # Introdução
 
