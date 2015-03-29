@@ -81,9 +81,13 @@ Neste fluxo alternativo o sistema irá alterar a senha cadastrada pelo usuário.
 1.	O usuário pressiona a aba “Alterar Senha”;
 2.	O sistema abre a página para alterar senha;
 3.	O usuário informa os seguintes dados:
+
       I.	Senha Atual: Senha atualmente cadastrada;
+
      II.	Nova Senha: Nova senha que o usuário deseja cadastrar;
+
     III.	Confirmação de Senha: Repetição da nova senha informada;
+
 4.	O usuário aperta o botão “Cadastrar”; [FA02]
 5.	O sistema verifica se as informações digitadas estão correspondentes; [FE03]
 6.	O sistema apresenta a mensagem “Informações Salvas com Sucesso!”;
@@ -124,6 +128,7 @@ _RE01. O usuário não pode alterar seu nome de usuário_
 O campo “Nome do Usuário” deve aparecer na tela de dados pessoas, mas não deve ser passível de alterações em hipótese alguma.
 
 _RE02. Campos que podem ser alterados pelo usuário_
+
 [Inserir TABELA]
 
 **Condições:**
