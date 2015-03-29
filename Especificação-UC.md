@@ -63,7 +63,9 @@ Sem extensões.
 
 **Fluxo Principal:**
 Este caso de uso é iniciado quando o Usuário entra na página web do NOMEDOSISTEMA após estar logado.
-1.	O usuário pressiona o botão do menu principal “Dados Pessoais”; 
+
+1.	O usuário pressiona o botão do menu principal “Dados Pessoais”;
+
 2.	O sistema abre a página contendo as informações pessoais já cadastradas pelo usuário; [FE01]
 3.	O usuário adiciona novas informações e/ou altera as informações já cadastradas no sistema; [FA01] [RE01] [RE02]
 4.	O usuário pressiona o botão “Salvar”; [FA02]
