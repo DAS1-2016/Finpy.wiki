@@ -3,3 +3,8 @@
 # EqLibra - Sistema de Gerenciamento Financeiro
 
 # Regras de Negócio
+
+## RN01. Detalhamento de Impostos sobre despesas
+
+**Descrição:** 
+
