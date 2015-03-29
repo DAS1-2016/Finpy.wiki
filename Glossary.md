@@ -28,7 +28,7 @@ Atualmente, não consta referências utilizadas no contexto deste artefato
 
 ![AUP](http://www.ambysoft.com/artwork/logoAgileUP.gif)
 
-> **Descrição**: Uma versão simplificada do [Rational Unified Process](Glossary#rup). Descreve uma simples e amigável abordagem para desenvolvimento de aplicações de software utilizando de técnicas ágeis e conceitos que ainda permanecem verdadeiros do RUP. Descontinuado em 2006.
+> **Descrição**: Uma versão simplificada do [Rational Unified Process](Glossary#rup). Descreve uma simples e amigável abordagem para desenvolvimento de aplicações de software utilizando de técnicas ágeis e conceitos que ainda permanecem verdadeiros do [Rational Unified Process](Glossary#rup). Descontinuado em 2006.
 
 > **Referência**: http://www.ambysoft.com/unifiedprocess/agileUP.html
 
@@ -46,17 +46,18 @@ Atualmente, não consta referências utilizadas no contexto deste artefato
 
 ![UnB](http://www.unb.br/img/logo-unb.jpg)
 
-> **Descrição**: Principal e única universidade pública federal de Brasília, possui hoje quatro campus localizados em cidades satélites distintas do Distrito Federal, incluindo o [Campus do Gama](Glossary#fga), e contempla mais de quarenta cursos de graduação.
+> **Descrição**: Principal e única universidade pública federal de Brasília, possui hoje quatro campus localizados em cidades satélites distintas do Distrito Federal, incluindo o [campus do Gama](Glossary#fga), e contempla mais de quarenta cursos de graduação.
 
 > **Referência**: http://www.unb.br/estude_na_unb
 
 ### RUP
 **R**ational **U**nified **P**rocess (Processo Unificado Rational)
-[IBM](Glossary#ibm) **R**ational **U**nified **P**rocess (Proceso Unificado IBM Rational)
+
+IBM **R**ational **U**nified **P**rocess (Proceso Unificado IBM Rational)
 
 ![RUP](http://2.bp.blogspot.com/-_77AzcQJIt8/TmjG3ZGyIqI/AAAAAAAAAAg/DiZVaGXn9nQ/s300/rup_logo.jpg)
 
-> **Descrição**: Processo proprietário de Engenharia de software criado pela Rational Software Corporation, adquirida pela IBM, ganhando um novo nome IRUP que agora é uma abreviação de IBM Rational Unified Process e tornando-se uma vertente na área de Software, fornecendo técnicas a serem seguidas pelos membros da equipe de desenvolvimento de software com o objetivo de aumentar a sua produtividade no processo de desenvolvimento.
+> **Descrição**: Processo proprietário de Engenharia de software criado pela Rational Software Corporation, adquirida pela [IBM](Glossary#ibm), ganhando um novo nome IRUP que agora é uma abreviação de [IBM](Glossary#ibm) Rational Unified Process e tornando-se uma vertente na área de _software_, fornecendo técnicas a serem seguidas pelos membros da equipe de desenvolvimento de _software_ com o objetivo de aumentar a sua produtividade no processo de desenvolvimento.
 
 > **Referência**: http://pt.wikipedia.org/wiki/IBM_Rational_Unified_Process
 
