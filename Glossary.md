@@ -26,19 +26,39 @@ Atualmente, não consta referências utilizadas no contexto deste artefato
 ### AUP
 **A**gile **U**nified **P**rocess (Processo Unificado Ágil)
 
-![X](http://www.ambysoft.com/artwork/logoAgileUP.gif)
+![AUP](http://www.ambysoft.com/artwork/logoAgileUP.gif)
 
-> **Descrição**: Uma versão simplificada do [Rational Unified Process](Glossary#RUP). Descreve uma simples e amigável abordagem para desenvolvimento de aplicações de software utilizando de técnicas ágeis e conceitos que ainda permanecem verdadeiros do RUP.
+> **Descrição**: Uma versão simplificada do [Rational Unified Process](Glossary#rup). Descreve uma simples e amigável abordagem para desenvolvimento de aplicações de software utilizando de técnicas ágeis e conceitos que ainda permanecem verdadeiros do RUP. Descontinuado em 2006.
 
 > **Referência**: http://www.ambysoft.com/unifiedprocess/agileUP.html
 
-### RUP
-XXX
+### FGA
+**F**aculdade UnB **Ga**ma
 
-### TODO
-* **FGA**: Faculdade UnB Gama
-* **UnB**: Universidade de Brasília
-* **RUP**: Rational _Unified Process_, ou Processo Unificado Rational
+![FGA](http://fga.unb.br/designs/themes/unb-gama/images/logo.png)
+
+> **Descrição**: Campus da [Universidade de Brasília](Glossary#unb) que contempla cinco graduações da área de engenharia, incluindo a Engenharia de _Software_. Sua localização é na cidade satélite Gama do Distrito Federal, no Brasil.
+
+> **Referência**: http://fga.unb.br/guia-fga/sobre
+
+### UnB
+**Un**iversidade de **B**rasília
+
+![UnB](http://www.unb.br/img/logo-unb.jpg)
+
+> **Descrição**: Principal e única universidade pública federal de Brasília, possui hoje quatro campus localizados em cidades satélites distintas do Distrito Federal, incluindo o [Campus do Gama](Glossary#fga), e contempla mais de quarenta cursos de graduação.
+
+> **Referência**: http://www.unb.br/estude_na_unb
+
+### RUP
+**R**ational **U**nified **P**rocess (Processo Unificado Rational)
+[IBM](Glossary#ibm) **R**ational **U**nified **P**rocess (Proceso Unificado IBM Rational)
+
+![RUP](http://2.bp.blogspot.com/-_77AzcQJIt8/TmjG3ZGyIqI/AAAAAAAAAAg/DiZVaGXn9nQ/s300/rup_logo.jpg)
+
+> **Descrição**: Processo proprietário de Engenharia de software criado pela Rational Software Corporation, adquirida pela IBM, ganhando um novo nome IRUP que agora é uma abreviação de IBM Rational Unified Process e tornando-se uma vertente na área de Software, fornecendo técnicas a serem seguidas pelos membros da equipe de desenvolvimento de software com o objetivo de aumentar a sua produtividade no processo de desenvolvimento.
+
+> **Referência**: http://pt.wikipedia.org/wiki/IBM_Rational_Unified_Process
 
 ## Definições do Contexto de Programação
 
