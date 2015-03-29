@@ -20,11 +20,11 @@ Este caso de uso é iniciado quando o Usuário entra na página web do NOMEDOSIS
  
 **Fluxo Exceção:**
 
-__FE01. O usuário não preencheu o campo “Nome do Usuário”
+_FE01. O usuário não preencheu o campo “Nome do Usuário”_
 No passo 3 do fluxo principal, o sistema verifica que o campo “Nome do Usuário” não foi preenchido e exibe uma mensagem informando o fato ao usuário. O sistema retoma ao passo 1.
 
-FE02. O usuário não preencheu o campo “Senha”
+_FE02. O usuário não preencheu o campo “Senha”_
 No passo 3 do fluxo principal, o sistema verifica que o campo “Senha” não foi preenchido e exibe uma mensagem informando o fato ao usuário. O sistema retoma ao passo 1.
 
-FE03. O sistema verifica que os dados informados pelo usuário não correspondem ao cadastrado
+_FE03. O sistema verifica que os dados informados pelo usuário não correspondem ao cadastrado_
 No passo 4 do fluxo principal, o sistema verifica que um dos campos preenchidos não correspondem às informações cadastradas no sistema e exibe uma mensagem informando o fato ao usuário. O sistema retoma ao passo 1.
