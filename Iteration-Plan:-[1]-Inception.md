@@ -29,7 +29,22 @@ A **Iteração: Concepção** desenvolverá os requisitos do produto, estabelece
 
 A tabela a seguir ilustra as tarefas com as respectivas datas de início e término planejadas
 
-> TODO
+| Início | Término | Atividade | Responsável |
+|:------:|:-------:|:----------------------------------------------------------------------------------:|:------------------:|
+| 18/03 | 18/03 | Reunião inicial para escolha do tema | Todos |
+| 19/03 | 19/03 | Entrevista com _stakeholders_ do primeiro tema de interesse | Jonathan & Matheus |
+| 20/03 | 20/03 | Reunião de validação do tema com o cliente | Todos |
+| 20/03 | 20/03 | Reunião de distribuição de atividades | Augusto |
+| 22/03 | 24/03 | Construção das Regras de Negócio do Projeto | Jonathan |
+| 23/03 | 25/03 | Construção do Documento de Visão | Matheus |
+| 22/03 | 24/03 | Construção do Plano de Iteração | Jonathan & Augusto |
+| 25/03 | 27/03 | Construção do Diagrama de Casos de Uso | Augusto |
+| 26/03 | 26/03 | Reunião para priorização dos casos de usos à serem entregues na primeira _release_ | Todos |
+| 26/03 | 28/03 | Especificação dos casos de usos priorizados | Augusto |
+| 22/03 | 28/03 | Criação e instanciação do repositório Git | André |
+| 22/03 | 29/03 | Construção do Glossário | Jonathan & Augusto |
+| 29/03 | 29/03 | Reunião para finalização da iteração | Todos |
+| 30/03 | 30/03 | Apresentação para o cliente | Todos |
 
 Os seguintes produtos liberados ou artefatos serão gerados e revisados durante a **Iteração: Concepção**:
 
