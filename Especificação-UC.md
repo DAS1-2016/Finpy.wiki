@@ -8,6 +8,7 @@
 **Ator Principal:** Usuário Cadastrado
 
 **Fluxo Principal:**
+
 Este caso de uso é iniciado quando o Usuário entra na página web do NOMEDOSISTEMA.
 
 1.	O usuário informa ao campo “Nome do Usuário” seu nome de usuário cadastrado; 
@@ -31,3 +32,23 @@ No passo 3 do fluxo principal, o sistema verifica que o campo “Senha” não f
 _FE03. O sistema verifica que os dados informados pelo usuário não correspondem ao cadastrado_
 
 No passo 4 do fluxo principal, o sistema verifica que um dos campos preenchidos não correspondem às informações cadastradas no sistema e exibe uma mensagem informando o fato ao usuário. O sistema retoma ao passo 1.
+
+**Requisito Especial:**
+
+_RE01. Caracter especial de Exibição_
+O campo senha, ao ser digitado qualquer informação, não deve aparecer o que foi digitado, mas sim “*” no lugar dos caracteres informados.
+
+**Condições:**
+
+_Pré-Condição_
+
+Sem pré-condição relacionado ao caso de uso.
+
+_Pós-Condição_
+
+* Após efetuar o login, o sistema deve guardar a sessão do usuário até que ele pressione o botão “Sair do Sistema” ou feche a navegador / aba.
+* Após efetuar o login, o sistema deve permitir ao usuário cadastrado efetuar todas as demais opções restritas a ele. 
+
+**Ponto de Extensão:**
+
+Sem extensões.
