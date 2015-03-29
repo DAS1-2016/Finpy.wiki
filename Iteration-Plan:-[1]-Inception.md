@@ -8,7 +8,7 @@ Este Plano de Iteração descreve os planos detalhados para a primeira iteraçã
 
 ## Escopo
 
-O **Plano de Iteração: Concepção** aplica-se ao projeto **EqLibra** desenvolvido por alunos de graduação em Engenharia de _Software_ da Universidade de Brasília - FGA como requisito parcial para obtenção curricular da disciplina de Desenho de _Software_.
+O **Plano de Iteração: Concepção** aplica-se ao projeto **EqLibra** desenvolvido por alunos de graduação em Engenharia de _Software_ da [Universidade de Brasília](Glossary#unb) - [FGA](Glossary#fga) como requisito parcial para obtenção curricular da disciplina de Desenho de _Software_.
 
 ## Definições, Acrônimos e Abreviações
 
@@ -16,14 +16,14 @@ Consulte o documento [Glossário](https://github.com/modesto-team/EqLibra/wiki/G
 
 ## Referências
 
-O **Plano de Iteração: Concepção** foi desenvolvido em conformidade com os objetivos definidos no RUP. Tais referências incluem o a biblioteca de informações disponibilizados em _websites_ autorizados pela Rational _Software Corporation_, são eles:
+O **Plano de Iteração: Concepção** foi desenvolvido em conformidade com os objetivos definidos no [RUP](Glossary#rup). Tais referências incluem o a biblioteca de informações disponibilizados em _websites_ autorizados pela Rational _Software Corporation_, são eles:
 
-* Biblioteca RUP da Universidade de Houston - Clear Lake: http://sce.uhcl.edu/helm/rationalunifiedprocess/
-* Biblioteca RUP da WThreex: http://www.wthreex.com/rup/
+* Biblioteca [RUP](Glossary#rup) da Universidade de Houston - Clear Lake: http://sce.uhcl.edu/helm/rationalunifiedprocess/
+* Biblioteca [RUP](Glossary#rup) da WThreex: http://www.wthreex.com/rup/
 
 # Plano
 
-A **Iteração: Concepção** desenvolverá os requisitos do produto, estabelecerá o caso de negócio para o Sistema EqLibra e gerará sua primeira _build_. Os principais casos de uso serão desenvolvidos, assim como o planejamento do projeto de alto nível.
+A **Iteração: Concepção** desenvolverá os requisitos do produto, estabelecerá o caso de negócio para o **EqLibra** e gerará sua primeira _build_. Os principais casos de uso serão desenvolvidos, assim como o planejamento do projeto de alto nível.
 
 ## Tarefas da Iteração
 
