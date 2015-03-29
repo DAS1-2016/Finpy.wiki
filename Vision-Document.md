@@ -187,7 +187,11 @@ Os protótipos são pequenas referências do produto final, isto é, consiste em
 
 É válido ressaltar que o protótipo se constitui de informações prévias, portanto, poderão ocorrer mudanças ao longo do desenvolvimento.
 
+**Imagem 1 - Tela Inicial**
+
 [[images/TelaInicial.png]]
+
+
 
 
 
