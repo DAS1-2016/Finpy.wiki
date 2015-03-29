@@ -1,3 +1,11 @@
+> _We write the management artifacts in brazilian portuguese language. If you want a feedback about this artifact, feel free to ask! We'll take an effort to bring an abstract to you ;)_
+
+#EqLibra - Sistema de Gerenciamento Financeiro
+
+#Diagrama de Casos de Uso
+
+[[images/DCU.jpg]]
+
 # Especificação de Casos de Uso
 
 ## Caso de Uso: UC – 01: Efetuar Login
