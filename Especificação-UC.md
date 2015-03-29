@@ -64,8 +64,7 @@ Sem extensões.
 **Fluxo Principal:**
 Este caso de uso é iniciado quando o Usuário entra na página web do NOMEDOSISTEMA após estar logado.
 
-1.	O usuário pressiona o botão do menu principal “Dados Pessoais”;
-
+1.	O usuário pressiona o botão do menu principal “Dados Pessoais”; 
 2.	O sistema abre a página contendo as informações pessoais já cadastradas pelo usuário; [FE01]
 3.	O usuário adiciona novas informações e/ou altera as informações já cadastradas no sistema; [FA01] [RE01] [RE02]
 4.	O usuário pressiona o botão “Salvar”; [FA02]
@@ -75,14 +74,16 @@ Este caso de uso é iniciado quando o Usuário entra na página web do NOMEDOSIS
 8.	O caso de uso é encerrado.
 
 **Fluxo Alternativo:**
+
 _FA01. O usuário deseja alterar sua senha_
 Neste fluxo alternativo o sistema irá alterar a senha cadastrada pelo usuário.
+
 1.	O usuário pressiona a aba “Alterar Senha”;
 2.	O sistema abre a página para alterar senha;
 3.	O usuário informa os seguintes dados:
-I.	Senha Atual: Senha atualmente cadastrada;
-II.	Nova Senha: Nova senha que o usuário deseja cadastrar;
-III.	Confirmação de Senha: Repetição da nova senha informada;
+      I.	Senha Atual: Senha atualmente cadastrada;
+     II.	Nova Senha: Nova senha que o usuário deseja cadastrar;
+    III.	Confirmação de Senha: Repetição da nova senha informada;
 4.	O usuário aperta o botão “Cadastrar”; [FA02]
 5.	O sistema verifica se as informações digitadas estão correspondentes; [FE03]
 6.	O sistema apresenta a mensagem “Informações Salvas com Sucesso!”;
@@ -90,50 +91,40 @@ III.	Confirmação de Senha: Repetição da nova senha informada;
 
 _FA02. O usuário pressiona o botão Cancelar_
 Neste fluxo alternativo o sistema voltará para a operação anteriormente solicitada.
+
 1.	O usuário pressiona a botão “Cancelar”;
 2.	O sistema exibe a mensagem “Deseja realmente efetuar o cancelamento da operação?”; 
 3.	O usuário pressiona o botão “Sim”; [FE04]
 4.	O sistema retorna para a operação anterior;
 5.	Fim deste Fluxo Alternativo;
 
-
 **Fluxo Exceção:**
 
 _FE01. O sistema não abre a página contendo as informações pessoais do usuário_
+
 No passo 2 do fluxo principal, o sistema verifica que não é possível abrir à página e exibe uma mensagem informando o fato ao usuário. O sistema retoma ao passo 1.
 
 _FE02. O sistema não salva as informações fornecidas pelo usuário_
+
 No passo 5 do fluxo principal, o sistema verifica não é possível salvar as informações fornecidas pelo usuário e exibe a mensagem “Desculpe-nos! Um erro interno não permitiu salvar suas informações. Tente novamente mais tarde. Obrigado!” ao usuário. O sistema retoma ao passo 1.
 
 _FE03. O sistema verifica que as informações fornecidas pelo usuário são inconsistentes_
+
 No passo 5 do fluxo alternativo 01 [FA01], o sistema verifica que um dos campos preenchidos não correspondem às informações cadastradas no sistema e/ou que a senha nova informada não corresponde a sua confirmação de senha digitada e exibe uma mensagem informando o fato ao usuário. O sistema retoma ao passo 2 do mesmo fluxo.
 
 _FE04. O usuário pressiona o botão “Não”_
+
 No passo 3 do fluxo alternativo 02 [FA02], o usuário pressiona o botão “Não”, o sistema cancela a operação e exibe uma mensagem informando o fato ao usuário. O sistema retoma ao passo 4 do fluxo principal.
 
 
 **Requisito Especial:**
 
 _RE01. O usuário não pode alterar seu nome de usuário_
+
 O campo “Nome do Usuário” deve aparecer na tela de dados pessoas, mas não deve ser passível de alterações em hipótese alguma.
 
 _RE02. Campos que podem ser alterados pelo usuário_
-
-Campo	Formato	Exceção no Formato	Espaço Reservado	Alterável
-Nome	Livre	Números e Caracteres Especiais	50 Caracteres	Sim
-Sobrenome	Livre	Números e Caracteres Especiais	150 Caracteres	Sim
-Nome do Usuário	Livre	-	20 Caracteres	Não
-E-mail	xxxx@xxx.xxx(.br)	-	150 Caracteres	Sim
-Senha	Livre	-	12 Caracteres	Sim
-Confirmação de Senha	Livre	-	12 Caracteres	Sim
-CPF	xxx.xxx.xxx-xx	Letras e Caracteres Especiais	11 Caracteres	Sim
-Orgão expedidor	XX	Números e Caracteres Especiais	2 Caracteres
-(Com Opções)	Sim
-RG	Livre	Letras e Caracteres Especiais	15 Caracteres	Sim
-Endereço	Livre	Caracteres Especiais	150 Caracteres	Sim
-Profissão	Livre	Caracteres Especiais	50 Caracteres	Sim
-Organização de Trabalho	Livre	Caracteres Especiais	150 Caracteres	Sim
-
+[Inserir TABELA]
 
 **Condições:**
 
