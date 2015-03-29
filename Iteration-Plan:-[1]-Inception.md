@@ -59,18 +59,13 @@ Os seguintes produtos liberados ou artefatos serão gerados e revisados durante 
 | Organização KanJam no GitHub | Perfil do projeto na plataforma GitHub que armazena os repositórios de código e suas respectivas Wiki. | André |
 | Repositório Finpy | Repositório de código do projeto na plataforma GitHub | André |
 | Kanban | Quadro virtual utilizado para controle de atividades do projeto, voltado para desenvolvimento do produto e código. Mantido na plataforma Waffle | André |
-| Glossário | É uma lista alfabética de termos de um determinado domínio de conhecimento com a definição destes termos |  |
+| Glossário | É uma lista alfabética de termos de um determinado domínio de conhecimento com a definição destes termos | Jonathan |
 
 ## Recursos
 
 ### Equipe
 
-A equipe do projeto pode ser visto a seguir:
-
-* André Guedes (Kavospus)
-* Augusto Modesto (Modestoo)
-* Jonathan Moraes (Arkye)
-* Matheus Ferraz (MatheusFerraz)
+A equipe do projeto pode ser visto no [Documento de Visão](Vision-Document#membros-do-projeto).
 
 ### Finanças
 
@@ -78,7 +73,10 @@ Por ser um projeto de fins acadêmicos, o análise e necessidade de recursos fin
 
 ## Casos de Uso
 
-> TODO
+Foram considerados para essa iteração a implementação dos seguintes [casos de uso](Specification-Use-Cases):
+
+* [UC-01](Specification-Use-Cases#caso-de-uso-uc--01-efetuar-login): Efetuar Login;
+* [UC-02](Specification-Use-Cases#caso-de-uso-uc--02-registrar-dados-pessoais): Registrar Dados Pessoais;
 
 ## Critérios de Avaliação
 
