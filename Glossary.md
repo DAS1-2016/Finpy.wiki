@@ -57,7 +57,7 @@ IBM **R**ational **U**nified **P**rocess (Proceso Unificado IBM Rational)
 
 ![RUP](http://2.bp.blogspot.com/-_77AzcQJIt8/TmjG3ZGyIqI/AAAAAAAAAAg/DiZVaGXn9nQ/s300/rup_logo.jpg)
 
-> **Descrição**: Processo proprietário de Engenharia de software criado pela Rational Software Corporation, adquirida pela [IBM](Glossary#ibm), ganhando um novo nome IRUP que agora é uma abreviação de [IBM](Glossary#ibm) Rational Unified Process e tornando-se uma vertente na área de _software_, fornecendo técnicas a serem seguidas pelos membros da equipe de desenvolvimento de _software_ com o objetivo de aumentar a sua produtividade no processo de desenvolvimento.
+> **Descrição**: Processo proprietário de engenharia de _software_ criado pela Rational Software Corporation, adquirida pela IBM, ganhando um novo nome IRUP que agora é uma abreviação de IBM Rational Unified Process e tornando-se uma vertente na área de _software_, fornecendo técnicas a serem seguidas pelos membros da equipe de desenvolvimento de _software_ com o objetivo de aumentar a sua produtividade no processo de desenvolvimento.
 
 > **Referência**: http://pt.wikipedia.org/wiki/IBM_Rational_Unified_Process
 
