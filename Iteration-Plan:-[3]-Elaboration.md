@@ -42,7 +42,7 @@ A tabela a seguir ilustra as tarefas com as respectivas datas de início e térm
 | 13/04 | 13/04 | Reunião para finalização da entrega | Todos |
 | 13/04 | 13/04 | Apresentação para o cliente | Todos |
 
-Os seguintes produtos liberados ou artefatos serão gerados, mantidos ou revisados durante a **Iteração: Concepção**:
+Os seguintes produtos liberados ou artefatos serão gerados, mantidos ou revisados durante a **Iteração: Elaboração**:
 
 | Nome do Artefato | Descrição do Artefato | Mantenedor |
 |------------------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|------------|
