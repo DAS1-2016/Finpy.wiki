@@ -286,3 +286,216 @@ Não há regras de negócio.
 ### Ponto de Extensão
 
 Sem extensões.
+
+<!---
+---------------------------------------------------------------------------UC-05
+-->
+## UC–05: Registrar Receitas/Despesas
+
+### Descrição
+
+Este caso de uso permite um usuário da aplicação (um usuário já cadastrado no sistema) registrar suas receitas e despesas. Para tanto, é necessário que o usuário esteja _logado_ no sistema.
+
+### Atores
+
+| Tipo           | Nome               |
+|----------------|--------------------|
+| Ator Principal | Usuário Cadastrado |
+
+### Fluxo Principal
+
+Este caso de uso é iniciado quando o Usuário entra na página _web_ do **EqLibra** e pressiona o botão “Registrar R / D”.
+
+| Passo | Descrição | Referências |
+|:--:|:--------------------------------------------------------------------------------------------------:|:-------------:|
+| 1 | O sistema apresenta a tela para cadastro de Receitas e Despesas |  |
+| 2 | O usuário seleciona a aba “Receita” do menu de registro | [FA01] |
+| 3 | O sistema apresenta as informações a serem preenchidas | [RN04] |
+| 4 | O usuário preenche os campos |  |
+| 5 | O sistema verifica o preenchimento dos campos obrigatórios | [FA03] |
+| 6 | O usuário pressiona o botão “Cadastrar Receita” | [FA02] |
+| 7 | O sistema verifica as informações fornecidas |  |
+| 8 | O sistema exibe a mensagem “Receita Cadastrada com Sucesso!” |  |
+| 9 | O sistema retorna a página inicial do registro de R / D |  |
+| 10 | O caso de uso é encerrado |  |
+
+### Fluxos Alternativos
+
+> **FA01 - O usuário pressiona o botão Despesa**
+
+> Neste fluxo alternativo o usuário deseja cadastrar uma Despesa, para tanto, o sistema direciona o usuário para o formulário de registro de despesas.
+
+| Passo | Descrição | Referências |
+|:--:|:--------------------------------------------------------------------------------------------------:|:-------------:|
+| 1 | O usuário pressiona a aba “Despesa” |  |
+| 2 | O sistema apresenta as informações a serem preenchidas | [RN05] |
+| 3 | O usuário preenche os campos |  |
+| 4 | O sistema verifica o preenchimento dos campos obrigatórios | [FA03] |
+| 5 | O usuário pressiona o botão “Cadastrar Despesa” | [FA02] |
+| 6 | O sistema verifica as informações fornecidas |  |
+| 7 | O sistema exibe a mensagem “Despesa Cadastrada com Sucesso!” |  |
+| 8 | O sistema retorna a página inicial do registro de R / D |  |
+| 9 | O caso de uso é encerrado |  |
+
+
+> **FA02 - O usuário pressiona o botão Cancelar**
+
+> Neste fluxo alternativo o sistema voltará para a operação anteriormente solicitada.
+
+| Passo | Descrição | Referências |
+|:--:|:--------------------------------------------------------------------------------------------------:|:-------------:|
+| 1 | O usuário pressiona a botão “Cancelar” |  |
+| 2 | O sistema exibe a mensagem “Deseja realmente efetuar o cancelamento da operação?” |  |
+| 3 | O usuário pressiona o botão “Sim” | [FE02] |
+| 4 | O sistema retorna para a operação anterior |  |
+| 5 | Fim deste Fluxo Alternativo | |
+
+
+> **FA03 - As informações fornecidas são invalidas**
+
+> Neste fluxo alternativo o sistema verifica que as informações fornecidas não são autenticas para o cadastro e então informa ao usuário.
+
+| Passo | Descrição | Referências |
+|:--:|:--------------------------------------------------------------------------------------------------:|:-------------:|
+| 1 | O sistema verifica que uma ou mais das informações fornecidas estão incoerentes |  |
+| 2 | O sistema não efetua o registro |  |
+| 3 | O sistema exibe a mensagem “O(s) campo(s) X preenchido(s) de forma incorreta!” |  |
+| 4 | O usuário retoma o preenchimento dos campos incorretos |  |
+| 5 | Fim deste Fluxo Alternativo | |
+
+### Fluxos de Exceção
+
+| ID | Enunciado | Detalhamento |
+|:----:|:--------------------------------------------------------------------------------------:|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------:|
+| FE01 | No passo 3 do fluxo alternativo 02 [FA02], o usuário pressiona o botão “Não”, o sistema cancela a operação e exibe uma mensagem informando o fato ao usuário. O sistema retoma ao passo 6 do fluxo principal ou 5 do fluxo alternativo 01 [FA01] a depender de onde ocorreu a exceção. |
+
+### Regras de Negócio
+
+| ID | Descrição | Passo do Fluxo Associado |
+|:----:|:---------:|--------------------------|
+| RN04 | Campos a serem preenchidos pelo usuário durante o registro de Receitas | Passo 3 do Fluxo Principal |
+| RN05 | Campos a serem preenchidos pelo usuário durante o registro de Despesas | Passo 2 do [FA01] |
+
+
+### Pré-Condições
+
+* Para iniciar este caso de uso, o usuário deve estar logado no sistema.
+
+### Pós-Condições
+
+* A receita ou despesa cadastrada deve ser exibida na tela inicial ao ser cadastrada.
+
+### Ponto de Extensão
+
+Sem extensões.
+
+<!---
+---------------------------------------------------------------------------UC-06
+-->
+## UC–06: Manter Categorias de Lançamento
+
+<!---
+---------------------------------------------------------------------------UC-07
+-->
+## UC–07: Manter Débitos
+
+<!---
+---------------------------------------------------------------------------UC-08
+-->
+## UC–08: Efetuar Consultas Gerais
+
+### Descrição
+
+Este caso de uso permite ao usuário do sistema (usuário já cadastrado na aplicação) efetuar uma consulta de receitas e despesas cadastradas, contados registrados e débitos a serem pagos. Para tanto, o usuário deve estar _logado_ no sistema.
+
+### Atores
+
+| Tipo           | Nome               |
+|----------------|--------------------|
+| Ator Principal | Usuário Cadastrado |
+
+### Fluxo Principal
+
+Este caso de uso é iniciado quando o Usuário cadastrado entra na página do sistema e pressiona o botão “Consultar”.
+
+| Passo | Descrição | Referências |
+|:--:|:--------------------------------------------------------------------------------------------------:|:-------------:|
+| 1 | O sistema apresenta a tela de consultas |  |
+| 2 | O usuário seleciona uma das seguintes abas: 1. Receitas e Despesas; 2. Contatos; 3. Débitos | [FA01] [FA02] |
+| 3 | O usuário seleciona a aba Receitas e Despesas |  |
+| 4 | O sistema exibe as informações necessárias para efetuar a consulta | [RN07] |
+| 5 | O usuário informa os dados solicitados |  |
+| 6 | O usuário pressiona o botão “Consultar” | [FA03] |
+| 7 | O sistema valida as informações preenchidas pelo usuário | [FA04] |
+| 8 | O sistema apresenta as informações pesquisadas | [FE02] |
+| 9 | O caso de uso é encerrado |  |
+
+### Fluxos Alternativos
+
+> **FA01 - Contatos**
+
+> Neste fluxo alternativo o usuário poderá efetuar uma consulta em seus contados cadastrados.
+
+| Passo | Descrição | Referências |
+|:--:|:--------------------------------------------------------------------------------------------------:|:-------------:|
+| 1 | O usuário seleciona a aba Contatos |  |
+| 2 | O sistema apresenta as informações a serem preenchidas | [RN05] |
+| 3 | O usuário preenche os campos |  |
+| 4 | O sistema verifica o preenchimento dos campos obrigatórios | [FA03] |
+| 5 | O usuário pressiona o botão “Cadastrar Despesa” | [FA02] |
+| 6 | O sistema verifica as informações fornecidas |  |
+| 7 | O sistema exibe a mensagem “Despesa Cadastrada com Sucesso!” |  |
+| 8 | O sistema retorna a página inicial do registro de R / D |  |
+| 9 | O caso de uso é encerrado |  |
+
+
+> **FA02 - O usuário pressiona o botão Cancelar**
+
+> Neste fluxo alternativo o sistema voltará para a operação anteriormente solicitada.
+
+| Passo | Descrição | Referências |
+|:--:|:--------------------------------------------------------------------------------------------------:|:-------------:|
+| 1 | O usuário pressiona a botão “Cancelar” |  |
+| 2 | O sistema exibe a mensagem “Deseja realmente efetuar o cancelamento da operação?” |  |
+| 3 | O usuário pressiona o botão “Sim” | [FE02] |
+| 4 | O sistema retorna para a operação anterior |  |
+| 5 | Fim deste Fluxo Alternativo | |
+
+
+> **FA03 - As informações fornecidas são invalidas**
+
+> Neste fluxo alternativo o sistema verifica que as informações fornecidas não são autenticas para o cadastro e então informa ao usuário.
+
+| Passo | Descrição | Referências |
+|:--:|:--------------------------------------------------------------------------------------------------:|:-------------:|
+| 1 | O sistema verifica que uma ou mais das informações fornecidas estão incoerentes |  |
+| 2 | O sistema não efetua o registro |  |
+| 3 | O sistema exibe a mensagem “O(s) campo(s) X preenchido(s) de forma incorreta!” |  |
+| 4 | O usuário retoma o preenchimento dos campos incorretos |  |
+| 5 | Fim deste Fluxo Alternativo | |
+
+### Fluxos de Exceção
+
+| ID | Enunciado | Detalhamento |
+|:----:|:--------------------------------------------------------------------------------------:|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------:|
+| FE01 | No passo 3 do fluxo alternativo 02 [FA02], o usuário pressiona o botão “Não”, o sistema cancela a operação e exibe uma mensagem informando o fato ao usuário. O sistema retoma ao passo 6 do fluxo principal ou 5 do fluxo alternativo 01 [FA01] a depender de onde ocorreu a exceção. |
+
+### Regras de Negócio
+
+| ID | Descrição | Passo do Fluxo Associado |
+|:----:|:---------:|--------------------------|
+| RN03 | Campos a serem preenchidos pelo usuário durante o registro de Receitas | Passo 3 do Fluxo Principal |
+| RN04 | Campos a serem preenchidos pelo usuário durante o registro de Despesas | Passo 2 do [FA01] |
+
+
+### Pré-Condições
+
+* Para iniciar este caso de uso, o usuário deve estar logado no sistema.
+
+### Pós-Condições
+
+* A receita ou despesa cadastrada deve ser exibida na tela inicial ao ser cadastrada.
+
+### Ponto de Extensão
+
+Sem extensões.
