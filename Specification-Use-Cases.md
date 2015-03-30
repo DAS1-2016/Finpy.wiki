@@ -34,36 +34,31 @@ Este caso de uso é iniciado quando o Usuário entra na página _web_ do **EqLib
 | 6 | O sistema abre a tela inicial |  |
 | 7 | O caso de uso é encerrado |  |
  
-### Fluxo Exceção:###
+### Fluxos de Exceção
 
-_FE01. O usuário não preencheu o campo “Nome do Usuário”_
+| ID | Enunciado | Detalhamento |
+|:----:|:--------------------------------------------------------------------------------------:|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------:|
+| FE01 | O usuário não preencheu o campo “Nome do Usuário” | No passo 3 do fluxo principal, o sistema verifica que o campo “Nome do Usuário” não foi preenchido e exibe uma mensagem informando o fato ao usuário. O sistema retoma ao passo 1. |
+| FE02 | O usuário não preencheu o campo “Senha” | No passo 3 do fluxo principal, o sistema verifica que o campo “Senha” não foi preenchido e exibe uma mensagem informando o fato ao usuário. O sistema retoma ao passo 1. |
+| FE03 | O sistema verifica que os dados informados pelo usuário não correspondem ao cadastrado | No passo 4 do fluxo principal, o sistema verifica que um dos campos preenchidos não correspondem às informações cadastradas no sistema e exibe uma mensagem informando o fato ao usuário. O sistema retoma ao passo 1. |
 
-No passo 3 do fluxo principal, o sistema verifica que o campo “Nome do Usuário” não foi preenchido e exibe uma mensagem informando o fato ao usuário. O sistema retoma ao passo 1.
+### Regras de Negócio
 
-_FE02. O usuário não preencheu o campo “Senha”_
+| ID | Passo do Fluxo Associado |
+|:----:|:--------------------------:|
+| RN01 | Passo 2 do Fluxo Principal |
 
-No passo 3 do fluxo principal, o sistema verifica que o campo “Senha” não foi preenchido e exibe uma mensagem informando o fato ao usuário. O sistema retoma ao passo 1.
 
-_FE03. O sistema verifica que os dados informados pelo usuário não correspondem ao cadastrado_
-
-No passo 4 do fluxo principal, o sistema verifica que um dos campos preenchidos não correspondem às informações cadastradas no sistema e exibe uma mensagem informando o fato ao usuário. O sistema retoma ao passo 1.
-
-**Requisito Especial:**
-
-_RE01. Caracter especial de Exibição_
-O campo senha, ao ser digitado qualquer informação, não deve aparecer o que foi digitado, mas sim “*” no lugar dos caracteres informados.
-
-**Condições:**
-
-_Pré-Condição_
+### Pré-Condições
 
 Sem pré-condição relacionado ao caso de uso.
 
-_Pós-Condição_
+### Pós-Condições
 
 * Após efetuar o login, o sistema deve guardar a sessão do usuário até que ele pressione o botão “Sair do Sistema” ou feche a navegador / aba.
 * Após efetuar o login, o sistema deve permitir ao usuário cadastrado efetuar todas as demais opções restritas a ele. 
 
-**Ponto de Extensão:**
+
+### Ponto de Extensão
 
 Sem extensões.
