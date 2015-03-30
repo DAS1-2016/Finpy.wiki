@@ -4,5 +4,22 @@
 
 # Regras de Negócio
 
-## RN01. Validação dos campos de cadastro de usuário
+## RN01: Caractere especial de Exibição
 
+O campo senha, ao ser digitado qualquer informação, não deve aparecer o que foi digitado, mas sim “*” no lugar dos caracteres informados.
+
+## RN02: Campos que podem ser alterados pelo usuário
+
+| Campo | Formato | Exceção no Formato | Espaço  Reservado | Alterável |
+|-------|---------|------------|-------------------|-----------|
+| Nome | Livre | Números e Caracteres Especiais | 50 Caracteres | Sim |
+| Sobrenome | Livre | Números e Caracteres Especiais | 150 Caracteres | Sim |
+| Nome do Usuário | Livre | - | 20 Caracteres | Não |
+| E-mail | xxxx@xxx.xxx(.br) | - | 150 Caracteres | Sim |
+| Senha | Livre | - | 12 Caracteres | Sim |
+| Confirmação de Senha | Livre | - | 11 Caracteres | Sim |
+| CPF | xxx.xxx.xxx-xx | Letras e Caracteres Especiais | 11 Caracteres | Sim |
+| Órgão Expedidor | XX | Números e Caracteres Especiais | 3 Caracteres (Com Opções) | Sim |
+| RG | Livre | Letras e Caracteres Especiais | 15 Caracteres | Sim |
+| Profissão | Livre | Caracteres Especiais | 50 Caracteres | Sim |
+| Organização de Trabalho | Livre | Caracteres Especiais | 150 Caracteres | Sim |
