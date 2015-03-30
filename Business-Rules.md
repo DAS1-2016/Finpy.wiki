@@ -65,6 +65,40 @@ O campo “Nome do Usuário” deve aparecer na tela de dados pessoais, mas não
 | UF | XX | Números e Caracteres Especiais | 2 Caracteres (Com Opções) | Não |
 | Forma de Pagamento | Opções | Números e Caracteres Especiais | 20 Caracteres | Sim |
 | Descrição | Livre | - | 150 Caracteres | Não |
-| Valor | R$ xxx,xx | Letras e Caracteres Especiais | 20 Caracteres | Sim
-| Telefone | (xx) xxxx-xxxx | Letras e Caracteres Especiais | 10 Caracteres | Não
-| Despesa Paga | Checkbox | Check | 1 Caractere | Não
+| Valor | R$ xxx,xx | Letras e Caracteres Especiais | 20 Caracteres | Sim |
+| Telefone | (xx) xxxx-xxxx | Letras e Caracteres Especiais | 10 Caracteres | Não |
+| Despesa Paga | Checkbox | Check | 1 Caractere | Não |
+
+## RN07: Campos a serem preenchidos pelo usuário durante a consulta de Receitas e Despesas
+
+| Campo | Formato | Exceção no Formato | Espaço  Reservado | Obrigatoriedade |
+|-------|---------|------------|-------------------|-----------------|
+| Nome do Fornecedor | Livre | Números e Caracteres Especiais | 50 Caracteres | Não |
+| CPF / CNPJ | xxx.xxx.xxx-xx ou xx.xxx.xxx/xxx-xx | Letras e Caracteres Especiais | 11 Caracteres ou 14 Caracteres | Não |
+| UF | XX | Números e Caracteres Especiais | 2 Caracteres (Com Opções) | Não |
+| Forma de Pagamento | Opções | Números e Caracteres Especiais | 20 Caracteres | Não |
+| Valor | R$ xxx,xx | Letras e Caracteres Especiais | 20 Caracteres | Não |
+| Receita Paga | Checkbox | Check | 1 Caractere | Não |
+
+* Nenhum campo é obrigatório a ser preenchido, no entanto, pelo menos um deve estar preenchido para efetuar uma busca
+
+## RN08: Campos a serem preenchidos pelo usuário durante a consulta de Contatos
+
+| Campo | Formato | Exceção no Formato | Espaço  Reservado | Obrigatoriedade |
+|-------|---------|------------|-------------------|-----------------|
+| Nome | Livre | Números e Caracteres Especiais | 50 Caracteres | Não |
+| Sobrenome | Livre | Números e Caracteres Especiais | 150 Caracteres | Não |
+| Telefone | (xx)xxxx-xxxx | Letras e Caracteres Especiais | 10 Caracteres | Não |
+| E-mail | xxxx@xxx.xxx(.br) | - | 150 Caracteres | Não |
+| Grupo | Opção | - | 20 Caracteres | Não |
+
+* Nenhum campo é obrigatório a ser preenchido, no entanto, pelo menos um deve estar preenchido para efetuar uma busca
+
+## RN09: Campos a serem preenchidos pelo usuário durante a consulta de Contatos
+
+| Campo | Formato | Exceção no Formato | Espaço  Reservado | Obrigatoriedade |
+|-------|---------|------------|-------------------|-----------------|
+| Débito | Livre | - | 20 Caracteres | Não |
+| Contato Relacionado | Opção | - | 50 Caracteres | Não |
+
+* Nenhum campo é obrigatório a ser preenchido, no entanto, pelo menos um deve estar preenchido para efetuar uma busca
