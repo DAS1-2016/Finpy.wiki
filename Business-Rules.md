@@ -30,7 +30,7 @@ O campo “Nome do Usuário” deve aparecer na tela de dados pessoais, mas não
 ## RN04: Campos a serem preenchidos pelo usuário durante o cadastro
 
 | Campo | Formato | Exceção no Formato | Espaço  Reservado | Obrigatoriedade |
-|-------|---------|------------|-------------------|-----------------|
+|-------|---------|------------|----------------|--------------|
 | Nome | Livre | Números e Caracteres Especiais | 50 Caracteres | Sim |
 | Sobrenome | Livre | Números e Caracteres Especiais | 150 Caracteres | Sim |
 | Nome do Usuário | Livre | - | 20 Caracteres | Sim |
