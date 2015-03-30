@@ -8,26 +8,32 @@
 
 # Especificação de Casos de Uso
 
-## Caso de Uso: UC – 01: Efetuar Login
-***
+## UC–01: Efetuar Login
 
-**Descrição:** Este caso de uso permite um usuário da aplicação (um usuário já cadastrado no sistema) realizar o login no sistema da aplicação. Para tanto, não é necessário que o usuário tenha em mão o nome do usuário cadastrado e sua senha pessoal.
+### Descrição
 
-**Ator Principal:** Usuário Cadastrado
+Este caso de uso permite um usuário da aplicação (um usuário já cadastrado no sistema) realizar o login no sistema da aplicação. Para tanto, não é necessário que o usuário tenha em mão o nome do usuário cadastrado e sua senha pessoal.
 
-**Fluxo Principal:**
+### Atores
 
-Este caso de uso é iniciado quando o Usuário entra na página web do NOMEDOSISTEMA.
+| Ator Principal | Usuário Cadastrado |
+|----------------|--------------------|
 
-1.	O usuário informa ao campo “Nome do Usuário” seu nome de usuário cadastrado; 
-2.	O usuário informa ao campo “Senha” sua senha pessoa; [RE01]
-3.	O usuário aperta o botão “Entrar”; [FE01] [FE02]
-4.	O sistema verifica se o nome do usuário e a senha inserida correspondem ao cadastrado pelo usuário; [FE03]
-5.	O sistema apresenta a mensagem “Login efetuado com Sucesso!”;
-6.	O sistema abre a tela inicial;
-7.	O caso de uso é encerrado. 
+### Fluxo Principal
+
+Este caso de uso é iniciado quando o Usuário entra na página _web_ do **EqLibra**.
+
+| ID | Descrição | Referências |
+|:--:|:--------------------------------------------------------------------------------------------------:|:-------------:|
+| 1 | O usuário informa ao campo “Nome do Usuário” seu nome de usuário cadastrado |  |
+| 2 | O usuário informa ao campo “Senha” sua senha pessoa | [RN01] |
+| 3 | O usuário aperta o botão “Entrar” | [FE01] [FE02] |
+| 4 | O sistema verifica se o nome do usuário e a senha inserida correspondem ao cadastrado pelo usuário | [FE03] |
+| 5 | O sistema apresenta a mensagem “Login efetuado com Sucesso!” |  |
+| 6 | O sistema abre a tela inicial |  |
+| 7 | O caso de uso é encerrado |  |
  
-**Fluxo Exceção:**
+### Fluxo Exceção:###
 
 _FE01. O usuário não preencheu o campo “Nome do Usuário”_
 
@@ -60,5 +66,4 @@ _Pós-Condição_
 **Ponto de Extensão:**
 
 Sem extensões.
-
 
