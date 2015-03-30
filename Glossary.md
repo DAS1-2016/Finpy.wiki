@@ -61,6 +61,30 @@ IBM **R**ational **U**nified **P**rocess (Proceso Unificado IBM Rational)
 
 > **Referência**: http://pt.wikipedia.org/wiki/IBM_Rational_Unified_Process
 
+### EqLibra
+**E**qLibra - Sistema de Gerenciamento Financeiro
+
+> **Descrição**: Nome da solução de software para o projeto vigente.
+
+### Receita
+
+> **Descrição**: Receitas são todos os recursos provenientes da venda de mercadorias ou de uma prestação de serviços.
+
+> **Referência**: http://www.significados.com.br/receitas-e-despesas/
+
+### Despesa
+
+> **Definição**: Despesa é todo o gasto de caráter geral, relacionado com a administração e vendas, como por exemplo juros, multas, material de escritório, etc.
+
+> **Referência**: http://www.significados.com.br/receitas-e-despesas/
+
+### COW
+**C**lusters of **W**orkstations
+
+> **Definição**: Estes consistem em estações de trabalho padrão conectados por redes. Dessa forma, são amplamente utilizados como servidor web de Internet.
+
+> **Referência**: Andrew S. Tanenbaum. Organização Estruturada de Computadores.
+
 ## Definições do Contexto de Programação
 
 Atualmente, não consta definições utilizadas no contexto de programação que necessitem estar presentes neste artefato.
