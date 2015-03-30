@@ -48,9 +48,9 @@ Não há fluxos alternativos.
 
 ### Regras de Negócio
 
-| ID | Passo do Fluxo Associado |
-|:----:|:--------------------------:|
-| RN01 | Passo 2 do Fluxo Principal |
+| ID | Descrição | Passo do Fluxo Associado |
+|:----:|:---------:|--------------------------|
+| RN01 | O usuário não pode alterar seu nome de usuário | Passo 2 do Fluxo Principal |
 
 
 ### Pré-Condições
@@ -134,7 +134,7 @@ Este caso de uso é iniciado quando o Usuário entra na página _web_ do **EqLib
 
 | ID | Descrição | Passo do Fluxo Associado |
 |:----:|:---------:|--------------------------|
-| RN01 | O usuário não pode alterar seu nome de usuário |  |
+| RN02 | O usuário não pode alterar seu nome de usuário | Passo 3 do Fluxo Principal |
 
 
 ### Pré-Condições
