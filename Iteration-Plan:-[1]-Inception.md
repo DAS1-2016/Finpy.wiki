@@ -77,6 +77,7 @@ Foram considerados para essa iteração a implementação dos seguintes [casos d
 
 * [UC-01](Specification-Use-Cases#caso-de-uso-uc--01-efetuar-login): Efetuar Login;
 * [UC-02](Specification-Use-Cases#caso-de-uso-uc--02-registrar-dados-pessoais): Registrar Dados Pessoais;
+* [UC-03](Specification-Use-Cases#caso-de-uso-uc--02-cadastrar-na-aplicacao): Cadastrar na Aplicação;
 
 ## Critérios de Avaliação
 
