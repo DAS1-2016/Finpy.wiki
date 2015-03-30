@@ -16,7 +16,7 @@ Consulte o documento [Glossário](https://github.com/modesto-team/EqLibra/wiki/G
 
 ## Referências
 
-A **Especificação Suplementar** foi desenvolvido em conformidade com os objetivos definidos no [RUP](Glossary#rup). Tais referências incluem o a biblioteca de informações disponibilizados em _websites_ autorizados pela Rational _Software Corporation_, são eles:
+A **Especificação Suplementar** foi desenvolvida em conformidade com os objetivos definidos no [RUP](Glossary#rup). Tais referências incluem a biblioteca de informações disponibilizados em _websites_ autorizados pela Rational _Software Corporation_, são eles:
 
 * Biblioteca [RUP](Glossary#rup) da Universidade de Houston - Clear Lake: http://sce.uhcl.edu/helm/rationalunifiedprocess/
 * Biblioteca [RUP](Glossary#rup) da WThreex: http://www.wthreex.com/rup/
@@ -25,7 +25,7 @@ A **Especificação Suplementar** foi desenvolvido em conformidade com os objeti
 
 Este tipo de requisito apresenta as características que o sistema proposto deverá possuir, assim como recursos os quais serão necessários ao desenvolvimento. A seguir são apresentados os requisitos funcionais levantados.
 
-| Noº | Requisito Funcional |
+| Nº  | Requisito Funcional |
 |:------:|:----------------------------------------------------------------------------------:|
 | 01 | Cadastrar no Sistema |
 | 02 | _Logar_ no Sistema |
@@ -45,27 +45,27 @@ Este tipo de requisito apresenta as características que o sistema proposto deve
 
 ## Usabilidade
 
-Os usuários do sistema deverão ser capazes de adquirir os conhecimentos necessários para sua operação e explorar a solução em um período médio de uma semana. Neste caso, todas tarefas do sistema não necessitarão de apoio manual para serem realizadas, pois o sistema dispõe de curtas instruções nos quais, orientam os usuários mais leigos a se acostumarem com as funcionalidades. 
+Os usuários do sistema deverão ser capazes de adquirir os conhecimentos necessários para sua operação e explorar a solução em um período médio de uma semana. Neste caso, todas tarefas do sistema não necessitarão de apoio manual para serem realizadas, pois o sistema irá dispor de breves instruções que orientarão os usuários mais leigos a se acostumarem com as funcionalidades. 
 
 ### Facilidade de Uso
 
-Em entregas futuras o sistema possuirá dicas de utilização implementadas em sua própria interface. Além do mais, a interface de comunicação entre usuário e sistema deverá ser de fácil utilização, não sendo necessárias consultas a manuais.
+Em entregas futuras do sistema possuirão dicas de utilização implementadas em sua própria interface. Além do mais, a interface de comunicação entre usuário e sistema deverá ser de fácil utilização, não sendo necessárias consultas a manuais.
  
 ## Confiabilidade 
 
-O sistema deverá estar disponível pelo menos 99,5% do tempo em dias de semana entre 06:00 e 00:00 e pelo menos 99,95% entre 16:00 e 18:00.
+O sistema deverá estar disponível, pelo menos, 99,5% do tempo em dias de semana entre 06:00 e 00:00 e pelo menos 99,95% entre 16:00 e 18:00.
 
 ### O sistema não deverá permitir acesso não autorizado
 
-O sistema não deverá permitir acesso não autorizados por partes de entidades externas tais como contas bancárias, pois ainda não possui suporte.
+O sistema não deverá permitir acesso não autorizado por partes de entidades externas tais como contas bancárias, pois ainda não possui suporte.
 
 ## Desempenho
 
-O sistema deverá ter um tempo médio de transação de aproximadamente 2 segundos, e ao máximo 10 segundos. Além disso, o sistema suportará em torno de 2.000 usuários acomodados sem exceder sua capacidade. 
+O sistema deverá ter um tempo médio de transação de aproximadamente 2 segundos, e máximo 10 segundos. Além disso, o sistema suportará em torno de 2.000 usuários acomodados sem exceder sua capacidade. 
 
 ## Interface
 
-O sistema apresentará uma interface agradável de fácil acesso e aderência aos moldes estéticos para típicas aplicações web. Isso a fim de facilitar o desempenho do usuário ao utilizar a solução. Cabe ressaltar que aplicação não terá suporte a plataforma mobile, sendo acessível apenas via browser inicialmente.
+O sistema apresentará uma interface agradável de fácil acesso e aderência aos moldes estéticos para típicas aplicações web. Isso a fim de facilitar o desempenho do usuário ao utilizar a solução. Cabe ressaltar que aplicação não terá suporte para plataforma mobile, sendo acessível apenas via browser inicialmente.
 
 ### Interface de Hardware
 
