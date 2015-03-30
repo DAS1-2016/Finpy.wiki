@@ -16,6 +16,7 @@ Este caso de uso permite um usuário da aplicação (um usuário já cadastrado 
 
 ### Atores
 
+| Tipo           | Nome               |
 |----------------|--------------------|
 | Ator Principal | Usuário Cadastrado |
 
