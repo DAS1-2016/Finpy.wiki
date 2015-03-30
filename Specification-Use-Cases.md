@@ -92,7 +92,7 @@ Este caso de uso é iniciado quando o Usuário entra na página _web_ do **EqLib
 |:--:|:--------------------------------------------------------------------------------------------------:|:-------------:|
 | 1 | O usuário pressiona o botão do menu principal “Dados Pessoais” |  |
 | 2 | O sistema abre a página contendo as informações pessoais já cadastradas pelo usuário | [FE01] |
-| 3 | O usuário adiciona novas informações e/ou altera as informações já cadastradas no sistema; | [FA01] [RN01] [RN02] |
+| 3 | O usuário adiciona novas informações e/ou altera as informações já cadastradas no sistema; | [FA01] [RN02] [RN03] |
 | 4 | O usuário pressiona o botão “Salvar” | [FA03] |
 | 5 | O sistema salva as informações novas fornecidas e/ou alteradas | [FE02] |
 | 6 | O sistema apresenta a mensagem “Informações Salvas com Sucesso!” |  |
@@ -178,7 +178,7 @@ Este caso de uso é iniciado quando o Usuário entra na página _web_ do **EqLib
 | Passo | Descrição | Referências |
 |:--:|:--------------------------------------------------------------------------------------------------:|:-------------:|
 | 1 | O sistema abre a página para efetuar o cadastrado na aplicação |  |
-| 2 | O sistema solicita ao visitante as informações necessárias para o cadastro | [RN03] |
+| 2 | O sistema solicita ao visitante as informações necessárias para o cadastro | [RN04] |
 | 3 | O visitante da aplicação informa os dados solicitados |  |
 | 4 | O visitante da aplicação pressiona o botão “Concluir Cadastro” | [FA01] |
 | 5 | O sistema valida as informações | [FA02] |
@@ -221,7 +221,7 @@ Este caso de uso é iniciado quando o Usuário entra na página _web_ do **EqLib
 
 | ID | Descrição | Passo do Fluxo Associado |
 |:----:|:---------:|--------------------------|
-| RN03 | Campos a serem preenchidos pelo usuário durante o cadastro | Passo 2 do Fluxo Principal |
+| RN04 | Campos a serem preenchidos pelo usuário durante o cadastro | Passo 2 do Fluxo Principal |
 
 
 ### Pré-Condições
@@ -310,7 +310,7 @@ Este caso de uso é iniciado quando o Usuário entra na página _web_ do **EqLib
 |:--:|:--------------------------------------------------------------------------------------------------:|:-------------:|
 | 1 | O sistema apresenta a tela para cadastro de Receitas e Despesas |  |
 | 2 | O usuário seleciona a aba “Receita” do menu de registro | [FA01] |
-| 3 | O sistema apresenta as informações a serem preenchidas | [RN04] |
+| 3 | O sistema apresenta as informações a serem preenchidas | [RN05] |
 | 4 | O usuário preenche os campos |  |
 | 5 | O sistema verifica o preenchimento dos campos obrigatórios | [FA03] |
 | 6 | O usuário pressiona o botão “Cadastrar Receita” | [FA02] |
@@ -328,7 +328,7 @@ Este caso de uso é iniciado quando o Usuário entra na página _web_ do **EqLib
 | Passo | Descrição | Referências |
 |:--:|:--------------------------------------------------------------------------------------------------:|:-------------:|
 | 1 | O usuário pressiona a aba “Despesa” |  |
-| 2 | O sistema apresenta as informações a serem preenchidas | [RN05] |
+| 2 | O sistema apresenta as informações a serem preenchidas | [RN06] |
 | 3 | O usuário preenche os campos |  |
 | 4 | O sistema verifica o preenchimento dos campos obrigatórios | [FA03] |
 | 5 | O usuário pressiona o botão “Cadastrar Despesa” | [FA02] |
@@ -373,8 +373,8 @@ Este caso de uso é iniciado quando o Usuário entra na página _web_ do **EqLib
 
 | ID | Descrição | Passo do Fluxo Associado |
 |:----:|:---------:|--------------------------|
-| RN04 | Campos a serem preenchidos pelo usuário durante o registro de Receitas | Passo 3 do Fluxo Principal |
-| RN05 | Campos a serem preenchidos pelo usuário durante o registro de Despesas | Passo 2 do [FA01] |
+| RN05 | Campos a serem preenchidos pelo usuário durante o registro de Receitas | Passo 3 do Fluxo Principal |
+| RN06 | Campos a serem preenchidos pelo usuário durante o registro de Despesas | Passo 2 do [FA01] |
 
 
 ### Pré-Condições
@@ -439,17 +439,30 @@ Este caso de uso é iniciado quando o Usuário cadastrado entra na página do si
 | Passo | Descrição | Referências |
 |:--:|:--------------------------------------------------------------------------------------------------:|:-------------:|
 | 1 | O usuário seleciona a aba Contatos |  |
-| 2 | O sistema apresenta as informações a serem preenchidas | [RN05] |
-| 3 | O usuário preenche os campos |  |
-| 4 | O sistema verifica o preenchimento dos campos obrigatórios | [FA03] |
-| 5 | O usuário pressiona o botão “Cadastrar Despesa” | [FA02] |
-| 6 | O sistema verifica as informações fornecidas |  |
-| 7 | O sistema exibe a mensagem “Despesa Cadastrada com Sucesso!” |  |
-| 8 | O sistema retorna a página inicial do registro de R / D |  |
-| 9 | O caso de uso é encerrado |  |
+| 2 | O sistema exibe as informações necessárias para efetuar a consulta | [RN08] |
+| 3 | O usuário informa os dados solicitados |  |
+| 4 | O usuário pressiona o botão “Consultar” | [FA03] |
+| 5 | O sistema valida as informações preenchidas pelo usuário | [FA04] |
+| 6 | O sistema apresenta as informações pesquisadas | [FE02] |
+| 7 | O caso de uso é encerado |  |
 
 
-> **FA02 - O usuário pressiona o botão Cancelar**
+> **FA02 - Débitos**
+
+> Neste fluxo alternativo o usuário poderá efetuar uma consulta em seus débitos cadastrados.
+
+| Passo | Descrição | Referências |
+|:--:|:--------------------------------------------------------------------------------------------------:|:-------------:|
+| 1 | O usuário seleciona a aba Débitos |  |
+| 2 | O sistema exibe as informações necessárias para efetuar a consulta | [RN09] |
+| 3 | O usuário informa os dados solicitados |  |
+| 4 | O usuário pressiona o botão “Consultar” | [FA03] |
+| 5 | O sistema valida as informações preenchidas pelo usuário | [FA04] |
+| 6 | O sistema apresenta as informações pesquisadas | [FA02] |
+| 7 | O caso de uso é encerrado |  |
+
+
+> **FA03 - O usuário pressiona o botão Cancelar**
 
 > Neste fluxo alternativo o sistema voltará para a operação anteriormente solicitada.
 
@@ -457,35 +470,38 @@ Este caso de uso é iniciado quando o Usuário cadastrado entra na página do si
 |:--:|:--------------------------------------------------------------------------------------------------:|:-------------:|
 | 1 | O usuário pressiona a botão “Cancelar” |  |
 | 2 | O sistema exibe a mensagem “Deseja realmente efetuar o cancelamento da operação?” |  |
-| 3 | O usuário pressiona o botão “Sim” | [FE02] |
+| 3 | O usuário pressiona o botão “Sim” | [FE01] |
 | 4 | O sistema retorna para a operação anterior |  |
 | 5 | Fim deste Fluxo Alternativo | |
 
 
-> **FA03 - As informações fornecidas são invalidas**
+> **FA04 - As informações fornecidas são invalidas**
 
 > Neste fluxo alternativo o sistema verifica que as informações fornecidas não são autenticas para o cadastro e então informa ao usuário.
 
 | Passo | Descrição | Referências |
 |:--:|:--------------------------------------------------------------------------------------------------:|:-------------:|
 | 1 | O sistema verifica que uma ou mais das informações fornecidas estão incoerentes |  |
-| 2 | O sistema não efetua o registro |  |
+| 2 | O sistema não efetua a operação |  |
 | 3 | O sistema exibe a mensagem “O(s) campo(s) X preenchido(s) de forma incorreta!” |  |
 | 4 | O usuário retoma o preenchimento dos campos incorretos |  |
 | 5 | Fim deste Fluxo Alternativo | |
+
 
 ### Fluxos de Exceção
 
 | ID | Enunciado | Detalhamento |
 |:----:|:--------------------------------------------------------------------------------------:|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------:|
-| FE01 | No passo 3 do fluxo alternativo 02 [FA02], o usuário pressiona o botão “Não”, o sistema cancela a operação e exibe uma mensagem informando o fato ao usuário. O sistema retoma ao passo 6 do fluxo principal ou 5 do fluxo alternativo 01 [FA01] a depender de onde ocorreu a exceção. |
+| FE01 | O usuário pressiona o botão “Não” | No passo 3 do fluxo alternativo 03 [FA03], o usuário pressiona o botão “Não”, o sistema cancela a operação e exibe uma mensagem informando o fato ao usuário. O sistema retoma ao passo 5 do fluxo principal ou 3 do fluxo alternativo 01 [FA01] e 02 [FA02] a depender de onde ocorreu a exceção. |
+| FE02 | Informações não encontrada | No passo 8 do fluxo principal e 6 dos fluxos alternativos 01 [FA01] e 02 [FA02], o sistema verifica que não houve resultados de consultas e então exibe uma mensagem informando o fato ao usuário. O sistema retoma ao passo 1 do fluxo principal em todas as exceções. |
 
 ### Regras de Negócio
 
 | ID | Descrição | Passo do Fluxo Associado |
 |:----:|:---------:|--------------------------|
-| RN03 | Campos a serem preenchidos pelo usuário durante o registro de Receitas | Passo 3 do Fluxo Principal |
-| RN04 | Campos a serem preenchidos pelo usuário durante o registro de Despesas | Passo 2 do [FA01] |
+| RN07 | Campos a serem preenchidos pelo usuário durante a consulta de Receitas e Despesas | Passo 3 do Fluxo Principal |
+| RN08 | Campos a serem preenchidos pelo usuário durante a consulta de Contatos | Passo 2 do [FA01] |
+| RN09 | Campos a serem preenchidos pelo usuário durante a consulta de Débitos | Passo 2 do [FA01] |
 
 
 ### Pré-Condições
@@ -494,7 +510,7 @@ Este caso de uso é iniciado quando o Usuário cadastrado entra na página do si
 
 ### Pós-Condições
 
-* A receita ou despesa cadastrada deve ser exibida na tela inicial ao ser cadastrada.
+* Sem pós-condições relacionadas ao caso de uso.
 
 ### Ponto de Extensão
 
