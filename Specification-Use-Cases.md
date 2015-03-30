@@ -135,17 +135,22 @@ Este caso de uso é iniciado quando o Usuário entra na página _web_ do **EqLib
 | ID | Descrição | Passo do Fluxo Associado |
 |:----:|:---------:|--------------------------|
 | RN02 | O usuário não pode alterar seu nome de usuário | Passo 3 do Fluxo Principal |
+| RN03 | Campos que podem ser alterados pelo usuário | Passo 3 do Fluxo Principal |
 
 
 ### Pré-Condições
 
-Sem pré-condição relacionado ao caso de uso.
+* Para iniciar este caso de uso, o usuário deve estar logado no sistema.
 
 ### Pós-Condições
 
-* Após efetuar o login, o sistema deve guardar a sessão do usuário até que ele pressione o botão “Sair do Sistema” ou feche a navegador / aba.
-* Após efetuar o login, o sistema deve permitir ao usuário cadastrado efetuar todas as demais opções restritas a ele. 
+* Após alterar a senha, nos próximos _logins_ que o usuário fizer, a nova senha cadastrada deve ser utilizada para entrar no sistema.
 
 ### Ponto de Extensão
 
 Sem extensões.
+
+<!---
+your comment goes here
+and here
+-->
