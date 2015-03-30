@@ -16,14 +16,14 @@ Consulte o documento [Glossário](https://github.com/modesto-team/EqLibra/wiki/G
 
 ## Referências
 
-O **Plano de Iteração: Construído** foi desenvolvido em conformidade com os objetivos definidos no [RUP](Glossary#rup). Tais referências incluem o a biblioteca de informações disponibilizados em _websites_ autorizados pela Rational _Software Corporation_, são eles:
+O **Plano de Iteração: Construção** foi desenvolvido em conformidade com os objetivos definidos no [RUP](Glossary#rup). Tais referências incluem o a biblioteca de informações disponibilizados em _websites_ autorizados pela Rational _Software Corporation_, são eles:
 
 * Biblioteca [RUP](Glossary#rup) da Universidade de Houston - Clear Lake: http://sce.uhcl.edu/helm/rationalunifiedprocess/
 * Biblioteca [RUP](Glossary#rup) da WThreex: http://www.wthreex.com/rup/
 
 # Plano
 
-A **Iteração: Construção** desenvolverá os requisitos do produto mais críticos, principalmente as que influenciam diretamente a arquitetura do sistema, refinará os artefatos, agregando mais valor e modificando em casos de mudanças encontradas, e gerará sua segunda _build_.
+> Tal sessão será desenvolvida durante a execução da [Iteração #03](https://github.com/KanJam/Finpy/wiki/Iteration-Plan:-%5B3%5D-Elaboration).
 
 ## Tarefas da Iteração
 
@@ -78,7 +78,7 @@ Por ser um projeto de fins acadêmicos, o análise e necessidade de recursos fin
 
 ## Critérios de Avaliação
 
-> Tal sessão será refinada durante a execução da [Iteração #03](https://github.com/KanJam/Finpy/wiki/Iteration-Plan:-%5B2%5D-Elaboration).
+> Tal sessão será refinada durante a execução da [Iteração #03](https://github.com/KanJam/Finpy/wiki/Iteration-Plan:-%5B3%5D-Elaboration).
 
 Cada produto liberado desenvolvido durante a iteração será revisado e estará sujeito à aprovação da equipe.
 
