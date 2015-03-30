@@ -2,7 +2,7 @@
 
 #EqLibra - Sistema de Gerenciamento Financeiro
 
-#Diagrama de Casos de Uso
+# Diagrama de Casos de Uso
 
 [[images/DCU.jpg]]
 
@@ -16,8 +16,8 @@ Este caso de uso permite um usuário da aplicação (um usuário já cadastrado 
 
 ### Atores
 
-| Ator Principal | Usuário Cadastrado |
 |----------------|--------------------|
+| Ator Principal | Usuário Cadastrado |
 
 ### Fluxo Principal
 
@@ -66,4 +66,3 @@ _Pós-Condição_
 **Ponto de Extensão:**
 
 Sem extensões.
-
