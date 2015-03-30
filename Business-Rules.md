@@ -102,3 +102,35 @@ O campo “Nome do Usuário” deve aparecer na tela de dados pessoais, mas não
 | Contato Relacionado | Opção | - | 50 Caracteres | Não |
 
 * Nenhum campo é obrigatório a ser preenchido, no entanto, pelo menos um deve estar preenchido para efetuar uma busca
+
+## RN10: Campos a serem preenchidos pelo administrador durante o cadastro
+
+| Campo | Formato | Exceção no Formato | Espaço  Reservado | Obrigatoriedade |
+|-------|---------|------------|----------------|--------------|
+| Nome | Livre | Números e Caracteres Especiais | 50 Caracteres | Sim |
+| Sobrenome | Livre | Números e Caracteres Especiais | 150 Caracteres | Não |
+| Nome do Usuário | Livre | - | 20 Caracteres | Sim |
+| E-mail | xxxx@xxx.xxx(.br) | - | 150 Caracteres | Sim |
+| Senha | Livre | - | 12 Caracteres | Sim |
+| Confirmação de Senha | Livre | - | 11 Caracteres | Sim |
+| CPF | xxx.xxx.xxx-xx | Letras e Caracteres Especiais | 11 Caracteres | Não |
+| Órgão Expedidor | XX | Números e Caracteres Especiais | 3 Caracteres (Com Opções) | Não |
+| RG | Livre | Letras e Caracteres Especiais | 15 Caracteres | Não |
+| Profissão | Livre | Caracteres Especiais | 50 Caracteres | Não |
+| Organização de Trabalho | Livre | Caracteres Especiais | 150 Caracteres | Não |
+
+## RN11: Campos no qual o administrador tem visibilidade e pode alterar
+
+| Campo | Formato | Exceção no Formato | Espaço  Reservado | Alterável |
+|-------|---------|------------|----------------|--------------|
+| Nome | Livre | Números e Caracteres Especiais | 50 Caracteres | Não |
+| Sobrenome | Livre | Números e Caracteres Especiais | 150 Caracteres | Não |
+| Nome do Usuário | Livre | - | 20 Caracteres | Sim |
+| E-mail | xxxx@xxx.xxx(.br) | - | 150 Caracteres | Sim |
+| Senha | Livre | - | 12 Caracteres | Sim |
+
+## RN12: Necessários para exclusão de um usuário
+
+| Campo | Formato | Exceção no Formato | Espaço  Reservado | Obrigatório |
+|-------|---------|------------|----------------|--------------|
+| Nome do Usuário | Livre | - | 20 Caracteres | Sim |
