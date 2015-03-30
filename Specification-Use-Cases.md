@@ -99,9 +99,7 @@ Este caso de uso é iniciado quando o Usuário entra na página _web_ do **EqLib
 |:--:|:--------------------------------------------------------------------------------------------------:|:-------------:|
 | 1 | O usuário pressiona a aba “Alterar Senha” |  |
 | 2 | O sistema abre a página para alterar senha |  |
-| 3 | O usuário informa os seguintes dados:
-
-Senha Atual:|  |
+| 3 | O usuário informa os seguintes dados: * Senha Atual:|  |
 | 4 | O usuário pressiona o botão “Salvar” | [FA03] |
 | 5 | O sistema salva as informações novas fornecidas e/ou alteradas | [FE02] |
 | 6 | O sistema apresenta a mensagem “Informações Salvas com Sucesso!” |  |
