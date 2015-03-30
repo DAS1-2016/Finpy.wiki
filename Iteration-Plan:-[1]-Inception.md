@@ -84,4 +84,4 @@ A meta principal da **Iteração: Concepção** é definir o sistema no nível d
 
 Cada produto liberado desenvolvido durante a iteração será revisado e estará sujeito à aprovação da equipe.
 
-> TODO
+Para maiores informações, consulte a sessão de [Critérios de Avaliação](Iteration-Plans-of-the-Project#crit%C3%A9rios-de-avalia%C3%A7%C3%A3o) do Artefato [Planos de Iteração do Projeto](Iteration-Plans-of-the-Project).
