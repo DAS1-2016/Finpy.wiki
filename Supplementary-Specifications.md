@@ -63,3 +63,33 @@ O sistema não deverá permitir acesso não autorizados por partes de entidades 
 
 O sistema deverá ter um tempo médio de transação de aproximadamente 2 segundos, e ao máximo 10 segundos. Além disso, o sistema suportará em torno de 2.000 usuários acomodados sem exceder sua capacidade. 
 
+## Interface
+
+O sistema apresentará uma interface agradável de fácil acesso e aderência aos moldes estéticos para típicas aplicações web. Isso a fim de facilitar o desempenho do usuário ao utilizar a solução. Cabe ressaltar que aplicação não terá suporte a plataforma mobile, sendo acessível apenas via browser inicialmente.
+
+### Interface de Hardware
+
+> O sistema proposto necessita dos requisitos mínimos para funcionar corretamente:
+
+* Computadores com processadores Intel© Dual Core© ou superior, CPU 420@ 1.6GHz ou superior;
+* Sistemas operacionais suportados: Windows 7/8/8.1 e Ubuntu a partir da versão 12.04;
+* Browsers suportados: Google Chrome (de preferência, versão 38.0.2125.111 m), Mozilla Firefox (de preferência, versão 33.0.2) ou Opera (de preferência, versão 25.0.1614.68);
+* É necessário que se tenha conexão à internet com velocidade mínima de download a 200kbps e upload a 100kbps.
+
+### Interface de Software
+
+O uso de plug-ins nos navegadores deverão ser os mais populares, que são amplamente distribuídos, a saber: Macromedia Flash Player, Adobe Acrobat Reader e Java Runtime Environment Standard Edition (Java SE).  
+
+## Segurança
+
+O sistema contará com uma tecnologia de login no qual, apenas os perfis cadastrados poderão ter acesso ao sistema e as dadas funcionalidades.
+
+## Restrições de Implementação
+
+O sistema será desenvolvido na linguagem de programação Python versão 3.4.1 com a utilização da tecnologia Django. A solução é limitada inicialmente a plataforma Web. 
+
+### Ferramentas a serem utilizadas na implementação
+
+* WebServer Apache 2.2
+* Linguagem de programação Python v. 3.4.1
+* Gerenciador de Banco de Dados PostgreSQL v. 8.3
