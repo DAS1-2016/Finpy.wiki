@@ -24,7 +24,7 @@ Este caso de uso permite um usuário da aplicação (um usuário já cadastrado 
 
 Este caso de uso é iniciado quando o Usuário entra na página _web_ do **EqLibra**.
 
-| ID | Descrição | Referências |
+| Passo | Descrição | Referências |
 |:--:|:--------------------------------------------------------------------------------------------------:|:-------------:|
 | 1 | O usuário informa ao campo “Nome do Usuário” seu nome de usuário cadastrado |  |
 | 2 | O usuário informa ao campo “Senha” sua senha pessoa | [RN01] |
@@ -82,7 +82,7 @@ Este caso de uso permite um usuário da aplicação (um usuário já cadastrado 
 
 Este caso de uso é iniciado quando o Usuário entra na página _web_ do **EqLibra** após estar logado.
 
-| ID | Descrição | Referências |
+| Passo | Descrição | Referências |
 |:--:|:--------------------------------------------------------------------------------------------------:|:-------------:|
 | 1 | O usuário pressiona o botão do menu principal “Dados Pessoais” |  |
 | 2 | O sistema abre a página contendo as informações pessoais já cadastradas pelo usuário | [FE01] |
@@ -95,6 +95,18 @@ Este caso de uso é iniciado quando o Usuário entra na página _web_ do **EqLib
 
 ### Fluxos Alternativos
 
+| Passo | Descrição | Referências |
+|:--:|:--------------------------------------------------------------------------------------------------:|:-------------:|
+| 1 | O usuário pressiona a aba “Alterar Senha” |  |
+| 2 | O sistema abre a página para alterar senha |  |
+| 3 | O usuário informa os seguintes dados:
+
+Senha Atual:|  |
+| 4 | O usuário pressiona o botão “Salvar” | [FA03] |
+| 5 | O sistema salva as informações novas fornecidas e/ou alteradas | [FE02] |
+| 6 | O sistema apresenta a mensagem “Informações Salvas com Sucesso!” |  |
+| 7 | O sistema abre a tela inicial |  |
+| 8 | O caso de uso é encerrado |  |
 
  
 ### Fluxos de Exceção
