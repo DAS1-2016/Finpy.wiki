@@ -8,6 +8,9 @@
 
 # Especificação de Casos de Uso
 
+<!---
+---------------------------------------------------------------------------UC-01
+-->
 ## UC–01: Efetuar Login
 
 ### Descrição
@@ -66,6 +69,9 @@ Sem pré-condição relacionado ao caso de uso.
 
 Sem extensões.
 
+<!---
+---------------------------------------------------------------------------UC-02
+-->
 ## UC–02: Registrar Dados Pessoais
 
 ### Descrição
@@ -151,6 +157,81 @@ Este caso de uso é iniciado quando o Usuário entra na página _web_ do **EqLib
 Sem extensões.
 
 <!---
-your comment goes here
-and here
+---------------------------------------------------------------------------UC-03
 -->
+## UC–03: Cadastrar na Aplicação
+
+### Descrição
+
+Este caso de uso permite um visitante (um usuário ainda não cadastrado no sistema) efetuar seu cadastrado para utilização das funcionalidades da aplicação.
+
+### Atores
+
+| Tipo           | Nome                   |
+|----------------|------------------------|
+| Ator Principal | Usuário NÃO Cadastrado |
+
+### Fluxo Principal
+
+Este caso de uso é iniciado quando o Usuário entra na página _web_ do **EqLibra** e pressiona o botão “Registrar no Sistema”.
+
+| Passo | Descrição | Referências |
+|:--:|:--------------------------------------------------------------------------------------------------:|:-------------:|
+| 1 | O sistema abre a página para efetuar o cadastrado na aplicação |  |
+| 2 | O sistema solicita ao visitante as informações necessárias para o cadastro | [RN03] |
+| 3 | O visitante da aplicação informa os dados solicitados |  |
+| 4 | O visitante da aplicação pressiona o botão “Concluir Cadastro” | [FA01] |
+| 5 | O sistema valida as informações | [FA02] |
+| 6 | O sistema exibe a mensagem “Cadastro efetuado com sucesso” |  |
+| 7 | O caso de uso é encerrado |  |
+
+### Fluxos Alternativos
+
+> **FA01 - O usuário pressiona o botão Cancelar**
+
+> Neste fluxo alternativo o sistema voltará para a operação anteriormente solicitada.
+
+| Passo | Descrição | Referências |
+|:--:|:--------------------------------------------------------------------------------------------------:|:-------------:|
+| 1 | O usuário pressiona a botão “Cancelar” |  |
+| 2 | O sistema exibe a mensagem “Deseja realmente efetuar o cancelamento da operação?”; |  |
+| 3 | O usuário pressiona o botão “Sim” | [FE01] |
+| 4 | O sistema retorna para a operação anterior |  |
+| 5 | Fim deste Fluxo Alternativo |  |
+
+> **FA02 - As informações fornecidas são invalidas**
+
+> Neste fluxo alternativo o sistema verifica que as informações fornecidas não são autenticas para o cadastro e então informa ao usuário.
+
+| Passo | Descrição | Referências |
+|:--:|:--------------------------------------------------------------------------------------------------:|:-------------:|
+| 1 | O sistema verifica que uma ou mais das informações fornecidas estão incoerentes |  |
+| 2 | O sistema não efetua o cadastro |  |
+| 3 | O sistema exibe a mensagem “O(s) campo(s) X preenchido(s) de forma incorreta!” |  |
+| 4 | O usuário retoma o preenchimento dos campos incorretos |  |
+| 5 | Fim deste Fluxo Alternativo | |
+
+### Fluxos de Exceção
+
+| ID | Enunciado | Detalhamento |
+|:----:|:--------------------------------------------------------------------------------------:|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------:|
+| FE01 | O usuário pressiona o botão “Não” | No passo 3 do fluxo alternativo 01 [FA01], o usuário pressiona o botão “Não”, o sistema cancela a operação e exibe uma mensagem informando o fato ao usuário. O sistema retoma ao passo 4 do fluxo principal. |
+
+### Regras de Negócio
+
+| ID | Descrição | Passo do Fluxo Associado |
+|:----:|:---------:|--------------------------|
+| RN03 | Campos a serem preenchidos pelo usuário durante o cadastro | Passo 2 do Fluxo Principal |
+
+
+### Pré-Condições
+
+* Sem pré-condição relacionado ao caso de uso.
+
+### Pós-Condições
+
+* Logo após efetuar o cadastro, se bem sucedido, o sistema já deve logar automaticamente no sistema com os dados do usuário.
+
+### Ponto de Extensão
+
+Sem extensões.
