@@ -100,8 +100,6 @@ IBM **R**ational **U**nified **P**rocess (Proceso Unificado IBM Rational)
 > **Definição**: Estabelecimento da classificação da natureza de uma determinada receita ou despesa.
 
 
-
-
 ## Definições do Contexto de Programação
 
 
@@ -161,21 +159,15 @@ IBM **R**ational **U**nified **P**rocess (Proceso Unificado IBM Rational)
 
 ### Página Web
 
-> **Descrição**: Framework é um conjunto de classes que colaboram para realizar uma responsabilidade para um domínio de um subsistema da aplicação.
+> **Descrição**: É uma "página" na world wide web, geralmente em formato HTML e com ligações de hipertexto que permitem a navegação de uma página, ou secção, para outra.
 
-> **Referência**:   Fayad e Schmidt. Disponível em: http://reuse.cos.ufrj.br/wdra2007/images/artigos/30385.pdf
+> **Referência**:   Disponível em: pt.wikipedia.org/wiki/Página_web
 
 ### Python
 
 > **Descrição**: Python é uma linguagem de programação de alto nível, interpretada, imperativa, orientada a objetos, funcional, de tipagem dinâmica e forte lançada por Guido van Rossum em 1991.
 
 > **Referência**:  Python Software Foundation Fonte do Python.
-
-### Query
-
-> **Descrição**: Framework é um conjunto de classes que colaboram para realizar uma responsabilidade para um domínio de um subsistema da aplicação.
-
-> **Referência**:   Fayad e Schmidt. Disponível em: http://reuse.cos.ufrj.br/wdra2007/images/artigos/30385.pdf
 
 ### Web Standards
 
