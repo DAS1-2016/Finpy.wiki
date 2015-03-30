@@ -28,3 +28,19 @@ Este tipo de requisito apresenta as características que o sistema proposto deve
 | Noº | Requisito Funcional |
 |:------:|:----------------------------------------------------------------------------------:|
 | 01 | Cadastrar no Sistema |
+| 02 | _Logar_ no Sistema |
+| 03 | Registrar Dados Pessoais |
+| 04 | Controlar Receitas e Despesas |
+| 05 | Personalizar Categorias de Lançamentos |
+| 06 | Visualizar Histórico de Receitas e Despesas |
+| 07 | Manter Débitos |
+| 08 | Verificar Proventos a Receber |
+| 09 | Consultar pelo Calendário Receitas e Despesas |
+| 10 | Exibir Pagamentos a serem nas Próximas Semanas |
+| 11 | Exibir Saldo Atual |
+| 12 | Visualizar Dicas Econômicas |
+| 13 | Enviar e-mails informando avisos de Receitas e Despesas |
+| 14 | Simular Aquisições |
+| 15 | Simular Investimento |
+
+ 
