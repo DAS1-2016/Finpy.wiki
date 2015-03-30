@@ -50,16 +50,16 @@ Os seguintes produtos liberados ou artefatos serão gerados e revisados durante 
 
 | Nome do Artefato | Descrição do Artefato | Mantenedor |
 |------------------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|------------|
-| Cronograma | É um instrumento de planejamento em que são definidas e detalhadas minuciosamente as atividades a serem executadas durante um período. Mantido na plataforma Trello. | Augusto |
-| Regras de Negócio do Projeto | São declarações sobre a forma da empresa fazer negócio. Elas refletem políticas do negócio. As organizações com isto têm políticas para satisfazer os objetivos do negócio, satisfazer clientes, fazer bom uso dos recursos, e obedecer às leis ou convenções gerais do negócio. | Matheus |
-| Documento de Visão | É um dos artefatos da Análise Estruturada para projetos de sistemas informáticos. Ele facilita uma análise preambular deste, sendo de grande relevância durante as primeiras fases, permitindo a captura de todas as perspectivas que o sistema pode abranger. | Matheus |
-| Planos de Iteração | São conjuntos de atividades e tarefas divididas por sequências de tempo, com recursos atribuídos e dependências de tarefas, para a iteração. | Jonathan |
-| Diagrama de Casos de Uso | Descreve funcionalidades propostas para um novo sistema que será projetado, é uma excelente ferramenta para o levantamento dos requisitos funcionais do sistema. | Augusto |
-| Casos de Uso | São narrativas em texto, descrevendo a unidade funcional, e são amplamente utilizados para descobrir e registrar requisitos de sistemas. | Augusto |
-| Organização KanJam no GitHub | Perfil do projeto na plataforma GitHub que armazena os repositórios de código e suas respectivas Wiki. | André |
-| Repositório Finpy | Repositório de código do projeto na plataforma GitHub | André |
-| Kanban | Quadro virtual utilizado para controle de atividades do projeto, voltado para desenvolvimento do produto e código. Mantido na plataforma Waffle | André |
-| Glossário | É uma lista alfabética de termos de um determinado domínio de conhecimento com a definição destes termos | Jonathan |
+| [Cronograma](https://trello.com/b/21HmroUc/cronograma-desenho-de-soft) | É um instrumento de planejamento em que são definidas e detalhadas minuciosamente as atividades a serem executadas durante um período. Mantido na plataforma Trello. | Augusto |
+| [Regras de Negócio](Business-Rules) | São declarações sobre a forma da empresa fazer negócio. Elas refletem políticas do negócio. As organizações com isto têm políticas para satisfazer os objetivos do negócio, satisfazer clientes, fazer bom uso dos recursos, e obedecer às leis ou convenções gerais do negócio. | Matheus |
+| [Documento de Visão](Vision-Document) | É um dos artefatos da Análise Estruturada para projetos de sistemas informáticos. Ele facilita uma análise preambular deste, sendo de grande relevância durante as primeiras fases, permitindo a captura de todas as perspectivas que o sistema pode abranger. | Matheus |
+| [Planos de Iteração](Iteration-Plans-of-the-Project) | São conjuntos de atividades e tarefas divididas por sequências de tempo, com recursos atribuídos e dependências de tarefas, para a iteração. | Jonathan |
+| [Diagrama de Casos de Uso](Specification-Use-Cases#diagrama-de-casos-de-uso) | Descreve funcionalidades propostas para um novo sistema que será projetado, é uma excelente ferramenta para o levantamento dos requisitos funcionais do sistema. | Augusto |
+| [Casos de Uso](Specification-Use-Cases#especifica%C3%A7%C3%A3o-de-casos-de-uso) | São narrativas em texto, descrevendo a unidade funcional, e são amplamente utilizados para descobrir e registrar requisitos de sistemas. | Augusto |
+| [Organização KanJam no GitHub](https://github.com/KanJam/) | Perfil do projeto na plataforma GitHub que armazena os repositórios de código e suas respectivas Wiki. | André |
+| [Repositório Finpy](https://github.com/KanJam/Finpy/) | Repositório de código do projeto na plataforma GitHub | André |
+| [Kanban](https://waffle.io/kanjam/finpy) | Quadro virtual utilizado para controle de atividades do projeto, voltado para desenvolvimento do produto e código. Mantido na plataforma Waffle | André |
+| [Glossário](Glossary) | É uma lista alfabética de termos de um determinado domínio de conhecimento com a definição destes termos | Jonathan |
 
 ## Recursos
 
