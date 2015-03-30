@@ -95,31 +95,46 @@ Este caso de uso é iniciado quando o Usuário entra na página _web_ do **EqLib
 
 ### Fluxos Alternativos
 
+> **FA01 - O usuário deseja alterar sua senha**
+
+> Neste fluxo alternativo o sistema irá alterar a senha cadastrada pelo usuário.
+
 | Passo | Descrição | Referências |
 |:--:|:--------------------------------------------------------------------------------------------------:|:-------------:|
 | 1 | O usuário pressiona a aba “Alterar Senha” |  |
 | 2 | O sistema abre a página para alterar senha |  |
-| 3 | O usuário informa os seguintes dados: * Senha Atual:|  |
-| 4 | O usuário pressiona o botão “Salvar” | [FA03] |
-| 5 | O sistema salva as informações novas fornecidas e/ou alteradas | [FE02] |
+| 3 | O usuário informa os seguintes dados: 1. Senha Atual = Senha atualmente cadastrada, 2. Nova Senha = Nova senha que o usuário deseja cadastrar, 3. Confirmação de Senha = Repetição da nova senha informada |  |
+| 4 | O usuário aperta o botão “Alterar” | [FA02] |
+| 5 | O sistema verifica se as informações digitadas estão correspondentes | [FE03] |
 | 6 | O sistema apresenta a mensagem “Informações Salvas com Sucesso!” |  |
-| 7 | O sistema abre a tela inicial |  |
-| 8 | O caso de uso é encerrado |  |
+| 7 | Este fluxo alternativo é finalizado e volta-se para o passo 2 do Fluxo Principal |  |
 
- 
+> **FA02 - O usuário pressiona o botão Cancelar**
+
+> Neste fluxo alternativo o sistema voltará para a operação anteriormente solicitada.
+
+| Passo | Descrição | Referências |
+|:--:|:--------------------------------------------------------------------------------------------------:|:-------------:|
+| 1 | O usuário pressiona a botão “Cancelar” |  |
+| 2 | O sistema exibe a mensagem “Deseja realmente efetuar o cancelamento da operação?” |  |
+| 3 | O usuário pressiona o botão “Sim” | [FE04] |
+| 4 | O sistema retorna para a operação anterior |  |
+| 5 | Fim deste Fluxo Alternativo | |
+
 ### Fluxos de Exceção
 
 | ID | Enunciado | Detalhamento |
 |:----:|:--------------------------------------------------------------------------------------:|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------:|
-| FE01 | O usuário não preencheu o campo “Nome do Usuário” | No passo 3 do fluxo principal, o sistema verifica que o campo “Nome do Usuário” não foi preenchido e exibe uma mensagem informando o fato ao usuário. O sistema retoma ao passo 1. |
-| FE02 | O usuário não preencheu o campo “Senha” | No passo 3 do fluxo principal, o sistema verifica que o campo “Senha” não foi preenchido e exibe uma mensagem informando o fato ao usuário. O sistema retoma ao passo 1. |
-| FE03 | O sistema verifica que os dados informados pelo usuário não correspondem ao cadastrado | No passo 4 do fluxo principal, o sistema verifica que um dos campos preenchidos não correspondem às informações cadastradas no sistema e exibe uma mensagem informando o fato ao usuário. O sistema retoma ao passo 1. |
+| FE01 | O sistema não abre a página contendo as informações pessoais do usuário | No passo 2 do fluxo principal, o sistema verifica que não é possível abrir à página e exibe uma mensagem informando o fato ao usuário. O sistema retoma ao passo 1. |
+| FE02 | O sistema não salva as informações fornecidas pelo usuário | No passo 5 do fluxo principal, o sistema verifica não é possível salvar as informações fornecidas pelo usuário e exibe a mensagem “Desculpe-nos! Um erro interno não permitiu salvar suas informações. Tente novamente mais tarde. Obrigado!” ao usuário. O sistema retoma ao passo 1. |
+| FE03 | O sistema verifica que as informações fornecidas pelo usuário são inconsistentes | No passo 5 do fluxo alternativo 01 [FA01], o sistema verifica que um dos campos preenchidos não correspondem às informações cadastradas no sistema e/ou que a senha nova informada não corresponde a sua confirmação de senha digitada e exibe uma mensagem informando o fato ao usuário. O sistema retoma ao passo 2 do mesmo fluxo. |
+| FE04 | O usuário pressiona o botão “Não” | No passo 3 do fluxo alternativo 02 [FA02], o usuário pressiona o botão “Não”, o sistema cancela a operação e exibe uma mensagem informando o fato ao usuário. O sistema retoma ao passo 4 do fluxo principal. |
 
 ### Regras de Negócio
 
-| ID | Passo do Fluxo Associado |
-|:----:|:--------------------------:|
-| RN01 | Passo 2 do Fluxo Principal |
+| ID | Descrição | Passo do Fluxo Associado |
+|:----:|:---------:|--------------------------|
+| RN01 | O usuário não pode alterar seu nome de usuário |  |
 
 
 ### Pré-Condições
