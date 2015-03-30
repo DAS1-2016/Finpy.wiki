@@ -51,3 +51,15 @@ Os usuários do sistema deverão ser capazes de adquirir os conhecimentos necess
 
 Em entregas futuras o sistema possuirá dicas de utilização implementadas em sua própria interface. Além do mais, a interface de comunicação entre usuário e sistema deverá ser de fácil utilização, não sendo necessárias consultas a manuais.
  
+## Confiabilidade 
+
+O sistema deverá estar disponível pelo menos 99,5% do tempo em dias de semana entre 06:00 e 00:00 e pelo menos 99,95% entre 16:00 e 18:00.
+
+### O sistema não deverá permitir acesso não autorizado
+
+O sistema não deverá permitir acesso não autorizados por partes de entidades externas tais como contas bancárias, pois ainda não possui suporte.
+
+## Desempenho
+
+O sistema deverá ter um tempo médio de transação de aproximadamente 2 segundos, e ao máximo 10 segundos. Além disso, o sistema suportará em torno de 2.000 usuários acomodados sem exceder sua capacidade. 
+
