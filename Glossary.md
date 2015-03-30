@@ -85,6 +85,20 @@ IBM **R**ational **U**nified **P**rocess (Proceso Unificado IBM Rational)
 
 > **Referência**: Andrew S. Tanenbaum. Organização Estruturada de Computadores.
 
+### Simulação de Aquisição
+
+> **Definição**: Atividade relacionada ao acúmulo de capitais para adquirir um determinado bem.
+
+### Simulação de Investimento
+
+> **Definição**: Atividade relacionada à utilizar recursos disponíveis, no tempo presente, para criar mais recursos no futuro.
+
+> **Referência**: http://www.trabalhosfeitos.com/ensaios/Conceito-De-Investimento/164767.html
+
+### Categoria de Lançamentos
+
+> **Definição**: Estabelecimento da classificação da natureza de uma determinada receita ou despesa.
+
 ## Definições do Contexto de Programação
 
 Atualmente, não consta definições utilizadas no contexto de programação que necessitem estar presentes neste artefato.
