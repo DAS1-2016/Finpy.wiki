@@ -47,7 +47,7 @@ Este tipo de requisito apresenta as características que o sistema proposto deve
 
 Os usuários do sistema deverão ser capazes de adquirir os conhecimentos necessários para sua operação e explorar a solução em um período médio de uma semana. Neste caso, todas tarefas do sistema não necessitarão de apoio manual para serem realizadas, pois o sistema dispõe de curtas instruções nos quais, orientam os usuários mais leigos a se acostumarem com as funcionalidades. 
 
-# Facilidade de Uso
+### Facilidade de Uso
 
 Em entregas futuras o sistema possuirá dicas de utilização implementadas em sua própria interface. Além do mais, a interface de comunicação entre usuário e sistema deverá ser de fácil utilização, não sendo necessárias consultas a manuais.
  
