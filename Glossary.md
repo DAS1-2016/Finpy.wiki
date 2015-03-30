@@ -99,6 +99,33 @@ IBM **R**ational **U**nified **P**rocess (Proceso Unificado IBM Rational)
 
 > **Definição**: Estabelecimento da classificação da natureza de uma determinada receita ou despesa.
 
+
+
+
 ## Definições do Contexto de Programação
 
-Atualmente, não consta definições utilizadas no contexto de programação que necessitem estar presentes neste artefato.
+
+### Python
+
+
+
+### Banco de Dados ou Base de Dados
+
+
+### Browser
+
+### Device
+
+### Default
+
+### FAC
+
+### Framework
+
+### HTML
+
+### Página Web
+
+### Python
+
+###Query
