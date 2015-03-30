@@ -394,10 +394,22 @@ Sem extensões.
 -->
 ## UC–06: Manter Categorias de Lançamento
 
+### Descrição
+
+Este caso de uso permite um usuário da aplicação (um usuário já cadastrado no sistema) gerenciar suas categorias de Lançamento, isto é, o usuário poderá incluir uma nova categoria, alterar e/ou remover. Ele também poderá visualizar todas as categorias no qual foram registradas. Para tanto, é necessário que o usuário esteja logado no sistema.
+
+> Este caso de uso será especificado e detalhado durante as próximas iterações.
+
 <!---
 ---------------------------------------------------------------------------UC-07
 -->
 ## UC–07: Manter Débitos
+
+### Descrição
+
+Este caso de uso permite um usuário da aplicação (um usuário já cadastrado no sistema) manipular seus débitos, isto é, o usuário poderá incluir um novo débito, alterar um débito já existente e/ou exclui-lo. Para tanto, é necessário que o usuário esteja logado no sistema.
+
+> Este caso de uso será especificado e detalhado durante as próximas iterações.
 
 <!---
 ---------------------------------------------------------------------------UC-08
@@ -521,10 +533,22 @@ Sem extensões.
 -->
 ## UC–09: Realizar Simulação de Aquisição
 
+### Descrição
+
+Este caso de uso permite ao usuário do sistema (usuário já cadastrado na aplicação) realizar uma simulação de aquisição de um veículo ou imóvel. Para tanto, o usuário deve estar logado no sistema.
+
+> Este caso de uso será especificado e detalhado durante as próximas iterações.
+
 <!---
 ---------------------------------------------------------------------------UC-10
 -->
 ## UC–10: Realizar Simulação de Investimento
+
+### Descrição
+
+Este caso de uso permite ao usuário do sistema (usuário já cadastrado na aplicação) realizar uma simulação de investimento financeiro de acordo com valores de juros variáveis. Para tanto, o usuário deve estar logado no sistema.
+
+> Este caso de uso será especificado e detalhado durante as próximas iterações.
 
 <!---
 ---------------------------------------------------------------------------UC-11
