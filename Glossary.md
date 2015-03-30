@@ -111,7 +111,7 @@ IBM **R**ational **U**nified **P**rocess (Proceso Unificado IBM Rational)
 
 ### Browser
 
-> **Descrição**: É o software, programa, que permite você acesse a Internet, veja vídeos, escute musica, jogue e interaja com documentos virtuais da internet, também conhecidos como páginas da web.
+> **Descrição**: É um software, programa, que permite você acessar a Internet, veja vídeos, escute musica, jogue e interaja com documentos virtuais da internet, também conhecidos como páginas da web.
 
 > **Referência**:   Disponível em: www.fredix.com.br/artigos/o-que-e-um-navegador-web-browser
 
@@ -161,7 +161,7 @@ IBM **R**ational **U**nified **P**rocess (Proceso Unificado IBM Rational)
 
 > **Descrição**: É uma "página" na world wide web, geralmente em formato HTML e com ligações de hipertexto que permitem a navegação de uma página, ou secção, para outra.
 
-> **Referência**:   Disponível em: pt.wikipedia.org/wiki/Página_web
+> **Referência**:   Disponível em: http://pt.wikipedia.org/wiki/Página_web
 
 ### Python
 
