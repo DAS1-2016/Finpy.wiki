@@ -90,6 +90,6 @@ O sistema será desenvolvido na linguagem de programação Python versão 3.4.1 
 
 ### Ferramentas a serem utilizadas na implementação
 
-* WebServer Apache 2.2
+* WebServer Apache v. 2.2
 * Linguagem de programação Python v. 3.4.1
 * Gerenciador de Banco de Dados PostgreSQL v. 8.3
