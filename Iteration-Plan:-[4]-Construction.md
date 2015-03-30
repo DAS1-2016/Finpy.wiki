@@ -29,11 +29,11 @@ O **Plano de Iteração: Construção** foi desenvolvido em conformidade com os 
 
 A tabela a seguir ilustra as tarefas com as respectivas datas de início e término planejadas
 
-> Tal Tabela será desenvolvida durante a execução da [Iteração #02](https://github.com/KanJam/Finpy/wiki/Iteration-Plan:-%5B2%5D-Elaboration).
+> Tal sessão será desenvolvida durante a execução da [Iteração #03](https://github.com/KanJam/Finpy/wiki/Iteration-Plan:-%5B3%5D-Elaboration).
 
 Os seguintes produtos liberados ou artefatos serão gerados, mantidos ou revisados durante a **Iteração: Construção**:
 
-> Tal Tabela será desenvolvida durante a execução da [Iteração #02](https://github.com/KanJam/Finpy/wiki/Iteration-Plan:-%5B2%5D-Elaboration).
+> Tal sessão será desenvolvida durante a execução da [Iteração #03](https://github.com/KanJam/Finpy/wiki/Iteration-Plan:-%5B3%5D-Elaboration).
  
 ## Recursos
 
