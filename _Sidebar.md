@@ -10,8 +10,9 @@
 
 [Supplementary Specifications](Supplementary-Specifications)
 
-[Vision Documento](Vision Document)
+[Vision Document](Vision Document)
 
 # Code Documents
 
-> Soon!
+Stylesheet (Soon!)
+PyDoc (Soon!)
