@@ -43,6 +43,8 @@ Atualmente, não consta referências utilizadas no contexto deste artefato
 
 > **Referência**: http://fga.unb.br/guia-fga/sobre
 
+***
+
 ### UnB
 **Un**iversidade de **B**rasília
 
@@ -51,6 +53,8 @@ Atualmente, não consta referências utilizadas no contexto deste artefato
 > **Descrição**: Principal e única universidade pública federal de Brasília, possui hoje quatro campus localizados em cidades satélites distintas do Distrito Federal, incluindo o [campus do Gama](Glossary#fga), e contempla mais de quarenta cursos de graduação.
 
 > **Referência**: http://www.unb.br/estude_na_unb
+
+***
 
 ### RUP
 **R**ational **U**nified **P**rocess (Processo Unificado Rational)
@@ -63,10 +67,14 @@ IBM **R**ational **U**nified **P**rocess (Proceso Unificado IBM Rational)
 
 > **Referência**: http://pt.wikipedia.org/wiki/IBM_Rational_Unified_Process
 
+***
+
 ### EqLibra
 **E**qLibra - Sistema de Gerenciamento Financeiro
 
 > **Descrição**: Nome da solução de software para o projeto vigente.
+
+***
 
 ### Receita
 
@@ -74,11 +82,15 @@ IBM **R**ational **U**nified **P**rocess (Proceso Unificado IBM Rational)
 
 > **Referência**: http://www.significados.com.br/receitas-e-despesas/
 
+***
+
 ### Despesa
 
 > **Definição**: Despesa é todo o gasto de caráter geral, relacionado com a administração e vendas, como por exemplo juros, multas, material de escritório, etc.
 
 > **Referência**: http://www.significados.com.br/receitas-e-despesas/
+
+***
 
 ### COW
 **C**lusters of **W**orkstations
@@ -87,9 +99,13 @@ IBM **R**ational **U**nified **P**rocess (Proceso Unificado IBM Rational)
 
 > **Referência**: Andrew S. Tanenbaum. Organização Estruturada de Computadores.
 
+***
+
 ### Simulação de Aquisição
 
 > **Definição**: Atividade relacionada ao acúmulo de capitais para adquirir um determinado bem.
+
+***
 
 ### Simulação de Investimento
 
@@ -97,13 +113,15 @@ IBM **R**ational **U**nified **P**rocess (Proceso Unificado IBM Rational)
 
 > **Referência**: http://www.trabalhosfeitos.com/ensaios/Conceito-De-Investimento/164767.html
 
+***
+
 ### Categoria de Lançamentos
 
 > **Definição**: Estabelecimento da classificação da natureza de uma determinada receita ou despesa.
 
+***
 
 ## Definições do Contexto de Programação
-
 
 ### Banco de Dados ou Base de Dados
 
@@ -111,11 +129,15 @@ IBM **R**ational **U**nified **P**rocess (Proceso Unificado IBM Rational)
 
 > **Referência**:   Universidade Federal de Mato Grosso do Sul - Disponível em: http://www.dct.ufms.br/~edson/bd1/bd1.pdf.
 
+***
+
 ### Browser
 
 > **Descrição**: É um software, programa, que permite você acessar a Internet, veja vídeos, escute musica, jogue e interaja com documentos virtuais da internet, também conhecidos como páginas da web.
 
 > **Referência**:   Disponível em: www.fredix.com.br/artigos/o-que-e-um-navegador-web-browser
+
+***
 
 ### CSS
 
@@ -123,13 +145,19 @@ IBM **R**ational **U**nified **P**rocess (Proceso Unificado IBM Rational)
 
 > **Referência**:   Disponível em: http://www.maujor.com/index.php
 
+***
+
 ### Device
 
 > **Descrição**: É um componente de hardware que pode enviar ou receber dados.
 
+***
+
 ### Default
 
 > **Descrição**: É normalmente um comportamento com significado padrão ou de algo já previamente definido.
+
+***
 
 ### Django
 
@@ -137,9 +165,13 @@ IBM **R**ational **U**nified **P**rocess (Proceso Unificado IBM Rational)
 
 > **Referência**:   Django Brasil. Disponível em: http://www.djangobrasil.org/
 
+***
+
 ### FAQ
 
 > **Descrição**: FAQ ou Frequently Asked Questions (Perguntas mais Frequentes) é uma lista de perguntas e respostas mais frequentemente feitas pelos usuários de uma dada aplicação.
+
+***
 
 ### Framework
 
@@ -147,11 +179,15 @@ IBM **R**ational **U**nified **P**rocess (Proceso Unificado IBM Rational)
 
 > **Referência**:   Fayad e Schmidt. Disponível em: http://reuse.cos.ufrj.br/wdra2007/images/artigos/30385.pdf
 
+***
+
 ### HTML
 
 > **Descrição**: HTML ou HyperText Markup Language (Linguagem de Marcação de Hipertexto) é uma linguagem de marcação utilizada para produzir páginas na Web. Documentos HTML podem ser interpretados por navegadores. Essa tecnologia é fruto da junção entre os padrões HyTime e SGML.
 
 > **Referência**:  Disponível em: http://www.linhadecodigo.com.br/artigo/81/html-basico.aspx
+
+***
 
 ### JavaScript
 
@@ -159,11 +195,15 @@ IBM **R**ational **U**nified **P**rocess (Proceso Unificado IBM Rational)
 
 > **Referência**:   Fayad e Schmidt. Disponível em: http://reuse.cos.ufrj.br/wdra2007/images/artigos/30385.pdf
 
+***
+
 ### Página Web
 
 > **Descrição**: É uma "página" na world wide web, geralmente em formato HTML e com ligações de hipertexto que permitem a navegação de uma página, ou secção, para outra.
 
 > **Referência**:   Disponível em: http://pt.wikipedia.org/wiki/Página_web
+
+***
 
 ### Python
 
@@ -171,8 +211,12 @@ IBM **R**ational **U**nified **P**rocess (Proceso Unificado IBM Rational)
 
 > **Referência**:  Python Software Foundation Fonte do Python.
 
+***
+
 ### Web Standards
 
 > **Descrição**: Web Standards é um conjunto de normas, diretrizes, recomendações, notas, artigos, tutoriais e afins de caráter técnico, produzidos pelo W3C e destinados a orientar fabricantes, desenvolvedores e projetistas para o uso de práticas que possibilitem a criação de uma Web acessível a todos, independentemente dos dispositivos usados ou de suas necessidades especiais.
 
 > **Referência**:  Disponível em: http://www.maujor.com/index.php
+
+***
