@@ -32,6 +32,8 @@ Atualmente, não consta referências utilizadas no contexto deste artefato
 
 > **Referência**: http://www.ambysoft.com/unifiedprocess/agileUP.html
 
+***
+
 ### FGA
 **F**aculdade UnB **Ga**ma
 
