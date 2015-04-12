@@ -72,7 +72,7 @@ Sem extensões.
 <!---
 ---------------------------------------------------------------------------UC-02
 -->
-## UC–02: Registrar Dados Pessoais
+## UC–02: Atualizar Dados Pessoais
 
 ### Descrição
 
@@ -290,7 +290,7 @@ Sem extensões.
 <!---
 ---------------------------------------------------------------------------UC-05
 -->
-## UC–05: Registrar Receitas/Despesas
+## UC–05: Manter Receitas/Despesas
 
 ### Descrição
 
@@ -403,18 +403,7 @@ Este caso de uso permite um usuário da aplicação (um usuário já cadastrado 
 <!---
 ---------------------------------------------------------------------------UC-07
 -->
-## UC–07: Manter Débitos
-
-### Descrição
-
-Este caso de uso permite um usuário da aplicação (um usuário já cadastrado no sistema) manipular seus débitos, isto é, o usuário poderá incluir um novo débito, alterar um débito já existente e/ou exclui-lo. Para tanto, é necessário que o usuário esteja logado no sistema.
-
-> Este caso de uso será especificado e detalhado durante as próximas iterações.
-
-<!---
----------------------------------------------------------------------------UC-08
--->
-## UC–08: Efetuar Consultas Gerais
+## UC–07: Efetuar Consultas Gerais
 
 ### Descrição
 
@@ -529,20 +518,9 @@ Este caso de uso é iniciado quando o Usuário cadastrado entra na página do si
 Sem extensões.
 
 <!---
----------------------------------------------------------------------------UC-09
+---------------------------------------------------------------------------UC-08
 -->
-## UC–09: Realizar Simulação de Aquisição
-
-### Descrição
-
-Este caso de uso permite ao usuário do sistema (usuário já cadastrado na aplicação) realizar uma simulação de aquisição de um veículo ou imóvel. Para tanto, o usuário deve estar logado no sistema.
-
-> Este caso de uso será especificado e detalhado durante as próximas iterações.
-
-<!---
----------------------------------------------------------------------------UC-10
--->
-## UC–10: Realizar Simulação de Investimento
+## UC–08: Realizar Simulação de Investimento
 
 ### Descrição
 
@@ -551,9 +529,9 @@ Este caso de uso permite ao usuário do sistema (usuário já cadastrado na apli
 > Este caso de uso será especificado e detalhado durante as próximas iterações.
 
 <!---
----------------------------------------------------------------------------UC-11
+---------------------------------------------------------------------------UC-09
 -->
-## UC–11: Manter Usuários do Sistema
+## UC–09: Manter Usuários do Sistema
 
 ### Descrição
 
