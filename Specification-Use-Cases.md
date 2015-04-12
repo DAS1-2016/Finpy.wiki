@@ -4,6 +4,8 @@
 
 # Diagrama de Casos de Uso
 
+![imageV02.png](C:\Users\Augusto\Google Drive\Modesto\UnB\Semestre VI\DS\Trabalho\Diagrama UC\Diagrama_V2.0)
+
 [[images/DCU.jpg]]
 
 # Especificação de Casos de Uso
