@@ -6,8 +6,6 @@
 
 ![Diagrama_UC_V2.0](https://cloud.githubusercontent.com/assets/5445782/7104349/4b31eb7a-e0b0-11e4-80e3-2f3936ceb02f.png)
 
-[[images/DCU.jpg]]
-
 # Especificação de Casos de Uso
 
 <!---
