@@ -23,16 +23,8 @@ Atualmente, não consta referências utilizadas no contexto deste artefato
 
 ## Definições do Contexto de Projeto
 
-### AUP
-**A**gile **U**nified **P**rocess (Processo Unificado Ágil)
-
-![AUP](http://www.ambysoft.com/artwork/logoAgileUP.gif)
-
-> **Descrição**: Uma versão simplificada do [Rational Unified Process](Glossary#rup). Descreve uma simples e amigável abordagem para desenvolvimento de aplicações de software utilizando de técnicas ágeis e conceitos que ainda permanecem verdadeiros do [Rational Unified Process](Glossary#rup). Descontinuado em 2006.
-
-> **Referência**: http://www.ambysoft.com/unifiedprocess/agileUP.html
-
-***
+### [A](X)
+> AUP
 
 ### FGA
 **F**aculdade UnB **Ga**ma
