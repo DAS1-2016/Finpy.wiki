@@ -16,7 +16,7 @@ Esta fase tem como principais objetivos discussões acerca do projeto e o entend
 
 ## Fase de Elaboração
 
-Esta fase tem como principal objetivo a consolidação da arquitetura da aplicação desenvolvida. Para esta fase foi definido duas iterações:
+Esta fase tem como principal objetivo a consolidação da arquitetura da aplicação desenvolvida. Para esta fase foi definido apenas uma iteração:
 
 * [Plano de Iteração #02](https://github.com/KanJam/Finpy/wiki/Iteration-Plan:-%5B2%5D-Elaboration) - Elaboração
 
