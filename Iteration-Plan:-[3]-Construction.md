@@ -36,8 +36,7 @@ A **Iteração: Construção** desenvolverá amplamente os requisitos, objetivan
 | 15/04 | 26/04 | Implementação dos casos de usos priorizados | Jonathan |
 | 25/04 | 25/04 | Refinando a camada _View_ | André & Augusto |
 | 26/04 | 26/04 | Refinamento dos testes da aplicação | Matheus & Jonathan |
-| 07/04 | 12/04 | Implementação dos casos de usos priorizados | André |
-| 12/04 | 12/04 | Reunião de validação da iteração | Todos |
+| 27/04 | 27/04 | Reunião de validação da iteração | Todos |
 
 Os seguintes produtos liberados ou artefatos serão gerados, mantidos ou revisados durante a **Iteração: Construção**:
 
