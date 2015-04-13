@@ -36,9 +36,16 @@ A tabela a seguir ilustra as tarefas com as respectivas datas de início e térm
 | 01/04 | 03/04 | Construção do Modelo de Domínio | Todos |
 | 02/04 | 05/04 | Construção do Diagrama de Sequências | Jonathan |
 | 03/04 | 05/04 | Contratos de Operações | Matheus |
-| 05/04 | 05/04 | Reunião de Revisão de Iteração | Todos |
 | 01/04 | 05/04 | Implementação dos casos de usos priorizados | Todos |
-| 05/04 | 05/04 | Reunião de validação da iteração | Todos |
+| 07/04 | 07/04 | Revisão dos Artefatos Gerados | Todos |
+| 07/04 | 07/04 | Reunião para priorização dos Casos de Uso | Todos |
+| 07/04 | 12/04 | Implementação dos casos de usos priorizados | André |
+| 08/04 | 10/04 | Construção do Documento de Arquitetura | Não Realizado |
+| 10/04 | 10/04 | Refinamento da camada _View_ | Augusto & Jonathan |
+| 10/04 | 10/04 | Consolidação da Arquitetura | Matheus |
+| 12/04 | 12/04 | Reunião de validação da iteração | Todos |
+| 13/04 | 13/04 | Reunião para finalização da entrega | Todos |
+| 13/04 | 13/04 | Apresentação para o cliente | Todos |
 
 Os seguintes produtos liberados ou artefatos serão gerados, mantidos ou revisados durante a **Iteração: Elaboração**:
 
@@ -54,9 +61,9 @@ Os seguintes produtos liberados ou artefatos serão gerados, mantidos ou revisad
 | [Repositório Finpy](https://github.com/KanJam/Finpy/) | Repositório de código do projeto na plataforma GitHub | André |
 | [Kanban](https://waffle.io/kanjam/finpy) | Quadro virtual utilizado para controle de atividades do projeto, voltado para desenvolvimento do produto e código. Mantido na plataforma Waffle | André |
 | [Glossário](Glossary) | É uma lista alfabética de termos de um determinado domínio de conhecimento com a definição destes termos | Jonathan |
-| Modelo de Domínio | Representa a compreensão e informação adquirida acerca do domínio. | Todos |
-| Diagrama de Sequências | Diagrama usado em [UML](UML), representando a sequência de processos (mais especificamente, de mensagens passadas entre objetos) em um programa de computador. | Jonathan |
-| Contratos de Operações | Descreve o resultado da execução de uma operação de sistema em termos de mundanças de estado de objetos do domínio ("o que" e não "como") e não deve contemplar ações específicas. | Matheus |
+| [Modelo de Domínio](Domain Model) | Representa a compreensão e informação adquirida acerca do domínio. | Augusto |
+| [Diagramas de Sequência](Sequence Diagrams) | Diagrama usado em [UML](UML), representando a sequência de processos (mais especificamente, de mensagens passadas entre objetos) em um programa de computador. | Jonathan |
+| [Contratos de Operação](Operation Contracts) | Descreve o resultado da execução de uma operação de sistema em termos de mundanças de estado de objetos do domínio ("o que" e não "como") e não deve contemplar ações específicas. | Matheus |
  
 ## Recursos
 
