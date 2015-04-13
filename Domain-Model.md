@@ -14,7 +14,7 @@ Este documento se trata de uma representação visual das classes conceituais do
 
 ## **Dicas Financeiras**
 
-> Entidade responsável por guardar as dicas financeiras cadastradas na aplicação.
+> Entidade responsável por guardar dicas financeiras cadastradas na aplicação.
 
 | **Nome do Campo** |  **Tamanho**  |  **Tipo**  |   **Descrição**          
 |-------------------|:-------------:|:----------:|:---------------------------------:|
