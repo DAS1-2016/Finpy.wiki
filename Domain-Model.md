@@ -11,8 +11,8 @@ Este documento se trata de uma representação visual das classes conceituais do
 ![Model domain](https://cloud.githubusercontent.com/assets/5445782/7109718/0e7dabfe-e17a-11e4-8919-a76aa0088c79.png)
 
 
-| **Nome do Campo** |  **Tamanho**  |  **Tipo**  |   **Descrição**          |o
-|------------------|:--------------------------------------------------:|:--------------------------:|
+| **Nome do Campo** |  **Tamanho**  |  **Tipo**  |   **Descrição**          
+|------------------|:--------------------:|:------------------------------:|:--------------------------:|
 |   André Guedes   | [@Kavospus] | (https://github.com/Kavospus)           | andrebsguedes@gmail.com    |
 | Augusto Modesto  | [@modestoo]           | (https://github.com/modestoo)           | augusto.modestoo@gmail.com |
 | Jonathan Moraes  | [@arkye]      |(https://github.com/arkye)                 | arkye@hotmail.com.br       |
