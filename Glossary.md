@@ -26,6 +26,10 @@ Atualmente, não consta referências utilizadas no contexto deste artefato
 ### [A](Glossary%3A-%5BA%5D)
 > AUP
 
+### [C](Glossary%3A-%5BC%5D)
+> Categoria de Lançamentos
+> COW
+
 ### [D](Glossary%3A-%5BD%5D)
 > Despesa
 
@@ -38,55 +42,18 @@ Atualmente, não consta referências utilizadas no contexto deste artefato
 ### [R](Glossary%3A-%5BR%5D)
 > RUP
 
+### [S](Glossary%3A-%5BS%5D)
+> Simulação de Aquisição
+> Simulação de Investimento
+
 ### [U](Glossary%3A-%5BU%5D)
 > UnB
 
-### COW
-**C**lusters of **W**orkstations
-
-> **Definição**: Estes consistem em estações de trabalho padrão conectados por redes. Dessa forma, são amplamente utilizados como servidor web de Internet.
-
-> **Referência**: Andrew S. Tanenbaum. Organização Estruturada de Computadores.
-
-***
-
-### Simulação de Aquisição
-
-> **Definição**: Atividade relacionada ao acúmulo de capitais para adquirir um determinado bem.
-
-***
-
-### Simulação de Investimento
-
-> **Definição**: Atividade relacionada à utilizar recursos disponíveis, no tempo presente, para criar mais recursos no futuro.
-
-> **Referência**: http://www.trabalhosfeitos.com/ensaios/Conceito-De-Investimento/164767.html
-
-***
-
-### Categoria de Lançamentos
-
-> **Definição**: Estabelecimento da classificação da natureza de uma determinada receita ou despesa.
-
-***
-
 ## Definições do Contexto de Programação
 
-### Banco de Dados ou Base de Dados
-
-> **Descrição**: Banco de Dados ou base de dados é uma coleção de dados logicamente coerente que possui um significado implícito cuja interpretação e dada por uma determinada aplicação. Representa abstratamente uma parte do mundo real, conhecida como Mini-Mundo que é de interesse de uma determinada aplicação.
-
-> **Referência**:   Universidade Federal de Mato Grosso do Sul - Disponível em: http://www.dct.ufms.br/~edson/bd1/bd1.pdf.
-
-***
-
-### Browser
-
-> **Descrição**: É um software, programa, que permite você acessar a Internet, veja vídeos, escute musica, jogue e interaja com documentos virtuais da internet, também conhecidos como páginas da web.
-
-> **Referência**:   Disponível em: www.fredix.com.br/artigos/o-que-e-um-navegador-web-browser
-
-***
+### [B](Glossary%3A-%5BB%5D)
+> Banco de Dados ou Base de dados
+> Browser
 
 ### CSS
 
