@@ -28,6 +28,7 @@ Atualmente, não consta referências utilizadas no contexto deste artefato
 
 ### [C](Glossary%3A-%5BC%5D)
 > Categoria de Lançamentos
+
 > COW
 
 ### [D](Glossary%3A-%5BD%5D)
@@ -44,6 +45,7 @@ Atualmente, não consta referências utilizadas no contexto deste artefato
 
 ### [S](Glossary%3A-%5BS%5D)
 > Simulação de Aquisição
+
 > Simulação de Investimento
 
 ### [U](Glossary%3A-%5BU%5D)
@@ -53,6 +55,7 @@ Atualmente, não consta referências utilizadas no contexto deste artefato
 
 ### [B](Glossary%3A-%5BB%5D)
 > Banco de Dados ou Base de dados
+
 > Browser
 
 ### CSS
