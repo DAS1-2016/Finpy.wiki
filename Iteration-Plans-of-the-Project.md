@@ -24,10 +24,8 @@ Esta fase tem como principal objetivo a consolidação da arquitetura da aplica�
 
 Esta fase tem como principal objetivo a implementação de código e teste unitário e funcionais da aplicação em desenvolvida, além da aplicação de padrão pré-estabelecidos. Para esta fase foi definido quatro iterações:
 
-* [Plano de Iteração #03](https://github.com/KanJam/Finpy/wiki/Iteration-Plan:-%5B4%5D-Construction) - Construção
-* [Plano de Iteração #04](https://github.com/KanJam/Finpy/wiki/Iteration-Plan:-%5B5%5D-Construction) - Construção
-* [Plano de Iteração #06](https://github.com/KanJam/Finpy/wiki/Iteration-Plan:-%5B6%5D-Construction) - Construção
-* [Plano de Iteração #07](https://github.com/KanJam/Finpy/wiki/Iteration-Plan:-%5B7%5D-Construction) - Construção
+* [Plano de Iteração #03](https://github.com/KanJam/Finpy/wiki/Iteration-Plan:-%5B3%5D-Construction) - Construção
+* [Plano de Iteração #04](https://github.com/KanJam/Finpy/wiki/Iteration-Plan:-%5B4%5D-Construction) - Construção
 
 ## Fase de Transição
 
