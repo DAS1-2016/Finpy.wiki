@@ -2,6 +2,14 @@
 
 ## Termos Iniciados Com R
 
+### Receita
+
+> **Descrição**: Receitas são todos os recursos provenientes da venda de mercadorias ou de uma prestação de serviços.
+
+> **Referência**: http://www.significados.com.br/receitas-e-despesas/
+
+***
+
 ### RUP
 **R**ational **U**nified **P**rocess (Processo Unificado Rational)
 
