@@ -23,3 +23,5 @@
 > UC-08: [Realizar Simulação de Investimento](UC-08)
 
 > UC-09: [Manter Usuários do Sistema](UC-09)
+
+# Especificação de Casos de Uso (Arquivados)
