@@ -51,3 +51,14 @@ Este documento se trata de uma representação visual das classes conceituais do
 |   descricao       |  150 caracteres | String   | Detalhamento do lançamento |
 |   quantidadeParcelas |  5 caracteres | Integer | Quantidade de parcelas do lançamento |
 |   periodicidade   |  30 caracteres | Periodicidade| De quanto em quanto tempo o lançamento é efetuado |
+
+
+## **Categoria**
+
+| **Nome do Campo** |  **Tamanho**  |  **Tipo**  |   **Descrição**          
+|-------------------|:-------------:|:----------:|:---------------------------------:|
+|   codigoCategoria |  8 caracteres | String     | Campo único referente a tabela categoria  |
+|   nome            |  50 caracteres| String     | Nome da categoria |
+|   descricao       |  150 caracteres | String   | Descrição de categoria  |
+
+
