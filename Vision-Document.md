@@ -4,12 +4,13 @@
 
 # Membros do Projeto
 
-|     **Nome**     |   **GitHub**                                       |       **Contato**          |
+| Entidade: 
+| **Nome do Campo** |  **Tamanho**  |  **Tipo**  |   **Descrição**          |o
 |------------------|:--------------------------------------------------:|:--------------------------:|
-|   André Guedes   | [@Kavospus](https://github.com/Kavospus)           | andrebsguedes@gmail.com    |
-| Augusto Modesto  | [@modestoo](https://github.com/modestoo)           | augusto.modestoo@gmail.com |
-| Jonathan Moraes  | [@arkye](https://github.com/arkye)                 | arkye@hotmail.com.br       |
-| Matheus Ferraz   | [@MatheusFerraz](https://github.com/MatheusFerraz) | matheus.herlan@gmail.com   |
+|   André Guedes   | [@Kavospus] | (https://github.com/Kavospus)           | andrebsguedes@gmail.com    |
+| Augusto Modesto  | [@modestoo]           | (https://github.com/modestoo)           | augusto.modestoo@gmail.com |
+| Jonathan Moraes  | [@arkye]      |(https://github.com/arkye)                 | arkye@hotmail.com.br       |
+| Matheus Ferraz   | [@MatheusFerraz]      |(https://github.com/MatheusFerraz) | matheus.herlan@gmail.com   |
 
 # Introdução
 
