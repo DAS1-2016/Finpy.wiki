@@ -14,4 +14,4 @@
 ***
 
 ### Sumário do Glossário
-> [A]-[[B]](Glossary%3A-%5BB%5D)-[[C]](Glossary%3A-%5BC%5D)-[[D]](Glossary%3A-%5BD%5D)-[[E]](Glossary%3A-%5BE%5D)
+> [A]-[B](Glossary%3A-%5BB%5D)-[C](Glossary%3A-%5BC%5D)-[D](Glossary%3A-%5BD%5D)-[E](Glossary%3A-%5BE%5D)-[F](Glossary%3A-%5BF%5D)
