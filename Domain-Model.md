@@ -62,3 +62,11 @@ Este documento se trata de uma representação visual das classes conceituais do
 |   descricao       |  150 caracteres | String   | Descrição de categoria  |
 
 
+## **Periodicidade**
+
+| **Nome do Campo** |  **Tamanho**  |  **Tipo**  |   **Descrição**          
+|-------------------|:-------------:|:----------:|:---------------------------------:|
+| codigoPeriodicidade |  8 caracteres| String    | Campo único referente a tabela periodicidade  |
+|   Periocididade   |  25 caracteres| Enum       | Campo referente a uma periodicidade podendo ser diária, semanal, mensal, bimestral, trimestral, semestral e anual|
+
+
