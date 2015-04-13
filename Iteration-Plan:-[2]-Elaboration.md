@@ -38,7 +38,6 @@ A tabela a seguir ilustra as tarefas com as respectivas datas de início e térm
 | 03/04 | 05/04 | Contratos de Operações | Matheus |
 | 01/04 | 05/04 | Implementação dos casos de usos priorizados | Todos |
 | 07/04 | 07/04 | Revisão dos Artefatos Gerados | Todos |
-| 07/04 | 07/04 | Reunião para priorização dos Casos de Uso | Todos |
 | 07/04 | 12/04 | Implementação dos casos de usos priorizados | André |
 | 08/04 | 10/04 | Construção do Documento de Arquitetura | Não Realizado |
 | 10/04 | 10/04 | Refinamento da camada _View_ | Augusto & Jonathan |
