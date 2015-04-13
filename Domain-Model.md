@@ -10,14 +10,12 @@ Este documento se trata de uma representação visual das classes conceituais do
 
 ![Model domain](https://cloud.githubusercontent.com/assets/5445782/7109718/0e7dabfe-e17a-11e4-8919-a76aa0088c79.png)
 
-** Dicas Financeiras**
+# Dicionário de Dados (Modelo de Domínio)
+
+## **Dicas Financeiras**
 
 | **Nome do Campo** |  **Tamanho**  |  **Tipo**  |   **Descrição**          
 |-------------------|:-------------:|:----------:|:---------------------------------:|
-|   codigoDF        |  8 caracteres | Integer    | Campo único referente a tabela dicas finaceiras |
-| Augusto Modesto  | [@modestoo]           | (https://github.com/modestoo)           | augusto.modestoo@gmail.com |
-| Jonathan Moraes  | [@arkye]      |(https://github.com/arkye)                 | arkye@hotmail.com.br       |
-| Matheus Ferraz   | [@MatheusFerraz]      |(https://github.com/MatheusFerraz) | matheus.herlan@gmail.com   |
-
-# Dicionário de Dados (Modelo de Domínio)
-
+|   codigoDF        |  8 caracteres | Integer    | Campo único referente a tabela dicas financeiras |
+|   titulo          |  120 caracteres | String   | Titulo da dica financeira |
+|   descricao       |  500 caracteres | String   | Descrição/Detalhamento da dica financeira |
