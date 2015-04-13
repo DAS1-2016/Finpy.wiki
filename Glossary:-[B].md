@@ -2,12 +2,19 @@
 
 ## Termos Iniciados Com **B**
 
-
 ### Banco de Dados ou Base de Dados
 ![Banco de Dados](http://a.dryicons.com/images/icon_sets/blue_extended_icons_set/png/128x128/database_process.png)
 > **Descrição**: Banco de Dados ou base de dados é uma coleção de dados logicamente coerente que possui um significado implícito cuja interpretação e dada por uma determinada aplicação. Representa abstratamente uma parte do mundo real, conhecida como Mini-Mundo que é de interesse de uma determinada aplicação.
 
 > **Referência**:   Universidade Federal de Mato Grosso do Sul - Disponível em: http://www.dct.ufms.br/~edson/bd1/bd1.pdf.
+
+***
+
+### Browser
+Navegador
+> **Descrição**: É um software, programa, que permite você acessar a Internet, veja vídeos, escute musica, jogue e interaja com documentos virtuais da internet, também conhecidos como páginas da web.
+
+> **Referência**:   Disponível em: www.fredix.com.br/artigos/o-que-e-um-navegador-web-browser
 
 ***
 
