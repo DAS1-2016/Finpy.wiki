@@ -9,7 +9,7 @@
 
 ### Pré-Condições
 
-* Um usuário apto a utilizar o sistema já foi identificado, tendo efetuado o login e acessado a página de listagem de receitas.
+* Um usuário apto a utilizar o sistema já foi identificado, tendo efetuado o login e acessado a página de registro de receitas.
 
 ### Pós-Condições
 
