@@ -10,6 +10,8 @@
 
 [Operation Contracts](Operation Contracts)
 
+[Sequence Diagrams](Sequence Diagrams)
+
 [Specification Use Cases](Specification-use-cases)
 
 [Supplementary Specifications](Supplementary-Specifications)
