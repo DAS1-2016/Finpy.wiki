@@ -22,20 +22,18 @@ Esta fase tem como principal objetivo a consolidação da arquitetura da aplica�
 
 ## Fase de Construção
 
-Esta fase tem como principal objetivo a implementação de código e teste unitário e funcionais da aplicação em desenvolvida, além da aplicação de padrão pré-estabelecidos. Para esta fase foi definido quatro iterações:
+Esta fase tem como principal objetivo a implementação de código e teste unitário e funcionais da aplicação em desenvolvida, além da aplicação de padrão pré-estabelecidos. Para esta fase foram definidos duas iterações:
 
 * [Plano de Iteração #03](https://github.com/KanJam/Finpy/wiki/Iteration-Plan:-%5B3%5D-Construction) - Construção
 * [Plano de Iteração #04](https://github.com/KanJam/Finpy/wiki/Iteration-Plan:-%5B4%5D-Construction) - Construção
 
 ## Fase de Transição
 
-Esta fase tem como principais objetivos a finalização da implementação e teste e a atenção aumentada para a implantação da solução. Para esta fase foi definido cinco iterações:
+Esta fase tem como principais objetivos a finalização da implementação e teste e a atenção aumentada para a implantação da solução. Para esta fase foram definidos três iterações:
 
-* [Plano de Iteração #05](https://github.com/KanJam/Finpy/wiki/Iteration-Plan:-%5B8%5D-Transition) - Transição
-* [Plano de Iteração #06](https://github.com/KanJam/Finpy/wiki/Iteration-Plan:-%5B9%5D-Transition) - Transição
-* [Plano de Iteração #07](https://github.com/KanJam/Finpy/wiki/Iteration-Plan:-%5B10%5D-Transition) - Transição
-* [Plano de Iteração #11](https://github.com/KanJam/Finpy/wiki/Iteration-Plan:-%5B11%5D-Transition) - Transição
-* [Plano de Iteração #12](https://github.com/KanJam/Finpy/wiki/Iteration-Plan:-%5B12%5D-Transition) - Transição
+* [Plano de Iteração #05](https://github.com/KanJam/Finpy/wiki/Iteration-Plan:-%5B5%5D-Transition) - Transição
+* [Plano de Iteração #06](https://github.com/KanJam/Finpy/wiki/Iteration-Plan:-%5B6%5D-Transition) - Transição
+* [Plano de Iteração #07](https://github.com/KanJam/Finpy/wiki/Iteration-Plan:-%5B7%5D-Transition) - Transição
 
 # Critérios de Avaliação
 
