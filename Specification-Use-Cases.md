@@ -4,22 +4,22 @@
 
 ![Diagrama_UC_V2.0](https://cloud.githubusercontent.com/assets/5445782/7104349/4b31eb7a-e0b0-11e4-80e3-2f3936ceb02f.png)
 
-# Especificação de Casos de Uso
+# Especificação de Casos de Uso (Atual)
 
 > UC-01: [Efetuar Login](UC-01)
 
-> UC-02: [Efetuar Login](UC-02)
+> UC-02: [Atualizar Dados Pessoais](UC-02)
 
-> UC-03: [Efetuar Login](UC-03)
+> UC-03: [Cadastrar na Aplicação](UC-03)
 
-> UC-04: [Efetuar Login](UC-04)
+> UC-04: [Visualizar Dicas Financeiras](UC-04)
 
-> UC-05: [Efetuar Login](UC-05)
+> UC-05: [Manter Receitas/Despesas](UC-05)
 
-> UC-06: [Efetuar Login](UC-06)
+> UC-06: [Manter Categorias de Lançamento](UC-06)
 
-> UC-07: [Efetuar Login](UC-07)
+> UC-07: [Efetuar Consultas Gerais](UC-07)
 
-> UC-08: [Efetuar Login](UC-08)
+> UC-08: [Realizar Simulação de Investimento](UC-08)
 
-> UC-09: [Efetuar Login](UC-09)
+> UC-09: [Manter Usuários do Sistema](UC-09)
