@@ -4,7 +4,7 @@
 
 ## Finalidade
 
-Este Plano de Iteração descreve os planos detalhados para a segunda iteração do projeto, primeira da fase de Elaboração. Durante essa iteração, a arquitetura será amplamente desenvolvida para produzir uma base estável para a massa de esforços de implementação e desenho durante a fase de construção. Além disso, por trabalharmos no contexto do [AUP](Glossary#aup), desenvolveremos também a segunda _build_ do sistema.
+Este Plano de Iteração descreve os planos detalhados para a segunda iteração do projeto, única da fase de Elaboração. Durante essa iteração, a arquitetura será amplamente desenvolvida para produzir uma base estável para a massa de esforços de implementação e desenho durante a fase de construção. Além disso, por trabalharmos no contexto do [AUP](Glossary#aup), desenvolveremos também a segunda _build_ do sistema.
 
 ## Escopo
 
