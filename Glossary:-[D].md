@@ -2,11 +2,31 @@
 
 ## Termos Iniciados Com D
 
+### Default
+
+> **Descrição**: É normalmente um comportamento com significado padrão ou de algo já previamente definido.
+
+***
+
 ### Despesa
 
 > **Definição**: Despesa é todo o gasto de caráter geral, relacionado com a administração e vendas, como por exemplo juros, multas, material de escritório, etc.
 
 > **Referência**: http://www.significados.com.br/receitas-e-despesas/
+
+***
+
+### Device
+
+> **Descrição**: É um componente de hardware que pode enviar ou receber dados.
+
+***
+
+### Django
+
+> **Descrição**: Django é um framework para desenvolvimento rápido para web, escrito em Python, que utiliza o padrão MTV (model - template - view). Foi criado originalmente como sistema para gerenciar um site jornalístico na cidade de Lawrence, no Kansas. Tornou-se um projeto de código aberto e foi publicado sob a licença BSD em 2005.
+
+> **Referência**:   Django Brasil. Disponível em: http://www.djangobrasil.org/
 
 ***
 
