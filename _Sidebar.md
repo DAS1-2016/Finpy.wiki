@@ -12,6 +12,8 @@
 
 [Vision Document](Vision Document)
 
+[Domain Model](Domain Model)
+
 # Code Documents
 
 Stylesheet (Soon!)
