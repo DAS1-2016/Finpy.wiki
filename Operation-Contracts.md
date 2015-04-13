@@ -8,7 +8,7 @@
 
 > Operação [excluirReceita](Operação-excluirReceita)
 
-> Operação [consultarReceitas](Operação-consultarReceitas)
+> Operação [listarReceitas](Operação-listarReceitas)
 
 ## Manter Despesas
 
@@ -18,4 +18,4 @@
 
 > Operação [excluirDespesa](Operação-excluirDespesa)
 
-> Operação [consultarDespesas](Operação-consultarDespesas)
+> Operação [listarDespesas](Operação-listarDespesas)
