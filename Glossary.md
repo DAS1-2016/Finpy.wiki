@@ -23,66 +23,23 @@ Atualmente, não consta referências utilizadas no contexto deste artefato
 
 ## Definições do Contexto de Projeto
 
-### [A](X)
+### [A](Glossary%3A-%5BA%5D)
 > AUP
 
-### FGA
-**F**aculdade UnB **Ga**ma
+### [D](Glossary%3A-%5BD%5D)
+> Despesa
 
-![FGA](http://fga.unb.br/designs/themes/unb-gama/images/logo.png)
+### [E](Glossary%3A-%5BE%5D)
+> EqLibra
 
-> **Descrição**: Campus da [Universidade de Brasília](Glossary#unb) que contempla cinco graduações da área de engenharia, incluindo a Engenharia de _Software_. Sua localização é na cidade satélite Gama do Distrito Federal, no Brasil.
+### [F](Glossary%3A-%5BF%5D)
+> FGA
 
-> **Referência**: http://fga.unb.br/guia-fga/sobre
+### [R](Glossary%3A-%5BR%5D)
+> RUP
 
-***
-
-### UnB
-**Un**iversidade de **B**rasília
-
-![UnB](http://www.unb.br/img/logo-unb.jpg)
-
-> **Descrição**: Principal e única universidade pública federal de Brasília, possui hoje quatro campus localizados em cidades satélites distintas do Distrito Federal, incluindo o [campus do Gama](Glossary#fga), e contempla mais de quarenta cursos de graduação.
-
-> **Referência**: http://www.unb.br/estude_na_unb
-
-***
-
-### RUP
-**R**ational **U**nified **P**rocess (Processo Unificado Rational)
-
-IBM **R**ational **U**nified **P**rocess (Proceso Unificado IBM Rational)
-
-![RUP](http://2.bp.blogspot.com/-_77AzcQJIt8/TmjG3ZGyIqI/AAAAAAAAAAg/DiZVaGXn9nQ/s300/rup_logo.jpg)
-
-> **Descrição**: Processo proprietário de engenharia de _software_ criado pela Rational Software Corporation, adquirida pela IBM, ganhando um novo nome IRUP que agora é uma abreviação de IBM Rational Unified Process e tornando-se uma vertente na área de _software_, fornecendo técnicas a serem seguidas pelos membros da equipe de desenvolvimento de _software_ com o objetivo de aumentar a sua produtividade no processo de desenvolvimento.
-
-> **Referência**: http://pt.wikipedia.org/wiki/IBM_Rational_Unified_Process
-
-***
-
-### EqLibra
-**E**qLibra - Sistema de Gerenciamento Financeiro
-
-> **Descrição**: Nome da solução de software para o projeto vigente.
-
-***
-
-### Receita
-
-> **Descrição**: Receitas são todos os recursos provenientes da venda de mercadorias ou de uma prestação de serviços.
-
-> **Referência**: http://www.significados.com.br/receitas-e-despesas/
-
-***
-
-### Despesa
-
-> **Definição**: Despesa é todo o gasto de caráter geral, relacionado com a administração e vendas, como por exemplo juros, multas, material de escritório, etc.
-
-> **Referência**: http://www.significados.com.br/receitas-e-despesas/
-
-***
+### [U](Glossary%3A-%5BU%5D)
+> UnB
 
 ### COW
 **C**lusters of **W**orkstations
