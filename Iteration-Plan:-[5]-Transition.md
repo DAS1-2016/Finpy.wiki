@@ -4,7 +4,7 @@
 
 ## Finalidade
 
-> Tal sessão será desenvolvida durante a execução da [Iteração #07](https://github.com/KanJam/Finpy/wiki/Iteration-Plan:-%5B7%5D-Elaboration).
+> Tal sessão será desenvolvida durante a execução da [Iteração #04](https://github.com/KanJam/Finpy/wiki/Iteration-Plan:-%5B4%5D-Construction).
 
 ## Escopo
 
@@ -23,17 +23,17 @@ O **Plano de Iteração: Transição** foi desenvolvido em conformidade com os o
 
 # Plano
 
-> Tal sessão será desenvolvida durante a execução da [Iteração #07](https://github.com/KanJam/Finpy/wiki/Iteration-Plan:-%5B7%5D-Elaboration).
+> Tal sessão será desenvolvida durante a execução da [Iteração #04](https://github.com/KanJam/Finpy/wiki/Iteration-Plan:-%5B4%5D-Construction)..
 
 ## Tarefas da Iteração
 
 A tabela a seguir ilustra as tarefas com as respectivas datas de início e término planejadas
 
-> Tal sessão será desenvolvida durante a execução da [Iteração #07](https://github.com/KanJam/Finpy/wiki/Iteration-Plan:-%5B7%5D-Elaboration).
+> Tal sessão será desenvolvida durante a execução da [Iteração #04](https://github.com/KanJam/Finpy/wiki/Iteration-Plan:-%5B4%5D-Construction)..
 
 Os seguintes produtos liberados ou artefatos serão gerados, mantidos ou revisados durante a **Iteração: Transição**:
 
-> Tal sessão será desenvolvida durante a execução da [Iteração #07](https://github.com/KanJam/Finpy/wiki/Iteration-Plan:-%5B7%5D-Elaboration).
+> Tal sessão será desenvolvida durante a execução da [Iteração #04](https://github.com/KanJam/Finpy/wiki/Iteration-Plan:-%5B4%5D-Construction)..
  
 ## Recursos
 
@@ -48,11 +48,11 @@ Por ser um projeto de fins acadêmicos, o análise e necessidade de recursos fin
 ## Casos de Uso
 
 > Até o atual momento, não foram priorizados os [casos de uso](Specification-Use-Cases) para essa iteração.
-> Tal sessão será desenvolvida durante a execução da [Iteração #07](https://github.com/KanJam/Finpy/wiki/Iteration-Plan:-%5B7%5D-Elaboration).
+> Tal sessão será desenvolvida durante a execução da [Iteração #04](https://github.com/KanJam/Finpy/wiki/Iteration-Plan:-%5B4%5D-Construction)..
 
 ## Critérios de Avaliação
 
-> Tal sessão será refinada durante a execução da [Iteração #07](https://github.com/KanJam/Finpy/wiki/Iteration-Plan:-%5B7%5D-Elaboration).
+> Tal sessão será refinada durante a execução da [Iteração #04](https://github.com/KanJam/Finpy/wiki/Iteration-Plan:-%5B4%5D-Construction)..
 
 Cada produto liberado desenvolvido durante a iteração será revisado e estará sujeito à aprovação da equipe.
 
