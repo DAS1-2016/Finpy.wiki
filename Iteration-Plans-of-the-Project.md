@@ -65,13 +65,11 @@ A tabela abaixo relaciona os casos de uso selecionados com as justificativas par
 | UC | Nome UC | Prioridade | Justificativa |
 |:-----:|:----------------------------------:|:----------:|:-------------:|
 | UC-01 | Efetuar Login | Alta | 1, 2, 3 |
-| UC-02 | Manter/Registrar Dados Pessoais | Média | 1, 3 |
-| UC-03 | Cadastrar,na Aplicação | Alta | 1, 2, 3 |
+| UC-02 | Atualizar Dados Pessoais | Média | 1, 3 |
+| UC-03 | Cadastrar na Aplicação | Alta | 1, 2, 3 |
 | UC-04 | Visualizar Dicas Financeiras | Baixa | 2 |
-| UC-05 | Registrar Receitas / Despesas | Média | 2, 3 |
+| UC-05 | Manter Receita / Despesa | Alta| 1, 2, 3 |
 | UC-06 | Manter Categoria de Lançamento | Alta | 1, 2, 3 |
-| UC-07 | Manter Débitos | Média | 1, 3 |
-| UC-08 | Efetuar Consultas Gerais | Média | 2, 3 |
-| UC-09 | Realizar Simulação de Aquisição | Baixa | 3 |
-| UC-10 | Realizar Simulação de Investimento | Baixa | 3 |
-| UC-11 | Manter Usuários do Sistemas | Alta | 1, 2, 3 |
+| UC-07 | Efetuar Consultas Gerais | Média | 2, 3 |
+| UC-08 | Realizar Simulação de Investimento | Baixa | 3 |
+| UC-09 | Manter Usuários do Sistemas | Alta | 1, 2, 3 |
