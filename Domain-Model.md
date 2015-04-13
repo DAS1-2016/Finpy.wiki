@@ -14,7 +14,7 @@ Este documento se trata de uma representação visual das classes conceituais do
 
 | **Nome do Campo** |  **Tamanho**  |  **Tipo**  |   **Descrição**          
 |-------------------|:-------------:|:----------:|:---------------------------------:|
-|   André Guedes   | [@Kavospus] | (https://github.com/Kavospus)           | andrebsguedes@gmail.com    |
+|   codigoDF        |  8 caracteres | Integer    | Campo único referente a tabela dicas finaceiras |
 | Augusto Modesto  | [@modestoo]           | (https://github.com/modestoo)           | augusto.modestoo@gmail.com |
 | Jonathan Moraes  | [@arkye]      |(https://github.com/arkye)                 | arkye@hotmail.com.br       |
 | Matheus Ferraz   | [@MatheusFerraz]      |(https://github.com/MatheusFerraz) | matheus.herlan@gmail.com   |
