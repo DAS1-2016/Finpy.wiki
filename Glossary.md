@@ -58,84 +58,27 @@ Atualmente, não consta referências utilizadas no contexto deste artefato
 
 > Browser
 
-### CSS
+### [C](Glossary%3A-%5BC%5D)
+> CSS
 
-> **Descrição**: Folha de estilo em cascata é um mecanismo simples para adicionar estilos (p.ex., fontes, cores, espaçamentos) aos documentos Web.
+### [F](Glossary%3A-%5BF%5D)
+> FAQ
 
-> **Referência**:   Disponível em: http://www.maujor.com/index.php
+> FGA
 
-***
+> Framework
 
-### Device
+### [H](Glossary%3A-%5BH%5D)
+> HTML
 
-> **Descrição**: É um componente de hardware que pode enviar ou receber dados.
+### [J](Glossary%3A-%5BJ%5D)
+> JavaScript
 
-***
 
-### Default
+### [P](Glossary%3A-%5BP%5D)
+> Python
 
-> **Descrição**: É normalmente um comportamento com significado padrão ou de algo já previamente definido.
+### [W](Glossary%3A-%5BW%5D)
+> Web Page
 
-***
-
-### Django
-
-> **Descrição**: Django é um framework para desenvolvimento rápido para web, escrito em Python, que utiliza o padrão MTV (model - template - view). Foi criado originalmente como sistema para gerenciar um site jornalístico na cidade de Lawrence, no Kansas. Tornou-se um projeto de código aberto e foi publicado sob a licença BSD em 2005.
-
-> **Referência**:   Django Brasil. Disponível em: http://www.djangobrasil.org/
-
-***
-
-### FAQ
-
-> **Descrição**: FAQ ou Frequently Asked Questions (Perguntas mais Frequentes) é uma lista de perguntas e respostas mais frequentemente feitas pelos usuários de uma dada aplicação.
-
-***
-
-### Framework
-
-> **Descrição**: Framework é um conjunto de classes que colaboram para realizar uma responsabilidade para um domínio de um subsistema da aplicação.
-
-> **Referência**:   Fayad e Schmidt. Disponível em: http://reuse.cos.ufrj.br/wdra2007/images/artigos/30385.pdf
-
-***
-
-### HTML
-
-> **Descrição**: HTML ou HyperText Markup Language (Linguagem de Marcação de Hipertexto) é uma linguagem de marcação utilizada para produzir páginas na Web. Documentos HTML podem ser interpretados por navegadores. Essa tecnologia é fruto da junção entre os padrões HyTime e SGML.
-
-> **Referência**:  Disponível em: http://www.linhadecodigo.com.br/artigo/81/html-basico.aspx
-
-***
-
-### JavaScript
-
-> **Descrição**: Framework é um conjunto de classes que colaboram para realizar uma responsabilidade para um domínio de um subsistema da aplicação.
-
-> **Referência**:   Fayad e Schmidt. Disponível em: http://reuse.cos.ufrj.br/wdra2007/images/artigos/30385.pdf
-
-***
-
-### Página Web
-
-> **Descrição**: É uma "página" na world wide web, geralmente em formato HTML e com ligações de hipertexto que permitem a navegação de uma página, ou secção, para outra.
-
-> **Referência**:   Disponível em: http://pt.wikipedia.org/wiki/Página_web
-
-***
-
-### Python
-
-> **Descrição**: Python é uma linguagem de programação de alto nível, interpretada, imperativa, orientada a objetos, funcional, de tipagem dinâmica e forte lançada por Guido van Rossum em 1991.
-
-> **Referência**:  Python Software Foundation Fonte do Python.
-
-***
-
-### Web Standards
-
-> **Descrição**: Web Standards é um conjunto de normas, diretrizes, recomendações, notas, artigos, tutoriais e afins de caráter técnico, produzidos pelo W3C e destinados a orientar fabricantes, desenvolvedores e projetistas para o uso de práticas que possibilitem a criação de uma Web acessível a todos, independentemente dos dispositivos usados ou de suas necessidades especiais.
-
-> **Referência**:  Disponível em: http://www.maujor.com/index.php
-
-***
+> Web Standards
