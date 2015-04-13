@@ -1,0 +1,17 @@
+> _We write the artifacts in brazilian portuguese language. If you want a feedback about this artifact, feel free to ask! We'll take an effort to bring an abstract to you ;)_
+
+## Termos Iniciados Com **A**
+
+### AUP
+**A**gile **U**nified **P**rocess (Processo Unificado Ágil)
+
+![AUP](http://www.ambysoft.com/artwork/logoAgileUP.gif)
+
+> **Descrição**: Uma versão simplificada do [Rational Unified Process](Glossary#rup). Descreve uma simples e amigável abordagem para desenvolvimento de aplicações de software utilizando de técnicas ágeis e conceitos que ainda permanecem verdadeiros do [Rational Unified Process](Glossary#rup). Descontinuado em 2006.
+
+> **Referência**: http://www.ambysoft.com/unifiedprocess/agileUP.html
+
+***
+
+### Sumário do Glossário
+> [[A]](Glos
