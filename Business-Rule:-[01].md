@@ -1,6 +1,10 @@
 > _We write the artifacts in brazilian portuguese language. If you want a feedback about this artifact, feel free to ask! We'll take an effort to bring an abstract to you ;)_
 
-Sumário de Regras de Negócio
+## RN01: Caractere especial de Exibição
+
+O campo senha, ao ser digitado qualquer informação, não deve aparecer o que foi digitado, mas sim “*” no lugar dos caracteres informados.
+
+### Sumário de Regras de Negócio
 > RN01: Caractere especial de exibição
 
 > RN02: [O usuário não pode alterar seu nome de usuário](Business-Rule%3A-%5B02%5D)
