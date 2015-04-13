@@ -76,7 +76,9 @@ Por ser um projeto de fins acadêmicos, o análise e necessidade de recursos fin
 
 ## Casos de Uso
 
-> Até o atual momento, não foram priorizados os [casos de uso](Specification-Use-Cases) para essa iteração.
+* UC-05: [Manter Receitas/Despesas](UC-05)
+
+* UC-06: [Manter Categorias de Lançamento](UC-06)
 
 ## Critérios de Avaliação
 
