@@ -7,6 +7,7 @@
 Este documento se trata de uma representação visual das classes conceituais do domínio em questão (contexto de finanças pessoais).
 
 **Diagrama - Modelo de Domínio**
-![Domain Model](https://cloud.githubusercontent.com/assets/5445782/7108371/9c9e4148-e15a-11e4-8b57-b5088faacdbd.png)
+
+![Model domain](https://cloud.githubusercontent.com/assets/5445782/7109718/0e7dabfe-e17a-11e4-8919-a76aa0088c79.png)
 
 # Dicionário de Dados (Modelo de Domínio)
