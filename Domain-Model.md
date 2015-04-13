@@ -19,3 +19,20 @@ Este documento se trata de uma representação visual das classes conceituais do
 |   codigoDF        |  8 caracteres | Integer    | Campo único referente a tabela dicas financeiras |
 |   titulo          |  120 caracteres | String   | Titulo da dica financeira |
 |   descricao       |  500 caracteres | String   | Descrição/Detalhamento da dica financeira |
+
+
+## **Usuário**
+
+| **Nome do Campo** |  **Tamanho**  |  **Tipo**  |   **Descrição**          
+|-------------------|:-------------:|:----------:|:---------------------------------:|
+|   nome            |  50 caracteres | String    | Nome do usuário da aplicação |
+|   sobrenome       |  120 caracteres | String   | Sobrenome do usuário da aplicação |
+|   nomeUsuario     |  50 caracteres | String    | Nome utilizado para efetuar login |
+|   senha           |  16 caracteres | String    | Senha utilizada para autenticar entrada no soft |
+|   cpf             |  11 caracteres | String    | CPF do usuário |
+|   rg              |  15 caracteres | String    | Registro Geral do usuário |
+|   email           |  30 caracteres | String    | E-mail do usuário |
+|   orgaoExpedidor  |  2 caracteres  | String    | Órgão emissor da o RG / CNH|
+|   profissao       |  20 caracteres | String    | Profissão do usuário |
+|   organizacao     |  30 caracteres | String    | Nome da empresa para o qual trabalha|
+
