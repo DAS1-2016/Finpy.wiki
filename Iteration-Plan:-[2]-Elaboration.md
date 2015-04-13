@@ -33,11 +33,11 @@ A tabela a seguir ilustra as tarefas com as respectivas datas de início e térm
 |:------:|:-------:|:----------------------------------------------------------------------------------:|:------------------:|
 | 30/03 | 30/03 | Reunião de distribuição de atividades | Todos |
 | 01/04 | 01/04 | Reunião de priorização de Casos de Uso | Todos |
-| 01/04 | 03/04 | Construção do Modelo de Domínio | À Ser Definido |
-| 02/04 | 05/04 | Construção do Diagrama de Sequências | À Ser Definido |
-| 03/04 | 05/04 | Contratos de Operações | À Ser Definido |
+| 01/04 | 03/04 | Construção do Modelo de Domínio | Todos |
+| 02/04 | 05/04 | Construção do Diagrama de Sequências | Jonathan |
+| 03/04 | 05/04 | Contratos de Operações | Matheus |
 | 05/04 | 05/04 | Reunião de Revisão de Iteração | Todos |
-| 01/04 | 05/04 | Implementação dos casos de usos priorizados | À Ser Definido |
+| 01/04 | 05/04 | Implementação dos casos de usos priorizados | Todos |
 | 05/04 | 05/04 | Reunião de validação da iteração | Todos |
 
 Os seguintes produtos liberados ou artefatos serão gerados, mantidos ou revisados durante a **Iteração: Elaboração**:
@@ -54,9 +54,9 @@ Os seguintes produtos liberados ou artefatos serão gerados, mantidos ou revisad
 | [Repositório Finpy](https://github.com/KanJam/Finpy/) | Repositório de código do projeto na plataforma GitHub | André |
 | [Kanban](https://waffle.io/kanjam/finpy) | Quadro virtual utilizado para controle de atividades do projeto, voltado para desenvolvimento do produto e código. Mantido na plataforma Waffle | André |
 | [Glossário](Glossary) | É uma lista alfabética de termos de um determinado domínio de conhecimento com a definição destes termos | Jonathan |
-| Modelo de Domínio | Representa a compreensão e informação adquirida acerca do domínio. | À Ser Definido |
-| Diagrama de Sequências | Diagrama usado em [UML](UML), representando a sequência de processos (mais especificamente, de mensagens passadas entre objetos) em um programa de computador. | À Ser Definido |
-| Contratos de Operações | Descreve o resultado da execução de uma operação de sistema em termos de mundanças de estado de objetos do domínio ("o que" e não "como") e não deve contemplar ações específicas. | À Ser Definido |
+| Modelo de Domínio | Representa a compreensão e informação adquirida acerca do domínio. | Todos |
+| Diagrama de Sequências | Diagrama usado em [UML](UML), representando a sequência de processos (mais especificamente, de mensagens passadas entre objetos) em um programa de computador. | Jonathan |
+| Contratos de Operações | Descreve o resultado da execução de uma operação de sistema em termos de mundanças de estado de objetos do domínio ("o que" e não "como") e não deve contemplar ações específicas. | Matheus |
  
 ## Recursos
 
