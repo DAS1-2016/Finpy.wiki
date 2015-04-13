@@ -35,4 +35,19 @@ Este documento se trata de uma representação visual das classes conceituais do
 |   orgaoExpedidor  |  2 caracteres  | String    | Órgão emissor da o RG / CNH|
 |   profissao       |  20 caracteres | String    | Profissão do usuário |
 |   organizacao     |  30 caracteres | String    | Nome da empresa para o qual trabalha|
+|   nome            |  8 caracteres  | Integer   | Campo único referente a tabela dicas financeiras |
+|   sobrenome       |  120 caracteres | String   | Titulo da dica financeira |
+|   nomeUsuario     |  500 caracteres | String   | Descrição/Detalhamento da dica financeira |
 
+
+## **Lancamento**
+
+| **Nome do Campo** |  **Tamanho**  |  **Tipo**  |   **Descrição**          
+|-------------------|:-------------:|:----------:|:---------------------------------:|
+|   fonte           |  50 caracteres| String     | Fonte da aquisição de dados |
+|   valor           |  10 caracteres| Double     | Valor do lançamento |
+|   dataVencimento  |  8 caracteres | Date       | Data de pagamento do lançamento  |
+|   dataLancamento  |  8 caracteres | Date       | Data de lançamento |
+|   descricao       |  150 caracteres | String   | Detalhamento do lançamento |
+|   quantidadeParcelas |  5 caracteres | Integer | Quantidade de parcelas do lançamento |
+|   periodicidade   |  30 caracteres | Periodicidade| De quanto em quanto tempo o lançamento é efetuado |
