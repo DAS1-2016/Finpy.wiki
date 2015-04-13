@@ -35,9 +35,7 @@ Este documento se trata de uma representação visual das classes conceituais do
 |   orgaoExpedidor  |  2 caracteres  | String    | Órgão emissor da o RG / CNH|
 |   profissao       |  20 caracteres | String    | Profissão do usuário |
 |   organizacao     |  30 caracteres | String    | Nome da empresa para o qual trabalha|
-|   nome            |  8 caracteres  | Integer   | Campo único referente a tabela dicas financeiras |
-|   sobrenome       |  120 caracteres | String   | Titulo da dica financeira |
-|   nomeUsuario     |  500 caracteres | String   | Descrição/Detalhamento da dica financeira |
+
 
 
 ## **Lancamento**
@@ -45,7 +43,7 @@ Este documento se trata de uma representação visual das classes conceituais do
 | **Nome do Campo** |  **Tamanho**  |  **Tipo**  |   **Descrição**          
 |-------------------|:-------------:|:----------:|:---------------------------------:|
 |   fonte           |  50 caracteres| String     | Fonte da aquisição de dados |
-|   valor           |  10 caracteres| Double     | Valor do lançamento |
+|   valor           |  10 caracteres| Float     | Valor do lançamento |
 |   dataVencimento  |  8 caracteres | Date       | Data de pagamento do lançamento  |
 |   dataLancamento  |  8 caracteres | Date       | Data de lançamento |
 |   descricao       |  150 caracteres | String   | Detalhamento do lançamento |
@@ -70,3 +68,13 @@ Este documento se trata de uma representação visual das classes conceituais do
 |   Periocididade   |  25 caracteres| Enum       | Campo referente a uma periodicidade podendo ser diária, semanal, mensal, bimestral, trimestral, semestral e anual|
 
 
+## **Investimento**
+
+| **Nome do Campo** |  **Tamanho**  |  **Tipo**  |   **Descrição**          
+|-------------------|:-------------:|:----------:|:---------------------------------:|
+| codigoInvestimento|  8 caracteres | Integer    | Campo único referente a tabela investimento  |
+|   valorInvestido  |  12 caracteres| Float      | Valor investido inicialmente|
+|   juros           |  12 caracteres | Float     | Juros calculas para a aquisição  |
+|   parcela         |  12 caracteres| Integer    | Quantidade de Parcelas do investimento |
+| periodicidadeJuros|  8 caracteres | Periodicidade| Período de carência de juros |
+|periodicidadeParcelas| 8 caracteres| Periodicidade | Período de carência de parcelas do investimento  |
