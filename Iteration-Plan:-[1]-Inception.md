@@ -76,7 +76,7 @@ Por ser um projeto de fins acadêmicos, o análise e necessidade de recursos fin
 Foram considerados para essa iteração a implementação dos seguintes [casos de uso](Specification-Use-Cases):
 
 * [UC-01](UC 01): Efetuar Login;
-* [UC-02](UC 02): Registrar Dados Pessoais;
+* [UC-02](UC 02): Atualizar Dados Pessoais;
 * [UC-03](UC 03): Cadastrar na Aplicação;
 
 ## Critérios de Avaliação
