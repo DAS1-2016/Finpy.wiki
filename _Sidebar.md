@@ -2,6 +2,10 @@
 
 [Business Rules](Business-Rules)
 
+[Domain Model](Domain Model)
+
+[Operation Contracts](Operation Contracts)
+
 [Glossary](Glossary)
 
 [Iteration Plans of The Project](Iteration-Plans-of-the-Project)
@@ -11,8 +15,6 @@
 [Supplementary Specifications](Supplementary-Specifications)
 
 [Vision Document](Vision Document)
-
-[Domain Model](Domain Model)
 
 # Code Documents
 
