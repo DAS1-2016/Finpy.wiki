@@ -14,6 +14,8 @@ Este documento se trata de uma representação visual das classes conceituais do
 
 ## **Dicas Financeiras**
 
+> Entidade responsável por guardar as dicas financeiras cadastradas na aplicação.
+
 | **Nome do Campo** |  **Tamanho**  |  **Tipo**  |   **Descrição**          
 |-------------------|:-------------:|:----------:|:---------------------------------:|
 |   codigoDF        |  8 caracteres | Integer    | Campo único referente a tabela dicas financeiras |
@@ -21,7 +23,9 @@ Este documento se trata de uma representação visual das classes conceituais do
 |   descricao       |  500 caracteres | String   | Descrição/Detalhamento da dica financeira |
 
 
-## **Usuário**
+## **Usuario**
+
+> Entidade responsável por instanciar os dados de cada usuário cadastrado na aplicação.
 
 | **Nome do Campo** |  **Tamanho**  |  **Tipo**  |   **Descrição**          
 |-------------------|:-------------:|:----------:|:---------------------------------:|
@@ -37,8 +41,9 @@ Este documento se trata de uma representação visual das classes conceituais do
 |   organizacao     |  30 caracteres | String    | Nome da empresa para o qual trabalha|
 
 
-
 ## **Lancamento**
+
+> Entidade responsável por registrar uma receita ou despesa na aplicação.
 
 | **Nome do Campo** |  **Tamanho**  |  **Tipo**  |   **Descrição**          
 |-------------------|:-------------:|:----------:|:---------------------------------:|
@@ -53,6 +58,8 @@ Este documento se trata de uma representação visual das classes conceituais do
 
 ## **Categoria**
 
+> Entidade responsável por atribuir categorias aos lançamentos cadastrados.
+
 | **Nome do Campo** |  **Tamanho**  |  **Tipo**  |   **Descrição**          
 |-------------------|:-------------:|:----------:|:---------------------------------:|
 |   codigoCategoria |  8 caracteres | String     | Campo único referente a tabela categoria  |
@@ -62,6 +69,8 @@ Este documento se trata de uma representação visual das classes conceituais do
 
 ## **Periodicidade**
 
+> Entidade responsável por registrar a periodicidade de cada lançamento / investimento.
+
 | **Nome do Campo** |  **Tamanho**  |  **Tipo**  |   **Descrição**          
 |-------------------|:-------------:|:----------:|:---------------------------------:|
 | codigoPeriodicidade |  8 caracteres| String    | Campo único referente a tabela periodicidade  |
@@ -69,6 +78,8 @@ Este documento se trata de uma representação visual das classes conceituais do
 
 
 ## **Investimento**
+
+> Entidade responsável por simular investimentos a partir de alguns informações oferecidas.
 
 | **Nome do Campo** |  **Tamanho**  |  **Tipo**  |   **Descrição**          
 |-------------------|:-------------:|:----------:|:---------------------------------:|
