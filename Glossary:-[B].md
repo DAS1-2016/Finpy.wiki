@@ -4,7 +4,7 @@
 
 
 ### Banco de Dados ou Base de Dados
-![Banco de Dados](http://www.lsti.com.br/wp-content/uploads/2013/06/banco-de-Dados1.png)
+![Banco de Dados](http://s3.amazonaws.com/magoo/ABAAAA-ZcAH-0.jpg)
 > **Descrição**: Banco de Dados ou base de dados é uma coleção de dados logicamente coerente que possui um significado implícito cuja interpretação e dada por uma determinada aplicação. Representa abstratamente uma parte do mundo real, conhecida como Mini-Mundo que é de interesse de uma determinada aplicação.
 
 > **Referência**:   Universidade Federal de Mato Grosso do Sul - Disponível em: http://www.dct.ufms.br/~edson/bd1/bd1.pdf.
