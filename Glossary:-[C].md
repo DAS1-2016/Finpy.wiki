@@ -9,11 +9,19 @@
 ***
 
 ### COW
-**C**lusters **o**f **W**orkstations
+**C**lusters **o**f **W**orkstations (Máquinas Agregadas)
 
 > **Definição**: Estes consistem em estações de trabalho padrão conectados por redes. Dessa forma, são amplamente utilizados como servidor web de Internet.
 
 > **Referência**: Andrew S. Tanenbaum. Organização Estruturada de Computadores.
+
+***
+
+### CSS
+**C**ascading **S**tyle **S**heets (Folhas de Estilo em Cascata)
+> **Descrição**: Folha de estilo em cascata é um mecanismo simples para adicionar estilos (p.ex., fontes, cores, espaçamentos) aos documentos Web.
+
+> **Referência**:   Disponível em: http://www.maujor.com/index.php
 
 ***
 
