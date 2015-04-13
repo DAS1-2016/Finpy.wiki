@@ -2,6 +2,12 @@
 
 ## Termos Iniciados Com C
 
+### Categoria de Lançamentos
+
+> **Definição**: Estabelecimento da classificação da natureza de uma determinada receita ou despesa.
+
+***
+
 ### COW
 **C**lusters **o**f **W**orkstations
 
