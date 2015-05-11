@@ -8,7 +8,7 @@ Este documento se trata de uma representação visual das classes conceituais do
 
 **Diagrama - Modelo de Domínio - Versão Atual**
 
-![Model domain - Current](AQUIMODESTO)
+![Model domain - Current](https://cloud.githubusercontent.com/assets/5445782/7558645/846f6a8a-f77f-11e4-8e95-5b45de28687a.png)
 
 **Diagrama - Modelo de Domínio - Versão da Iteração 02 à Iteração 04**
 

@@ -24,8 +24,6 @@ Este documento está organizado pelas seguintes seções:
 
 * **Visão de Implementação:** Descreve a estrutura geral do modelo de implementação definindo as regras que determinam a inclusão em uma camada específica.
 
-* **Qualidade:** Descreve a contribuição da arquitetura do software para os recursos do sistema.
-
 # Representação da Arquitetura
 
 Basicamente, para o desenvolvimento do EqLibra, foi considerado a arquitetura sugerida pelo framework Django e aplicações de padrões de projeto, mais especificamente, os padrões GRASP (Padrões de Software para Atribuição de Responsabilidade Geral).
@@ -42,14 +40,4 @@ Contudo, mediante ao paradigma de organização do framework, visões foram abst
 
 # Visão Lógica
 
-# Qualidade
-
-Com a arquitetura proposta neste documento, é possível destacar as margens de qualidade que é proposta para a criação da aplicação, baseado no escopo de visão e missão descritos no Documento de Visão. São eles:
-
-* **Qualidade de Usabilidade:** Deve ser de fácil acesso e de fácil utilização para o usuário.
-
-* **Qualidade de Implementação:** Deve respeitar o escopo de arquitetura aqui descrito, utilizando de ações condizentes com a Engenharia de Software aqui descrito.
-
-* **Qualidade de Manutenibilidade:** Em conformidade com a implementação, a manutenibilidade deve utilizar de ações condizentes com a Engenharia de Software.
-
-* **Qualidade de Confiabilidade:** Deve possuir alto grau de cobertura de código.
+Como já mencionado, a aplicação desenvolvida baseia-se em uma arquitetura dividida em camadas. Com a utilização da linguagem Python, segundo critérios do framework Django, é possível a organização dessas camadas baseadas em pacotes (packages). A figura a seguir ilustra a arquitetura do sistema e as setas indicam as dependências entre os pacotes.
