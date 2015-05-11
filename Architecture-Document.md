@@ -36,8 +36,28 @@ A arquitetura Django é vagamente baseada no padrão MVC (Model-View-Controller)
 
 É importante ressaltar que a camada Controller de MVC possui uma interpretação distinta no framework Django. Nesse caso, o framework vê como a própria estrutura, determinando a visualização apropriada para a qual enviar requisições, conforme definido na configuração de URL's.
 
-Contudo, mediante ao paradigma de organização do framework, visões foram abstraídas, aplicando os padrões de projeto GRASP. Será possível visualizar na seção subsequente a visão lógica do sistema.
+Contudo, mediante ao paradigma de organização do framework, visões foram abstraídas, aplicando os padrões de projeto GRASP. Dessa maneira, foi possível obter uma representação MVC e, em adicional, garantir boas práticas de projeto.
 
 # Visão Lógica
 
 Como já mencionado, a aplicação desenvolvida baseia-se em uma arquitetura dividida em camadas. Com a utilização da linguagem Python, segundo critérios do framework Django, é possível a organização dessas camadas baseadas em pacotes (packages). A figura a seguir ilustra a arquitetura do sistema e as setas indicam as dependências entre os pacotes.
+
+Figura 1 - Diagrama de Pacotes
+
+[[images/Packages.png]]
+
+Os pacotes "Atribuidor" e "Direcionador" foram pensados a partir da aplicação do padrão GRASP da Indireção, que evita o acoplamento direto. No caso do pacote "Atribuidor", foi pensado um novo arquivo, o "displays.py", responsável pela estruturação e exibição de informações. Os demais arquivos, "forms.py", "urls.py" e "admin.py" são implementações do framework Django. Como retratado anteriormente, uma abstração foi realizada para aplicação dos padrões GRASP, bem como adequação à um MVC mais formal.
+
+# Visão de Implementação
+
+A visão de implementação prevê como os componentes do aplicativo serão distribuídos em suas respectivas camadas. Essas camadas (View, Model e Controller) foram adotadas pelo fato de trazerem uma organização estrutural dos componentes do sistema como um todo, aumentando a coesão e diminuindo o acoplamento, além de prover facilidade na divisão de atividades e manutenibilidade, pois cria padrões bem definidos de implementação.
+
+A seguir, será possível contemplar imagens acerca da visão de implementação para modelos e para as controladoras.
+
+Figura 2 - Diagrama de Classes - Modelos
+
+[[images/Modelos.PNG]]
+
+Figura 3 - Diagrama de Classes - Controladoras
+
+[[images/Controladoras.PNG]]
