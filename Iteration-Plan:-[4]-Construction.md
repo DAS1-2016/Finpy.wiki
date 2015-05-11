@@ -4,7 +4,7 @@
 
 ## Finalidade
 
-Este Plano de Iteração descreve os planos detalhados para a quarta iteração do projeto, segunda da fase de Elaboração. Durante essa iteração o sistema será amplamente desenvolvido, focando na excelência e objetivando a construção das funcionalidades significativas elicitadas durante as iterações anteriores. Além disso, por trabalharmos no contexto do [AUP](Glossary#aup), desenvolveremos também a quarta _build_ do sistema.
+Este Plano de Iteração descreve os planos detalhados para a quarta iteração do projeto, segunda da fase de Construção. Durante essa iteração o sistema será amplamente desenvolvido, focando na excelência e objetivando a construção das funcionalidades significativas elicitadas durante as iterações anteriores. Além disso, por trabalharmos no contexto do [AUP](Glossary#aup), desenvolveremos também a quarta _build_ do sistema.
 
 ## Escopo
 
