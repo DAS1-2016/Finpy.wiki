@@ -79,14 +79,17 @@ Este documento se trata de uma representação visual das classes conceituais do
 |   tipoBalanco     |  30 caracteres | Enum     | Tipo do balanceamento  |
 
 
-## **Periodicidade**
+## **Financa**
 
-> Entidade responsável por registrar a periodicidade de cada lançamento / investimento.
+> Entidade responsável por registrar apenas os campos da simulação que estão relacionados ao usuário.
 
 | **Nome do Campo** |  **Tamanho**  |  **Tipo**  |   **Descrição**          
 |-------------------|:-------------:|:----------:|:---------------------------------:|
-| codigoPeriodicidade |  8 caracteres| String    | Campo único referente a tabela periodicidade  |
-|   Periocididade   |  25 caracteres| Enum       | Campo referente a uma periodicidade podendo ser diária, semanal, mensal, bimestral, trimestral, semestral e anual|
+| simulacoesInvestimento[] |  --- | SimulacaoInvestimento    | Simulações realizadas pelo usuário  |
+| lancamentos[] |  --- | Lancamento   | Lançamentos oriundos das simulações registro pelo usuário  |
+| valorTotalLancamentos |  30 caracteres| float    | Valor total dos lançamentos  |
+| caixaAtual |  30 caracteres| float   | Valor do caixa atual  |
+| periocididade   |  30 caracteres| Enum      | Campo referente a uma periodicidade podendo ser diária, semanal, mensal, bimestral, trimestral, semestral e anual|
 
 
 ## **SimulacaoInvestimento**
