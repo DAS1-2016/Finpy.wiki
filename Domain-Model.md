@@ -22,7 +22,6 @@ Este documento se trata de uma representação visual das classes conceituais do
 
 | **Nome do Campo** |  **Tamanho**  |  **Tipo**  |   **Descrição**          
 |-------------------|:-------------:|:----------:|:---------------------------------:|
-|   codigoDF        |  8 caracteres | Integer    | Campo único referente a tabela dicas financeiras |
 |   titulo          |  120 caracteres | String   | Titulo da dica financeira |
 |   descricao       |  500 caracteres | String   | Descrição/Detalhamento da dica financeira |
 
@@ -37,9 +36,17 @@ Este documento se trata de uma representação visual das classes conceituais do
 |   sobrenome       |  120 caracteres | String   | Sobrenome do usuário da aplicação |
 |   nomeUsuario     |  50 caracteres | String    | Nome utilizado para efetuar login |
 |   senha           |  16 caracteres | String    | Senha utilizada para autenticar entrada no soft |
+|   email           |  30 caracteres | String    | E-mail do usuário |
+
+
+## **PerfilUsuario**
+
+> Entidade responsável por instanciar os dados do Perfil do Usuário (complemento) cadastrado na aplicação.
+
+| **Nome do Campo** |  **Tamanho**  |  **Tipo**  |   **Descrição**          
+|-------------------|:-------------:|:----------:|:---------------------------------:|
 |   cpf             |  11 caracteres | String    | CPF do usuário |
 |   rg              |  15 caracteres | String    | Registro Geral do usuário |
-|   email           |  30 caracteres | String    | E-mail do usuário |
 |   orgaoExpedidor  |  2 caracteres  | String    | Órgão emissor da o RG / CNH|
 |   profissao       |  20 caracteres | String    | Profissão do usuário |
 |   organizacao     |  30 caracteres | String    | Nome da empresa para o qual trabalha|
@@ -57,8 +64,9 @@ Este documento se trata de uma representação visual das classes conceituais do
 |   dataLancamento  |  8 caracteres | Date       | Data de lançamento |
 |   descricao       |  150 caracteres | String   | Detalhamento do lançamento |
 |   quantidadeParcelas |  5 caracteres | Integer | Quantidade de parcelas do lançamento |
-|   periodicidade   |  30 caracteres | Periodicidade| De quanto em quanto tempo o lançamento é efetuado |
-
+|   periodicidade   |  30 caracteres | Enum| De quanto em quanto tempo o lançamento é efetuado |
+|   tipoValor   |  30 caracteres | Enum| Tipo do valor do lançamento |
+|   tipoParcelo   |  30 caracteres | Enum| Tipo de parcelamento do lançamento |
 
 ## **Categoria**
 
@@ -66,9 +74,9 @@ Este documento se trata de uma representação visual das classes conceituais do
 
 | **Nome do Campo** |  **Tamanho**  |  **Tipo**  |   **Descrição**          
 |-------------------|:-------------:|:----------:|:---------------------------------:|
-|   codigoCategoria |  8 caracteres | String     | Campo único referente a tabela categoria  |
 |   nome            |  50 caracteres| String     | Nome da categoria |
 |   descricao       |  150 caracteres | String   | Descrição de categoria  |
+|   tipoBalanco     |  30 caracteres | Enum     | Tipo do balanceamento  |
 
 
 ## **Periodicidade**
@@ -81,15 +89,14 @@ Este documento se trata de uma representação visual das classes conceituais do
 |   Periocididade   |  25 caracteres| Enum       | Campo referente a uma periodicidade podendo ser diária, semanal, mensal, bimestral, trimestral, semestral e anual|
 
 
-## **Investimento**
+## **SimulacaoInvestimento**
 
 > Entidade responsável por simular investimentos a partir de alguns informações oferecidas.
 
 | **Nome do Campo** |  **Tamanho**  |  **Tipo**  |   **Descrição**          
 |-------------------|:-------------:|:----------:|:---------------------------------:|
-| codigoInvestimento|  8 caracteres | Integer    | Campo único referente a tabela investimento  |
 |   valorInvestido  |  12 caracteres| Float      | Valor investido inicialmente|
 |   juros           |  12 caracteres | Float     | Juros calculas para a aquisição  |
 |   parcela         |  12 caracteres| Integer    | Quantidade de Parcelas do investimento |
-| periodicidadeJuros|  8 caracteres | Periodicidade| Período de carência de juros |
-|periodicidadeParcelas| 8 caracteres| Periodicidade | Período de carência de parcelas do investimento  |
+| periodicidadeJuros|  8 caracteres | Enum | Período de carência de juros |
+|periodicidadeParcelas| 8 caracteres| Enum | Período de carência de parcelas do investimento  |
