@@ -1,6 +1,6 @@
 > _We write the artifacts in brazilian portuguese language. If you want a feedback about this artifact, feel free to ask! We'll take an effort to bring an abstract to you ;)_
 
-## RN13: Campos a serem preenchidos pelo usuário durante a cadastro de categorias
+## RN13: Campos a serem preenchidos pelo usuário durante a cadastro ou alteração de categorias
 
 | Campo | Formato | Exceção no Formato | Espaço  Reservado |
 |-------|---------|------------|-------------------|
