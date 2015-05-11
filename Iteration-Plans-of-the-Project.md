@@ -26,13 +26,13 @@ Esta fase tem como principal objetivo a implementação de código e teste unit�
 
 * [Plano de Iteração #03](https://github.com/KanJam/Finpy/wiki/Iteration-Plan:-%5B3%5D-Construction) - Construção
 * [Plano de Iteração #04](https://github.com/KanJam/Finpy/wiki/Iteration-Plan:-%5B4%5D-Construction) - Construção
+* [Plano de Iteração #05](https://github.com/KanJam/Finpy/wiki/Iteration-Plan:-%5B5%5D-Construction) - Construção
+* [Plano de Iteração #06](https://github.com/KanJam/Finpy/wiki/Iteration-Plan:-%5B6%5D-Construction) - Construção
 
 ## Fase de Transição
 
 Esta fase tem como principais objetivos a finalização da implementação e teste e a atenção aumentada para a implantação da solução. Para esta fase foram definidos três iterações:
 
-* [Plano de Iteração #05](https://github.com/KanJam/Finpy/wiki/Iteration-Plan:-%5B5%5D-Transition) - Transição
-* [Plano de Iteração #06](https://github.com/KanJam/Finpy/wiki/Iteration-Plan:-%5B6%5D-Transition) - Transição
 * [Plano de Iteração #07](https://github.com/KanJam/Finpy/wiki/Iteration-Plan:-%5B7%5D-Transition) - Transição
 
 # Critérios de Avaliação
