@@ -1,5 +1,7 @@
 # Artifacts RUP/AUP
 
+[Architecture Document](Architecture-Document)
+
 [Business Rules](Business-Rules)
 
 [Domain Model](Domain Model)
@@ -17,9 +19,3 @@
 [Supplementary Specifications](Supplementary-Specifications)
 
 [Vision Document](Vision Document)
-
-# Code Documents
-
-Stylesheet (Soon!)
-
-PyDoc (Soon!)
