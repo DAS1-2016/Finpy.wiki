@@ -61,3 +61,9 @@ Figura 2 - Diagrama de Classes - Modelos
 Figura 3 - Diagrama de Classes - Controladoras
 
 [[images/Controladoras.PNG]]
+
+A partir da visualização das imagens é possível contemplar a aplicação de outros padrões GRASP, como Criador, Especialista, Alta Coesão e Controlador. A seguir, será possível contemplar um diagrama de sequência elaborado para a operação de efetuação do login, compreendendo a visão de implementação das classes dos pacotes "Atribuidor" e "Direcionador".
+
+Figura 4 - Diagrama de Sequência - Login
+
+[[images/Sequencia.png]]

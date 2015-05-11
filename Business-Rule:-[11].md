@@ -34,3 +34,5 @@
 > RN11: Campos no qual o administrador tem visibilidade e pode alterar
 
 > RN12: [Campo necessário para exclusão de um usuário](Business-Rule%3A-%5B12%5D)
+
+> RN13: [Campos a serem preenchidos pelo usuário durante a cadastro de categorias](Business-Rule%3A-%5B13%5D)
