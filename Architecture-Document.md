@@ -56,7 +56,7 @@ A seguir, será possível contemplar imagens acerca da visão de implementação
 
 Figura 2 - Diagrama de Classes - Modelos
 
-[[images/Modelos.PNG]]
+[[images/Model.png]]
 
 Figura 3 - Diagrama de Classes - Controladoras
 
@@ -67,3 +67,8 @@ A partir da visualização das imagens é possível contemplar a aplicação de 
 Figura 4 - Diagrama de Sequência - Login
 
 [[images/Sequencia.png]]
+
+Para finalizar, é possível contemplar o Diagrama de Colaboração, que exemplifica o posicionamento dos módulos da aplicação com relação às requisições por parte do usuário.
+
+Figura 5 - Diagrama de Colaboração
+[[images/Colaboracao.png]]
