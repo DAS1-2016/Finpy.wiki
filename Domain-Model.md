@@ -6,7 +6,11 @@
 
 Este documento se trata de uma representação visual das classes conceituais do domínio em questão (contexto de finanças pessoais).
 
-**Diagrama - Modelo de Domínio**
+**Diagrama - Modelo de Domínio - Versão Atual**
+
+![Model domain - Current](AQUIMODESTO)
+
+**Diagrama - Modelo de Domínio - Versão da Iteração 02 à Iteração 04**
 
 ![Model domain](https://cloud.githubusercontent.com/assets/5445782/7109718/0e7dabfe-e17a-11e4-8919-a76aa0088c79.png)
 
