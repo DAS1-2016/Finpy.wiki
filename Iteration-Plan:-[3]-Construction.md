@@ -4,7 +4,7 @@
 
 ## Finalidade
 
-Este Plano de Iteração descreve os planos detalhados para a terceira iteração do projeto, primeira da fase de Elaboração. Durante essa iteração o sistema será amplamente desenvolvido, focando na excelência e objetivando a construção das funcionalidades significativas elicitadas durante as iterações anteriores. Além disso, por trabalharmos no contexto do [AUP](Glossary#aup), desenvolveremos também a terceira _build_ do sistema.
+Este Plano de Iteração descreve os planos detalhados para a terceira iteração do projeto, primeira da fase de Construção. Durante essa iteração o sistema será amplamente desenvolvido, focando na excelência e objetivando a construção das funcionalidades significativas elicitadas durante as iterações anteriores. Além disso, por trabalharmos no contexto do [AUP](Glossary#aup), desenvolveremos também a terceira _build_ do sistema.
 
 ## Escopo
 
