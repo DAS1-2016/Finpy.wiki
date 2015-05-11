@@ -47,3 +47,17 @@ Figura 1 - Diagrama de Pacotes
 [[images/Packages.png]]
 
 Os pacotes "Atribuidor" e "Direcionador" foram pensados a partir da aplicação do padrão GRASP da Indireção, que evita o acoplamento direto. No caso do pacote "Atribuidor", foi pensado um novo arquivo, o "displays.py", responsável pela estruturação e exibição de informações. Os demais arquivos, "forms.py", "urls.py" e "admin.py" são implementações do framework Django. Como retratado anteriormente, uma abstração foi realizada para aplicação dos padrões GRASP, bem como adequação à um MVC mais formal.
+
+# Visão de Implementação
+
+A visão de implementação prevê como os componentes do aplicativo serão distribuídos em suas respectivas camadas. Essas camadas (View, Model e Controller) foram adotadas pelo fato de trazerem uma organização estrutural dos componentes do sistema como um todo, aumentando a coesão e diminuindo o acoplamento, além de prover facilidade na divisão de atividades e manutenibilidade, pois cria padrões bem definidos de implementação.
+
+A seguir, será possível contemplar imagens acerca da visão de implementação para modelos e para as controladoras.
+
+Figura 2 - Diagrama de Classes - Modelos
+
+[[images/Modelos.PNG]]
+
+Figura 3 - Diagrama de Classes - Controladoras
+
+[[images/Controladoras.PNG]]
