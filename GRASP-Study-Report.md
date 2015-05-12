@@ -3,16 +3,16 @@
 # Relato de Estudo do GRASP
 ## Introdução
 
-<Falar sobre as diretrizes do GRASP, seu propósito, vantagens e desvantagens>
+Falar sobre as diretrizes do GRASP, seu propósito, vantagens e desvantagens
 
 ## Estudo Preliminar do Projeto
 
-<Falar sobre o estado anterior do projeto, problemas encontrados>
+Falar sobre o estado anterior do projeto, problemas encontrados
 
 ## Aplicando Padrões GRASP
 
-<Falar sobre o que apresentamos em sala>
+Falar sobre o que apresentamos em sala
 
 ## Considerações Finais
 
-<Concluir com os resultados obtidos>
+Concluir com os resultados obtidos
