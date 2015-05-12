@@ -29,4 +29,6 @@ Falar sobre o que apresentamos em sala
 
 ## Considerações Finais
 
-Concluir com os resultados obtidos
+Através do refinamento dos desenhos levando em consideração os aspectos dos padrões GRASP, foi possível melhorar consideravelmente a arquitetura do sistema, já vísivel no próprio desenvolvimento do mesmo. Até o atual momento (11/05/2015), não foi desenvolvido todo o desenho descrito, mas as refatorações já foram integradas ao sistema.
+
+Em relação aos aspectos de aprendizado, a equipe do projeto amadureceu consideravelmente na comprensão da arquitetura do _framework_ Django e nos benefícios associados à aplicação dos padrões GRASP em um desenho de um projeto de desenvolvimento de _software_.
