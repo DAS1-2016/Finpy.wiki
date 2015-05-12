@@ -14,7 +14,7 @@ _**M**odel-**V**iew-**C**ontroller_
 ### MVT
 _**M**odels-**V**iews-**T**emplates_
 
-> **Descrição**: Abstração da arquitetura de _software_ do [framework](Glossary%3A-%5BF%5D#framework) [Django](Glossary%3A-%5BD%5D#django). A _Models_ descreve a estrutura dos dados conforme a modelo do [#MVC] 
+> **Descrição**: Abstração da arquitetura de _software_ do [framework](Glossary%3A-%5BF%5D#framework) [Django](Glossary%3A-%5BD%5D#django). A _Models_ descreve a estrutura dos dados conforme a modelo do [MVC](#MVC) 
 
 ***
 
