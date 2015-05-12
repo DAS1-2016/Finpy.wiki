@@ -7,7 +7,7 @@ _**G**eneral **R**esponsibility **A**ssignment **S**oftware **P**atterns_
 
 Padrões de _Software_ para Atribuição de Responsabilidade Geral
 
-> **Descrição**: Padrões ou príncipios utilizados para atribuir responsabilidades de objetivos de modo metódico, explicável e repetível. Possui ao todo nove princípios: Criador, Especialista na Informação, Alta Coesão, Baixo Acoplamento, Controlador, Polimorfismo, Indireção, Fabricação ou Invenção Pura, Variações Protegidas.
+> **Descrição**: Padrões ou príncipios utilizados para atribuir responsabilidades de objetos de modo metódico, explicável e repetível. Possui ao todo nove princípios: Criador, Especialista na Informação, Alta Coesão, Baixo Acoplamento, Controlador, Polimorfismo, Indireção, Fabricação ou Invenção Pura, Variações Protegidas.
 
 ***
 
