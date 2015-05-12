@@ -10,6 +10,14 @@
 
 ***
 
+### Bootstrap
+
+> **Descrição**: Coleção de ferramentas livre e aberto para criações de _websites_ e aplicações _web_. Sua grande característica envolve a possibilidade do _front-end_ ser responsivel. 
+
+> **Referência**: http://getbootstrap.com/
+
+***
+
 ### Browser
 Navegador
 > **Descrição**: É um software, programa, que permite você acessar a Internet, veja vídeos, escute musica, jogue e interaja com documentos virtuais da internet, também conhecidos como páginas da web.
