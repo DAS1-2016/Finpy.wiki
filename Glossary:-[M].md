@@ -14,8 +14,9 @@ _**M**odel-**V**iew-**C**ontroller_
 ### MVT
 _**M**odels-**V**iews-**T**emplates_
 
-> **Descrição**: Abstração da arquitetura de _software_ do [framework](Glossary%3A-%5BF%5D#framework) [Django](Glossary%3A-%5BD%5D#django). A _Models_ descreve a estrutura dos dados conforme a modelo do [MVC](#MVC) 
+> **Descrição**: Abstração da arquitetura do [framework](Glossary%3A-%5BF%5D#framework) [Django](Glossary%3A-%5BD%5D#django). A _Models_ descreve a estrutura dos dados conforme a modelo do [MVC](#MVC). A _Views_ controla o que o usuário verá e pode ser considerada um fragmento da camada de Controlador de um modelo MVC. A _Templates_ descreve o como o usuário verá as informações e pode ser considerada a camada de Visão de um modelo MVC. Além disso, pode ser considerada Controladores o próprio _framework_ do Django.
 
+> **Referência**:   Azhar Sikander et al. Disponível em: http://www.cs.colorado.edu/~kena/classes/6448/f08/framework_presentations/django.pdf
 ***
 
 ### Sumário do Glossário
