@@ -21,7 +21,7 @@ Dentro da camada de modelo, a interação entre as classes possuiam uma maturida
 
 Dentro da camada de controle, as interações entre os módulos internos da controle foram identificadas e notou-se um fluxo de operações que partia da forms.py até a urls.py, perpassando pela views.py, identificada como o núcleo da camada de controle. Com isso, foi possível identificar pontos de refatoramento e otimização de código, que foram considerados para realização nas iterações posteriores.
 
-Por fim, a análise da camada de visão foi focada para otimizar o refinamento das páginas _web_ disponibilizadas para uso aos usuários dos sistema. Tal análise contribuiu para a correta integração do _framework_ _front-end_ [Bootstrap](Glossary%3A-%5BB%5D#bootstrap) com o _framework_ _front-end_ [Zurb Foundation](Glossary%3A-%5BF%5D#foundation)
+Por fim, a análise da camada de visão foi focada para otimizar o refinamento das páginas _web_ disponibilizadas para uso aos usuários dos sistema. Tal análise contribuiu para a correta integração do _framework_ _front-end_ [Bootstrap](Glossary%3A-%5BB%5D#bootstrap) com o _framework_ _front-end_ [Zurb Foundation](Glossary%3A-%5BF%5D#foundation).
 
 ## Aplicando Padrões GRASP
 
