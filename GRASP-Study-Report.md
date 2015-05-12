@@ -7,11 +7,11 @@ Falar sobre as diretrizes do GRASP, seu propósito, vantagens e desvantagens
 
 ## Estudo Preliminar do Projeto
 
-Tal estudo foi realizado durante as iterações 03 e 04 do projeto, as duas primeiras iterações da fase de construção. Foi oportuno a realização do estudo preliminar para analisar alternativas de aplicações das características dos padrões [GRASP](Glossary%3A-%5BG%5D) apresentadas pela disciplina de Desenho de _Software_, alicerce motriz do projeto. Além disso, serve para validar se o projeto planejado durante a fase de elaboração estava coeso e se apresentava falhas.
+Tal estudo foi realizado durante as iterações 03 e 04 do projeto, as duas primeiras iterações da fase de construção. Foi oportuno a realização do estudo preliminar para analisar alternativas de aplicações das características dos padrões [GRASP](Glossary%3A-%5BG%5D#grasp) apresentadas pela disciplina de Desenho de _Software_, alicerce motriz do projeto. Além disso, serve para validar se o projeto planejado durante a fase de elaboração estava coeso e se apresentava falhas.
 
 ### Identificação da Arquitetura
 
-Por utilizamos o [framework](Glossary%3A-%5BF%5D) [Django](Glossary%3A-%5BD%5D) que pauta sua arquitetura pelo padrão [MVT](Glossary%3A-%5BM%5D), a equipe do projeto realizou adaptações iniciais para promover a concordância com a arquitetura [MVC](Glossary%3A-%5BM%5D), sem ferir os princípios da arquitetura do framework.
+Por utilizamos o [framework](Glossary%3A-%5BF%5D#framework) [Django](Glossary%3A-%5BD%5D#django) que pauta sua arquitetura pelo padrão [MVT](Glossary%3A-%5BM%5D#mvt), a equipe do projeto realizou adaptações iniciais para promover a concordância com a arquitetura [MVC](Glossary%3A-%5BM%5D#mvc), sem ferir os princípios da arquitetura do framework.
 
 Com isso, foi possível estabelecer, através do [models.py](https://github.com/KanJam/Finpy/blob/master/Finpy/models.py) a camada de modelo do sistema. Através do [forms.py](https://github.com/KanJam/Finpy/blob/master/Finpy/forms.py), [admin.py](https://github.com/KanJam/Finpy/blob/master/Finpy/admin.py), [urls.py](https://github.com/KanJam/Finpy/blob/master/Finpy/urls.py) e o próprio framework do Django foi possível estabelecer a camada de controle do sistema. Por fim, através do pacote [templates](https://github.com/KanJam/Finpy/tree/master/Finpy/templates) e [static](https://github.com/KanJam/Finpy/tree/master/Finpy/static) foi possível estabelecer a camada de visão do sistema.
 
@@ -21,7 +21,7 @@ Dentro da camada de modelo, a interação entre as classes possuiam uma maturida
 
 Dentro da camada de controle, as interações entre os módulos internos da controle foram identificadas e notou-se um fluxo de operações que partia da forms.py até a urls.py, perpassando pela views.py, identificada como o núcleo da camada de controle. Com isso, foi possível identificar pontos de refatoramento e otimização de código, que foram considerados para realização nas iterações posteriores.
 
-Por fim, a análise da camada de visão foi focada para otimizar o refinamento das páginas _web_ disponibilizadas para uso aos usuários dos sistema. Tal análise contribuiu para a correta integração do _framework_ _front-end_ [Bootstrap](Glossary%3A-%5BB%5D) com o _framework_ _front-end_ [Zurb Foundation](Glossary%3A-%5BF%5D)
+Por fim, a análise da camada de visão foi focada para otimizar o refinamento das páginas _web_ disponibilizadas para uso aos usuários dos sistema. Tal análise contribuiu para a correta integração do _framework_ _front-end_ [Bootstrap](Glossary%3A-%5BB%5D#bootstrap) com o _framework_ _front-end_ [Zurb Foundation](Glossary%3A-%5BF%5D#foundation)
 
 ## Aplicando Padrões GRASP
 
