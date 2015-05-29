@@ -23,3 +23,5 @@
 # Feedbacks
 
 [GRASP Study Report](GRASP Study Report)
+
+[GoF Study Report](GoF Study Report)
