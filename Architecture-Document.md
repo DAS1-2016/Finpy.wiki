@@ -73,10 +73,13 @@ Figura 4 - Diagrama de Sequência - Login
 Figura 5 - Diagrama de Colaboração
 [[images/Colaboracao.png]]
 
-Contudo, mesmo havendo a aplicação dos padrões GRASP, a equipe de desenvolvimento procurou estudar maneiras de otimizar as operações com os objetos, visto que o EqLibra é um sistema orientado a objetos. Assim, foram considerados alguns padrões GoF (Gang of Four).
+Contudo, mesmo havendo a aplicação dos padrões GRASP, procurou-se encontrar maneiras de otimizar as operações com os objetos, visto que o EqLibra é um sistema orientado a objetos. Assim, foram considerados alguns padrões GoF (Gang of Four).
 
 Em síntese, os padrões de projeto GoF caracterizam-se como uma solução consolidada para problemas recorrentes no desenvolvimento e manutenção de software orientado a objetos.
 
 A seguir, é possível visualizar o diagrama de classes obtido até o momento para o EqLibra, considerando a permanência dos padrões GRASP bem como a adição de padrões GoF.
 
+Figura 6 - Diagrama de Classes com a aplicação dos padrões GoF
 [[images/DiagramaGOF.png]]
+
+Dessa forma, observando a modelagem de classes, é possível perceber três padrões GoF: o Memento, o Template Method e o Strategy. Esses padrões se apresentam como soluções extremamente elegantes e necessárias para o contexto da simulação de investimentos, visto que existem cálculos de simulação que variam em alguns detalhes e, adicionalmente, pertencem à módulos distintos pela perspectiva da engenharia econômica.
