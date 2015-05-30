@@ -18,11 +18,13 @@ Assim, os padrões GoF são subdivididos em três grandes categorias. A seguir, 
 
 * **Padrões Comportamentais:** Estes padrões estão atrelados às alterações no nível do comportamento dos objetos. Nesse âmbito, favorecem a utilização de vários algoritmos diferentes quando há necessidade de melhor adequação para um dado contexto.
 
-Para o EqLibra, foi necessário planejar e refletir em quais algoritmos seriam utilizados para o contexto da Simulação de Investimentos. Assim, foram abstraídos dois módulos principais do contexto da engenharia econômica para a promoção da simulação dos investimentos, sendo eles: Matemática Financeira e Análise de Retorno de Investimento.
+Destaca-se, para este estudo realizado, a utilização de padrões comportamentais no sistema. Para conferir os códigos construídos para formalizar a aplicação destes padrões, clone o repositório e consulte os códigos existentes na branch "gof_patterns".
+
+Para o **EqLibra**, foi necessário planejar e refletir em quais algoritmos seriam utilizados para o contexto da Simulação de Investimentos. Assim, foram abstraídos dois módulos principais do contexto da engenharia econômica para a promoção da simulação dos investimentos, sendo eles: Matemática Financeira e Análise de Retorno de Investimento.
 
 No contexto da matemática financeira, foram consideradas as simulações inerentes às projeções futuras, sendo o cálculo do FV (Future Value - Valor Futuro), bem como o cálculo do PV (Present Value - Valor Presente) que caracteriza-se como base para projeção de um determinado valor no futuro a partir da abstração de um fluxo de caixa de finanças pessoais.
 
-Considerando todos os aspectos supracitados, foi concebida uma hierarquia de classes para possibilitar a implementação dos algoritmos de simulação inerentes ao módulo de matemática financeira. O módulo de análise de retorno de investimento, que considera os cálculos de PayBack e TIR (Taxa Interna de Retorno) ainda não foram implementados, mas uma estrutura já foi construída de modo a facilitar a implementação deste módulo. Para melhor visualizar as explicações, consulte o diagrama de classes atual do EqLibra, que possui a modelagem dos padrões GoF aqui citados.
+Considerando todos os aspectos supracitados, foi concebida uma hierarquia de classes para possibilitar a implementação dos algoritmos de simulação inerentes ao módulo de matemática financeira. O módulo de análise de retorno de investimento, que considera os cálculos de PayBack e TIR (Taxa Interna de Retorno) ainda não foram implementados, mas uma estrutura já foi construída de modo a facilitar a implementação deste módulo. Para melhor visualizar as explicações, consulte o diagrama de classes atual do **EqLibra** no documento de arquitetura, que possui a modelagem dos padrões GoF aqui citados.
 
 Ainda considerando a perspectiva da simulação de investimentos no âmbito da matemática financeira, três classes foram concebidas:
 
@@ -33,3 +35,13 @@ Ainda considerando a perspectiva da simulação de investimentos no âmbito da m
 * **FutureValueStrategy:** Subclasse de SimulationAbstractStrategy. Implementa o comportamento particular para o cálculo do valor futuro a partir das variáveis envolvidas.
 
 Assim, por meio dessa hierarquia, é possível contemplar o padrão de projeto GoF Strategy, pelo fato de haver formalização de algoritmos para um determinado contexto na hierarquia e também, é possível contemplar o padrão GoF Template Method, visto que há uma ordem de passos a serem realizados na resolução do problema, contudo, há possibilidade dos passos serem realizados de forma diferentes de acordo com a situação.
+
+Por outro lado, considerou-se o padrão GoF Memento. É importante ressaltar que há situações em que é necessário registrar o estado interno de um objeto em determinados pontos do processamento. Essa informação de estado, que é guardada em um local externo ao objeto favorece a restauração do objeto a um estado original.
+
+Mediante essa perspectiva, optou-se por aplicar o padrão Memento no contexto do lançamento de receitas e despesas no sistema. A escolha foi baseada no fato de que, em um determinado momento, o usuário pode cometer um equívoco no lançamento de receita e despesa e pode requerer o retorno a um estado anterior de informações.
+
+## Considerações Finais
+
+Os padrões GoF foram significativos para resolução de problemas estratégicos que vinham sido discutidos pela equipe de desenvolvimento. Adicionalmente, ressalta-se que os padrões utilizados demonstraram a necessidade de uma hierarquia de classes no sistema que até o presente momento não existia.
+
+Como outro aspecto considerável, os padrões GoF aplicados não entraram em contradição com os padrões GRASP aplicados. Assim, nota-se que as duas vertentes de padrões de projeto são complementares e coerentes.
