@@ -2,6 +2,14 @@
 
 ## Termos Iniciados Com **A**
 
+### Artefato
+
+> **Descrição**: Artefato é o produto de uma ou mais atividades dentro do contexto do desenvolvimento de um software ou sistema. Assim, a cada iteração no RUP haverá um documento ou ideia inicial que servirá de fonte de informação e / ou discussão que levará ao surgimento de novo documento ou nova versão do documento fonte utilizado.
+
+> **Referência**: Um Guia do Conjunto de Conhecimentos em Gerenciamento de Projetos (PMBOK)
+
+***
+
 ### AUP
 **A**gile **U**nified **P**rocess (Processo Unificado Ágil)
 
