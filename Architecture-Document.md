@@ -38,6 +38,10 @@ A arquitetura Django é vagamente baseada no padrão MVC (Model-View-Controller)
 
 Contudo, mediante ao paradigma de organização do framework, visões foram abstraídas, aplicando os padrões de projeto GRASP. Dessa maneira, foi possível obter uma representação MVC e, em adicional, garantir boas práticas de projeto.
 
+## Visão de Caso de Uso
+
+A visão de caso de uso é documentada no [Documento de Caso de Uso](Specification-use-cases).
+
 # Visão Lógica
 
 Como já mencionado, a aplicação desenvolvida baseia-se em uma arquitetura dividida em camadas. Com a utilização da linguagem Python, segundo critérios do framework Django, é possível a organização dessas camadas baseadas em pacotes (packages). A figura a seguir ilustra a arquitetura do sistema e as setas indicam as dependências entre os pacotes.
