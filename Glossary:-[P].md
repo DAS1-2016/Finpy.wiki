@@ -16,9 +16,9 @@
 
 > **Descrição**: Payback é o tempo necessário para que se tenha o retorno sobre o investimento em um projeto. A partir do momento do payback, o projeto passa a ser vantajoso do ponto de vista financeiro. A fórmula para calculo é:
 
-{FÓRMULA}
+> {FÓRMULA}
 
-Onde:
+> Onde:
 
 > **Referência**: http://fazaconta.com/payback.htm
 
