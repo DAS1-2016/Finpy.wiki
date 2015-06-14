@@ -9,6 +9,7 @@
 > FV = PV * (1 + i)^n
 
 > Onde:
+
 > FV = Valor futuro
 
 > PV = Valor presente
@@ -24,17 +25,17 @@
 
 > **Descrição**: Valor Presente (PV) permite comparar valores futuros com um valor no presente, levando em consideração uma taxa de juros para a correção do dinheiro no tempo. A fórmula para calculo é:
 
-PV = FV / (1 + i)^n
+> PV = FV / (1 + i)^n
 
-Onde:
+> Onde:
 
-FV = Valor futuro
+> FV = Valor futuro
 
-PV = Valor presente
+> PV = Valor presente
 
-i = Taxa de juros (normalmente na forma percentual)
+> i = Taxa de juros (normalmente na forma percentual)
 
-n = Número de períodos (em dias, meses, anos)
+> n = Número de períodos (em dias, meses, anos)
 
 > **Referência**: http://fazaconta.com/valor-presente-parcelamentos.htm
 
