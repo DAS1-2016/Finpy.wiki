@@ -28,7 +28,7 @@
 
 > **Descrição**: Plano de Iteração é um conjunto de atividades e tarefas divididas por sequências de tempo, com recursos atribuídos e dependências de tarefas, para a iteração.
 
-O plano de iteração para o **EqLibra** pode ser visualizado [aqui](Iteration-Plans-of-the-Project)
+> O plano de iteração para o **EqLibra** pode ser visualizado [aqui](Iteration-Plans-of-the-Project)
 
 > **Referência**: http://mds.cultura.gov.br/core.base_rup/workproducts/rup_iteration_plan_623AFF7F.html
 
