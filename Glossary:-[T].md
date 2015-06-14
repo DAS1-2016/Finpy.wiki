@@ -18,7 +18,8 @@
 
 > **Descrição**: Realização da implantação do projeto (software). Nesta fase é realizado o plano de implantação e entrega, acompanhamento e qualidade do software, manual de usuário entre outros artefatos.
 
-> **Referência**: http://fazaconta.com/matematica-financeira-val-tir.htm
+> **Referência**: Um Guia do Conjunto de Conhecimentos em Gerenciamento de Projetos (PMBOK)
+
  
 ***
 
