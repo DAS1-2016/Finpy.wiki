@@ -42,6 +42,14 @@ Contudo, mediante ao paradigma de organização do framework, visões foram abst
 
 A visão de caso de uso é documentada no [Documento de Caso de Uso](Specification-use-cases).
 
+## Visão Implantação
+
+O **EqLibra** tratando-se de uma aplicação web contará com um servidor HTTP (web), convencionalmente obedecendo a arquitetura cliente/servidor. Neste servidor está implantada a aplicação (código-fonte) em sua versão final e, para estabelecer comunicação com as máquinas requisitantes, utiliza principalmente do protocolo TCP/IP. Além disso, o servidor ainda estabelecerá comunicação com uma base de dados Apache. Esta comunicação é firmada através da linguagem PostgreSQL, pré estabelecida pelos padrões adotados durante as fases de análise e definição de arquitetura.
+
+A imagem a seguir ilustra os componentes envolvidos na arquitetura.
+
+https://cloud.githubusercontent.com/assets/5445782/8147473/7cd7be0c-1242-11e5-9215-4a1812873993.png
+
 ## Visão Lógica
 
 Como já mencionado, a aplicação desenvolvida baseia-se em uma arquitetura dividida em camadas. Com a utilização da linguagem Python, segundo critérios do framework Django, é possível a organização dessas camadas baseadas em pacotes (packages). A figura a seguir ilustra a arquitetura do sistema e as setas indicam as dependências entre os pacotes.
