@@ -92,6 +92,9 @@ Em síntese, os padrões de projeto GoF caracterizam-se como uma solução conso
 
 A seguir, é possível visualizar o diagrama de classes obtido até o momento para o EqLibra, considerando a permanência dos padrões GRASP bem como a adição de padrões GoF.
 
+http://imgur.com/YxvjlnT
+
+
 Figura 6 - Diagrama de Classes com a aplicação dos padrões GoF
 [[images/DiagramaGOF.png]]
 
