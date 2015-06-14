@@ -28,6 +28,8 @@
 
 [Iteration Plans of The Project](Iteration-Plans-of-the-Project)
 
+[Release Burndown](Release-Burndown)
+
 # Feedbacks Documents
 
 [GoF Study Report](GoF Study Report)
