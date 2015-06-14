@@ -10,10 +10,12 @@
 
 > Onde:
 > FV = Valor futuro
-> PV = Valor presente
-> i = Taxa de juros (normalmente na forma percentual)
-> n = Número de períodos (em dias, meses, anos)
 
+> PV = Valor presente
+
+> i = Taxa de juros (normalmente na forma percentual)
+
+> n = Número de períodos (em dias, meses, anos)
 > **Referência**: http://fazaconta.com/valor-futuro-investimentos.htm
 
 ***
