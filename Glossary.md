@@ -44,6 +44,9 @@ Atualmente, não consta referências utilizadas no contexto deste artefato
 ### [F](Glossary%3A-%5BF%5D)
 > FGA
 
+### [I](Glossary%3A-%5BI%5D)
+> Implementação
+
 ### [P](Glossary%3A-%5BP%5D)
 > Payback
 
