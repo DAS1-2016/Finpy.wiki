@@ -17,6 +17,7 @@
 > i = Taxa de juros (normalmente na forma percentual)
 
 > n = Número de períodos (em dias, meses, anos)
+
 > **Referência**: http://fazaconta.com/valor-futuro-investimentos.htm
 
 ***
