@@ -57,6 +57,9 @@ Atualmente, não consta referências utilizadas no contexto deste artefato
 ### [M](Glossary%3A-%5BM%5D)
 > Marco
 
+### [M](Glossary%3A-%5BN%5D)
+> Negociação
+
 ### [P](Glossary%3A-%5BP%5D)
 > Partes Interessadas
 
