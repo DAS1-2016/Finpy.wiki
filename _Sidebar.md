@@ -16,7 +16,7 @@
 
 # Design Documents
 
-[Architecture Document](Architecture-Document)
+[Software Architecture Document](Architecture-Document)
 
 [Domain Model](Domain Model)
 
