@@ -24,7 +24,7 @@ Este documento está organizado pelas seguintes seções:
 
 * **Visão de Implementação:** Descreve a estrutura geral do modelo de implementação definindo as regras que determinam a inclusão em uma camada específica.
 
-# Representação da Arquitetura
+## Representação da Arquitetura
 
 Basicamente, para o desenvolvimento do EqLibra, foi considerado a arquitetura sugerida pelo framework Django e aplicações de padrões de projeto, mais especificamente, os padrões GRASP (Padrões de Software para Atribuição de Responsabilidade Geral).
 
@@ -42,7 +42,7 @@ Contudo, mediante ao paradigma de organização do framework, visões foram abst
 
 A visão de caso de uso é documentada no [Documento de Caso de Uso](Specification-use-cases).
 
-# Visão Lógica
+## Visão Lógica
 
 Como já mencionado, a aplicação desenvolvida baseia-se em uma arquitetura dividida em camadas. Com a utilização da linguagem Python, segundo critérios do framework Django, é possível a organização dessas camadas baseadas em pacotes (packages). A figura a seguir ilustra a arquitetura do sistema e as setas indicam as dependências entre os pacotes.
 
@@ -52,7 +52,7 @@ Figura 1 - Diagrama de Pacotes
 
 Os pacotes "Atribuidor" e "Direcionador" foram pensados a partir da aplicação do padrão GRASP da Indireção, que evita o acoplamento direto. No caso do pacote "Atribuidor", foi pensado um novo arquivo, o "displays.py", responsável pela estruturação e exibição de informações. Os demais arquivos, "forms.py", "urls.py" e "admin.py" são implementações do framework Django. Como retratado anteriormente, uma abstração foi realizada para aplicação dos padrões GRASP, bem como adequação à um MVC mais formal.
 
-# Visão de Implementação
+## Visão de Implementação
 
 A visão de implementação prevê como os componentes do aplicativo serão distribuídos em suas respectivas camadas. Essas camadas (View, Model e Controller) foram adotadas pelo fato de trazerem uma organização estrutural dos componentes do sistema como um todo, aumentando a coesão e diminuindo o acoplamento, além de prover facilidade na divisão de atividades e manutenibilidade, pois cria padrões bem definidos de implementação.
 
