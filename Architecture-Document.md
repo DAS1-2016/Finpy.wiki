@@ -66,7 +66,7 @@ A partir da visualização das imagens é possível contemplar a aplicação de 
 
 Figura 4 - Diagrama de Sequência - Login
 
-[[images/Sequencia.png]]
+[[https://cloud.githubusercontent.com/assets/5445782/8147062/28af484a-1233-11e5-9312-738c442a25ab.png]]
 
 É possível contemplar o Diagrama de Colaboração, que exemplifica o posicionamento dos módulos da aplicação com relação às requisições por parte do usuário.
 
