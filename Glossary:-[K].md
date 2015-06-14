@@ -1,6 +1,6 @@
 > _We write the artifacts in brazilian portuguese language. If you want a feedback about this artifact, feel free to ask! We'll take an effort to bring an abstract to you ;)_
 
-## Termos Iniciados Com **F**
+## Termos Iniciados Com **K**
 
 ### Know How (Conhecimento de normas)
 
