@@ -31,6 +31,8 @@ Atualmente, não consta referências utilizadas no contexto deste artefato
 
 > COW
 
+> Custo
+
 ### [D](Glossary%3A-%5BD%5D)
 > Despesa
 
