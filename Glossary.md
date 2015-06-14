@@ -31,6 +31,8 @@ Atualmente, não consta referências utilizadas no contexto deste artefato
 ### [C](Glossary%3A-%5BC%5D)
 > Categoria de Lançamentos
 
+> Concepção
+
 > COW
 
 > Custo
