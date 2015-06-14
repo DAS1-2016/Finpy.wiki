@@ -40,6 +40,17 @@
 
 > **Referência**: http://fazaconta.com/valor-presente-parcelamentos.htm
 
+***
+
+### Valor Presente Líquido (Valor Atual Líquido)
+
+> **Descrição**: Valor Presente Líquido (VPL) é a fórmula matemático-financeira capaz de determinar o valor presente de pagamentos futuros descontados a uma taxa de juros apropriada, menos o custo do investimento inicial. A fórmula para cálculo é:
+
+> {FORMULA}
+
+> Onde:
+
+> **Referência**: http://fazaconta.com/matematica-financeira-val-tir.htm
 
 ***
 
