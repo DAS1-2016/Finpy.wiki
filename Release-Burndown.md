@@ -1,0 +1,1 @@
+![Release Burndown - EqLibra](http://i.imgur.com/fmlO8Y4.png)
