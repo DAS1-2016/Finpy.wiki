@@ -65,6 +65,8 @@ Atualmente, não consta referências utilizadas no contexto deste artefato
 
 > Payback
 
+> PMBOK
+
 > Plano de Iteração
 
 ### [R](Glossary%3A-%5BR%5D)
