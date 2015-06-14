@@ -24,11 +24,13 @@ Atualmente, não consta referências utilizadas no contexto deste artefato
 ## Definições do Contexto de Projeto
 
 ### [A](Glossary%3A-%5BA%5D)
->Artefato
+> Artefato
 
 > AUP
 
 ### [C](Glossary%3A-%5BC%5D)
+> Caso de Uso
+
 > Categoria de Lançamentos
 
 > Concepção
@@ -41,15 +43,17 @@ Atualmente, não consta referências utilizadas no contexto deste artefato
 > Despesa
 
 ### [E](Glossary%3A-%5BE%5D)
-> EqLibra
+> Elaboração (Fase)
 
->Entrega
+> Entrega
+
+> EqLibra
 
 ### [F](Glossary%3A-%5BF%5D)
 > FGA
 
 ### [I](Glossary%3A-%5BI%5D)
-> Implementação
+> Implementação (Fase)
 
 ### [K](Glossary%3A-%5BK%5D)
 > Know How
@@ -65,13 +69,15 @@ Atualmente, não consta referências utilizadas no contexto deste artefato
 
 > Payback
 
-> PMBOK
-
 > Plano de Iteração
+
+> PMBOK
 
 > Procedimento
 
 ### [R](Glossary%3A-%5BR%5D)
+> Receita
+
 > RUP
 
 ### [S](Glossary%3A-%5BS%5D)
@@ -94,24 +100,36 @@ Atualmente, não consta referências utilizadas no contexto deste artefato
 ### [T](Glossary%3A-%5BT%5D)
 > Taxa Interna de Retorno
 
->Transição
+> Transição (Fase)
 
 ## Definições do Contexto de Programação
 
 ### [B](Glossary%3A-%5BB%5D)
 > Banco de Dados ou Base de dados
 
+> Bootstrap
+
 > Browser
 
 ### [C](Glossary%3A-%5BC%5D)
 > CSS
 
+### [D](Glossary%3A-%5BD%5D)
+> Default
+
+> Device
+
+> Django
+
 ### [F](Glossary%3A-%5BF%5D)
 > FAQ
 
-> FGA
+> Foundation
 
 > Framework
+
+### [G](Glossary%3A-%5BG%5D)
+> GRASP
 
 ### [H](Glossary%3A-%5BH%5D)
 > HTML
