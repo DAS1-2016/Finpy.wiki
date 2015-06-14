@@ -117,6 +117,11 @@ Atualmente, não consta referências utilizadas no contexto deste artefato
 ### [J](Glossary%3A-%5BJ%5D)
 > JavaScript
 
+### [M](Glossary%3A-%5BM%5D)
+> MVC
+
+> MVT
+
 ### [P](Glossary%3A-%5BP%5D)
 > Python
 
