@@ -2,6 +2,16 @@
 
 ## Termos Iniciados Com C
 
+### Caso de Uso (Use Case) 
+
+> **Definição**: É um tipo de classificador representando uma unidade funcional coerente provida pelo sistema, subsistema, ou classe manifestada por sequências de mensagens intercambiáveis entre os sistemas e um ou mais atores.
+
+> Casos de uso são narrativas em texto, descrevendo a unidade funcional, e são amplamente utilizados para descobrir e registrar requisitos de sistemas. Os diagramas de Casos de Uso são representações dos Casos de Uso e podem ser representados por uma elipse contendo, internamente, o nome do caso de uso.
+
+> **Referência**: Disponível em http://pt.wikipedia.org/wiki/Caso_de_uso
+
+***
+
 ### Categoria de Lançamentos
 
 > **Definição**: Estabelecimento da classificação da natureza de uma determinada receita ou despesa.
