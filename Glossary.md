@@ -51,6 +51,9 @@ Atualmente, não consta referências utilizadas no contexto deste artefato
 ### [I](Glossary%3A-%5BI%5D)
 > Implementação
 
+### [K](Glossary%3A-%5BK%5D)
+> Know How
+
 ### [P](Glossary%3A-%5BP%5D)
 > Partes Interessadas
 
