@@ -73,6 +73,8 @@ Atualmente, não consta referências utilizadas no contexto deste artefato
 ### [T](Glossary%3A-%5BT%5D)
 > Taxa Interna de Retorno
 
+>Transição
+
 ## Definições do Contexto de Programação
 
 ### [B](Glossary%3A-%5BB%5D)
