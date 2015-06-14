@@ -48,7 +48,7 @@ O **EqLibra** tratando-se de uma aplicação web contará com um servidor HTTP (
 
 A imagem a seguir ilustra os componentes envolvidos na arquitetura.
 
-https://cloud.githubusercontent.com/assets/5445782/8147473/7cd7be0c-1242-11e5-9215-4a1812873993.png
+[https://cloud.githubusercontent.com/assets/5445782/8147473/7cd7be0c-1242-11e5-9215-4a1812873993.png]
 
 ## Visão Lógica
 
