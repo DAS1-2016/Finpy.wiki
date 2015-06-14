@@ -101,9 +101,11 @@ Atualmente, não consta referências utilizadas no contexto deste artefato
 ### [H](Glossary%3A-%5BH%5D)
 > HTML
 
+### [I](Glossary%3A-%5BI%5D)
+> Inputs
+
 ### [J](Glossary%3A-%5BJ%5D)
 > JavaScript
-
 
 ### [P](Glossary%3A-%5BP%5D)
 > Python
