@@ -52,9 +52,11 @@ Atualmente, não consta referências utilizadas no contexto deste artefato
 > Implementação
 
 ### [P](Glossary%3A-%5BP%5D)
+> Partes Interessadas
+
 > Payback
 
->Plano de Iteração
+> Plano de Iteração
 
 ### [R](Glossary%3A-%5BR%5D)
 > RUP
