@@ -2,6 +2,15 @@
 
 ## Termos Iniciados Com M
 
+### Marco
+
+> **Descrição**: Ponto de referência que marca um evento importante em um projeto e, também, que monitora o andamento desse último. A atividade com duração zero é exibida como um marco e representa um evento significativo no projeto. Normalmente, corresponde ao alcance de objetivos específicos (produtos ou
+resultados).
+
+> **Referência**: Um Guia do Conjunto de Conhecimentos em Gerenciamento de Projetos (PMBOK)
+
+***
+
 ### MVC
 _**M**odel-**V**iew-**C**ontroller_
 
