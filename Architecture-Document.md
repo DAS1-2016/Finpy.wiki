@@ -48,7 +48,7 @@ O **EqLibra** tratando-se de uma aplicação web contará com um servidor HTTP (
 
 A imagem a seguir ilustra os componentes envolvidos na arquitetura.
 
-http://imgur.com/YxvjlnT
+[[http://imgur.com/YxvjlnT]]
 
 
 ## Visão Lógica
@@ -91,9 +91,6 @@ Contudo, mesmo havendo a aplicação dos padrões GRASP, procurou-se encontrar m
 Em síntese, os padrões de projeto GoF caracterizam-se como uma solução consolidada para problemas recorrentes no desenvolvimento e manutenção de software orientado a objetos.
 
 A seguir, é possível visualizar o diagrama de classes obtido até o momento para o EqLibra, considerando a permanência dos padrões GRASP bem como a adição de padrões GoF.
-
-http://imgur.com/YxvjlnT
-
 
 Figura 6 - Diagrama de Classes com a aplicação dos padrões GoF
 [[images/DiagramaGOF.png]]
