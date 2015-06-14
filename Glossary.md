@@ -51,6 +51,11 @@ Atualmente, não consta referências utilizadas no contexto deste artefato
 ### [U](Glossary%3A-%5BU%5D)
 > UnB
 
+### [V](Glossary%3A-%5BU%5D)
+> Valor Futuro
+
+> Valor Presente
+
 ## Definições do Contexto de Programação
 
 ### [B](Glossary%3A-%5BB%5D)
