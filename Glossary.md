@@ -39,6 +39,8 @@ Atualmente, não consta referências utilizadas no contexto deste artefato
 ### [E](Glossary%3A-%5BE%5D)
 > EqLibra
 
+>Entrega
+
 ### [F](Glossary%3A-%5BF%5D)
 > FGA
 
