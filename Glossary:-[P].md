@@ -41,6 +41,14 @@
 
 ***
 
+### Procedimento
+
+> **Descrição**: Um método prescrito (obrigatório) determinado trabalho de uma maneira específica.
+
+> **Referência**: Um Guia do Conjunto de Conhecimentos em Gerenciamento de Projetos (PMBOK)
+
+***
+
 ### Python
 
 > **Descrição**: Python é uma linguagem de programação de alto nível, interpretada, imperativa, orientada a objetos, funcional, de tipagem dinâmica e forte lançada por Guido van Rossum em 1991.
