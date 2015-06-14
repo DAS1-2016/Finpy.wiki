@@ -54,6 +54,13 @@ Atualmente, não consta referências utilizadas no contexto deste artefato
 ### [K](Glossary%3A-%5BK%5D)
 > Know How
 
+### [M](Glossary%3A-%5BM%5D)
+> Marco
+
+> MVC
+
+> MVT
+
 ### [P](Glossary%3A-%5BP%5D)
 > Partes Interessadas
 
