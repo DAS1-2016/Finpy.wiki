@@ -24,6 +24,8 @@ Atualmente, não consta referências utilizadas no contexto deste artefato
 ## Definições do Contexto de Projeto
 
 ### [A](Glossary%3A-%5BA%5D)
+>Artefato
+
 > AUP
 
 ### [C](Glossary%3A-%5BC%5D)
