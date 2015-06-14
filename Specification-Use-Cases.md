@@ -3,7 +3,7 @@
 # Visão de Caso de Uso
 
 Quando Ivar Jacobson, um dos principais contribuintes para a UML, introduziu o conceito de caso de uso em 1994 através da OOSE (Object-Oriented Software Engineering) a comunidade de orientação a objeto adotou o emprego de casos de uso em um grau notável.
-Segundo o autor, no livro UML – Guia do Usuário [6]:
+Segundo o autor, no livro UML – Guia do Usuário (REFERENCIAR):
 
 >“Um Caso de uso especifica o comportamento de um sistema ou de parte de um sistema e é uma descrição de um conjunto de sequências de ações, incluindo variantes realizadas pelo sistema para produzir um resultado observável do valor de um ator.
 Os casos de uso podem ser aplicados para captar o comportamento pretendido do sistema que esta sendo desenvolvido, sem ser necessário especificar como esse comportamento é implementado. Os casos de uso fornecem uma maneira para os desenvolvedores chegarem a uma compreensão comum com os usuários finais do sistema e como os especialistas do domínio . [...]
