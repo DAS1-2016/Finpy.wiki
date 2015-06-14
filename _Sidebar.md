@@ -1,3 +1,5 @@
+# [Glossary](Glossary)
+
 # Business Documents
 
 [Business Rules](Business-Rules)
@@ -19,8 +21,6 @@
 [Sequence Diagrams](Sequence Diagrams)
 
 # Project Documents
-
-[Glossary](Glossary)
 
 [Iteration Plans of The Project](Iteration-Plans-of-the-Project)
 
