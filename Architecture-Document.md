@@ -65,7 +65,7 @@ A imagem a seguir ilustra o MER, Modelo Entidade Relacionamento, obtido a partir
 
 Como já mencionado, a aplicação desenvolvida baseia-se em uma arquitetura dividida em camadas. Com a utilização da linguagem Python, segundo critérios do framework Django, é possível a organização dessas camadas baseadas em pacotes (packages). A figura a seguir ilustra a arquitetura do sistema e as setas indicam as dependências entre os pacotes.
 
-Figura 1 - Diagrama de Pacotes
+Diagrama de Pacotes
 
 [[images/Packages.png]]
 
@@ -77,17 +77,17 @@ A visão de implementação prevê como os componentes do aplicativo serão dist
 
 A seguir, será possível contemplar imagens acerca da visão de implementação para modelos e para as controladoras.
 
-Figura 2 - Diagrama de Classes - Modelos
+Diagrama de Classes - Modelos
 
 [[images/Model.png]]
 
-Figura 3 - Diagrama de Classes - Controladoras
+Diagrama de Classes - Controladoras
 
 [[images/Controladoras.PNG]]
 
 A partir da visualização das imagens é possível contemplar a aplicação de outros padrões GRASP, como Criador, Especialista, Alta Coesão e Controlador. A seguir, será possível contemplar um diagrama de sequência elaborado para a operação de efetuação do login, compreendendo a visão de implementação das classes dos pacotes "Atribuidor" e "Direcionador".
 
-Figura 4 - Diagrama de Sequência - Login
+Diagrama de Sequência - Login
 
 [[https://cloud.githubusercontent.com/assets/5445782/8147062/28af484a-1233-11e5-9312-738c442a25ab.png]]
 
@@ -102,7 +102,7 @@ Em síntese, os padrões de projeto GoF caracterizam-se como uma solução conso
 
 A seguir, é possível visualizar o diagrama de classes obtido até o momento para o EqLibra, considerando a permanência dos padrões GRASP bem como a adição de padrões GoF.
 
-Figura 6 - Diagrama de Classes com a aplicação dos padrões GoF
+Diagrama de Classes com a aplicação dos padrões GoF
 [[images/DiagramaGOF.png]]
 
 Dessa forma, observando a modelagem de classes, é possível perceber três padrões GoF: o Memento, o Template Method e o Strategy. Esses padrões se apresentam como soluções extremamente elegantes e necessárias para o contexto da simulação de investimentos, visto que existem cálculos de simulação que variam em alguns detalhes e, adicionalmente, pertencem à módulos distintos pela perspectiva da engenharia econômica.
