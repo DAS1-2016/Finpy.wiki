@@ -8,6 +8,14 @@
 
 ***
 
+### Concepção 
+
+> **Definição**: Contém os workflows necessários à concordância dos stakeholders - as partes interessadas - com os objetivos, a arquitetura e o planejamento do projeto. Se essas partes interessadas tiverem bons conhecimentos, pouca análise será requerida. Nesta fase, os requisitos essenciais do sistema são transformados em casos de uso. 
+
+> **Referência**: Um Guia do Conjunto de Conhecimentos em Gerenciamento de Projetos (PMBOK)
+
+***
+
 ### COW
 **C**lusters **o**f **W**orkstations (Máquinas Agregadas)
 
