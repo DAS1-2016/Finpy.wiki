@@ -40,6 +40,9 @@ Atualmente, não consta referências utilizadas no contexto deste artefato
 ### [F](Glossary%3A-%5BF%5D)
 > FGA
 
+### [P](Glossary%3A-%5BP%5D)
+> Payback
+
 ### [R](Glossary%3A-%5BR%5D)
 > RUP
 
@@ -51,10 +54,15 @@ Atualmente, não consta referências utilizadas no contexto deste artefato
 ### [U](Glossary%3A-%5BU%5D)
 > UnB
 
-### [V](Glossary%3A-%5BU%5D)
+### [V](Glossary%3A-%5BV%5D)
 > Valor Futuro
 
 > Valor Presente
+
+> Valor Presente Líquido
+
+### [T](Glossary%3A-%5BT%5D)
+> Taxa Interna de Retorno
 
 ## Definições do Contexto de Programação
 
