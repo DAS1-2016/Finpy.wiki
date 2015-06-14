@@ -50,6 +50,17 @@ A imagem a seguir ilustra os componentes envolvidos na arquitetura.
 
 [[http://i.imgur.com/YxvjlnT.png]]
 
+## Visão de Dados
+
+A visão de dados proporciona uma visão abstrata quanto aos dados. Isto é, o sistema acaba por ocultar determinados detalhes sobre a forma de armazenamento e manutenção desses dados. 
+
+O diagrama utilizado para está visão é o MER no qual descrever os objetos (entidades) envolvidos em um domínio de negócios, com suas características (atributos) e como elas se relacionam entre si (relacionamentos). Este modelo representa a estrutura que possuirá o banco de dados da aplicação. Mas, para o contexto do **EqLibra**, algumas dificuldades são encontradas para documentar este modelo e consequentemente esta visão.
+
+A principal dificuldade em documento esta visão está no princípio de utilização do framework do DJango, no qual possui um padrão de estruturação de banco de dados interno muito sólida, o que acaba atrapalhando sua documentação uma vez que é difícil enxergar o MER no framework. No entanto, é uma arquitetura interna bem estável e útil.
+
+A imagem a seguir ilustra o MER, Modelo Entidade Relacionamento, obtido a partir da abstração dos diagramas de classe e domínio.
+[[http://i.imgur.com/LT70Lru.png]]
+
 ## Visão Lógica
 
 Como já mencionado, a aplicação desenvolvida baseia-se em uma arquitetura dividida em camadas. Com a utilização da linguagem Python, segundo critérios do framework Django, é possível a organização dessas camadas baseadas em pacotes (packages). A figura a seguir ilustra a arquitetura do sistema e as setas indicam as dependências entre os pacotes.
