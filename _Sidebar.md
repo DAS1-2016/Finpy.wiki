@@ -24,6 +24,8 @@
 
 [Sequence Diagrams](Sequence Diagrams)
 
+[Technical Memos](Technical-Memos)
+
 # Project Documents
 
 [Iteration Plans of The Project](Iteration-Plans-of-the-Project)
