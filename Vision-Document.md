@@ -168,6 +168,15 @@ Como citado nas seções anteriores, com o EqLibra, espera-se fornecer apoio a q
 
    **Recursos do Sistema:** Simulação de acúmulo de capitais para realização de metas pessoais de vida.
 
+## Conceito de Pronto do Produto
+
+O Sistema **EqLibra** é considerada como amplamente desenvolvida e, portanto, pronta para utilização, quando:
+
+1. Todos os Casos de Usos priorizados forem corretamente implementados;
+2. A interface do sistema corresponder aos padrões [ErgoList](http://www.labiutil.inf.ufsc.br/ergolist/);
+3. Os cálculos financeiros estarem de acordo com os descritos nos livros [Análise de Investimentos](http://www.buscape.com.br/analise-de-investimentos-11-ed-nelson-casarotto-filho-bruno-hartmut-kopittke-8522457891.html#precos) e [Matemática Financeira](http://www.buscape.com.br/matematica-financeira-7-edicao-vieira-sobrinho-jose-dutra-8522424616.html#precos);
+4. O código deve estar amplamente documentado.
+
 # Restrições do Projeto
 
 O software EqLibra - Sistema de Gerenciamento Financeiro não será desenvolvido com aplicabilidade para dispositivos móveis. Dessa maneira, poderá ser contemplada variação do tempo de execução de atividades de device para device.
@@ -226,5 +235,4 @@ Os protótipos são pequenas referências do produto final, isto é, consiste em
 
 
  
-
 
