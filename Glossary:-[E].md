@@ -2,10 +2,11 @@
 
 ## Termos Iniciados Com E
 
-### EqLibra
-**E**qLibra - Sistema de Gerenciamento Financeiro
+### Elaboração (Fase)
 
-> **Descrição**: Nome da solução de software para o projeto vigente.
+> **Descrição**: A fase de elaboração será apenas para o projeto do sistema, buscando complementar o levantamento / documentação dos casos de uso, voltado para a arquitetura do sistema, revisa a modelagem do negócio para os projetos e inicia a versão do manual do usuário.
+
+> **Referência**: Um Guia do Conjunto de Conhecimentos em Gerenciamento de Projetos (PMBOK)
 
 ***
 
@@ -14,6 +15,12 @@
 > **Descrição**: É qualquer resultado ou elemento que precisa ser produzido para completar o projeto ou parte dele. Às maiores entregas chamamos de resultados ou componentes do projeto, ao segundo nível de produtos, e todos os demais são elementos.
 
 > **Referência**: Um Guia do Conjunto de Conhecimentos em Gerenciamento de Projetos (PMBOK)
+
+***
+### EqLibra
+**E**qLibra - Sistema de Gerenciamento Financeiro
+
+> **Descrição**: Nome da solução de software para o projeto vigente.
 
 ***
 
