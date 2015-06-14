@@ -69,6 +69,8 @@ Atualmente, não consta referências utilizadas no contexto deste artefato
 
 > Plano de Iteração
 
+> Procedimento
+
 ### [R](Glossary%3A-%5BR%5D)
 > RUP
 
