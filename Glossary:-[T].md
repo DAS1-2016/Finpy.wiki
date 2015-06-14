@@ -2,7 +2,6 @@
 
 ## Termos Iniciados Com **T**
 
-
 ### TIR (Taxa Interna de Retorno)
 
 > **Descrição**: A TIR é uma taxa de desconto hipotética que, quando aplicada a um fluxo de caixa, faz com que os valores das despesas, trazidos ao valor presente, seja igual aos valores dos retornos dos investimentos, também trazidos ao valor presente. A fórmula para o calculo é:
@@ -13,6 +12,14 @@
 
 > **Referência**: http://fazaconta.com/matematica-financeira-val-tir.htm
 
+***
+
+### Transição (Fase)
+
+> **Descrição**: Realização da implantação do projeto (software). Nesta fase é realizado o plano de implantação e entrega, acompanhamento e qualidade do software, manual de usuário entre outros artefatos.
+
+> **Referência**: http://fazaconta.com/matematica-financeira-val-tir.htm
+ 
 ***
 
 ### Sumário do Glossário
