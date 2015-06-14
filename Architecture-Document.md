@@ -93,7 +93,7 @@ Diagrama de Sequência - Login
 
 É possível contemplar o Diagrama de Colaboração, que exemplifica o posicionamento dos módulos da aplicação com relação às requisições por parte do usuário.
 
-Figura 5 - Diagrama de Colaboração
+Diagrama de Colaboração
 [[images/Colaboracao.png]]
 
 Contudo, mesmo havendo a aplicação dos padrões GRASP, procurou-se encontrar maneiras de otimizar as operações com os objetos, visto que o EqLibra é um sistema orientado a objetos. Assim, foram considerados alguns padrões GoF (Gang of Four).
