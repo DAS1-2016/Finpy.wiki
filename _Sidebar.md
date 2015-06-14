@@ -2,11 +2,11 @@
 
 [Business Rules](Business-Rules)
 
-[Vision Document](Vision Document)
-
 [Specification Use Cases](Specification-use-cases)
 
 [Supplementary Specifications](Supplementary-Specifications)
+
+[Vision Document](Vision Document)
 
 # Design Documents
 
@@ -26,6 +26,6 @@
 
 # Feedbacks Documents
 
-[GRASP Study Report](GRASP Study Report)
-
 [GoF Study Report](GoF Study Report)
+
+[GRASP Study Report](GRASP Study Report)
