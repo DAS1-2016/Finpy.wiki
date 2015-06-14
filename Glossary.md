@@ -82,6 +82,8 @@ Atualmente, não consta referências utilizadas no contexto deste artefato
 ### [U](Glossary%3A-%5BU%5D)
 > UnB
 
+> Usuário
+
 ### [V](Glossary%3A-%5BV%5D)
 > Valor Futuro
 
