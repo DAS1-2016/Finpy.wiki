@@ -18,7 +18,9 @@
 
 {FÓRMULA}
 
-> **Referência**:  Python Software Foundation Fonte do Python.
+Onde:
+
+> **Referência**: http://fazaconta.com/payback.htm
 
 ***
 
