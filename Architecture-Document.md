@@ -42,9 +42,9 @@ Contudo, mediante ao paradigma de organização do framework, visões foram abst
 
 A visão de caso de uso é documentada no [Documento de Caso de Uso](Specification-use-cases).
 
-## Visão Implantação
+## Visão de Implantação
 
-O **EqLibra** tratando-se de uma aplicação web contará com um servidor HTTP (web), convencionalmente obedecendo a arquitetura cliente/servidor. Neste servidor está implantada a aplicação (código-fonte) em sua versão final e, para estabelecer comunicação com as máquinas requisitantes, utiliza principalmente do protocolo TCP/IP. Além disso, o servidor ainda estabelecerá comunicação com uma base de dados Apache. Esta comunicação é firmada através da linguagem PostgreSQL, pré estabelecida pelos padrões adotados durante as fases de análise e definição de arquitetura.
+O **EqLibra**, tratando-se de uma aplicação web, contará com um servidor HTTP (web), convencionalmente obedecendo à arquitetura cliente/servidor. Neste servidor está implantada a aplicação (código-fonte) em sua versão final e, para estabelecer comunicação com as máquinas requisitantes, utiliza-se principalmente do protocolo TCP/IP. Além disso, o servidor ainda estabelecerá comunicação com uma base de dados Apache. Esta comunicação é firmada através da linguagem PostgreSQL, pré estabelecida pelos padrões adotados durante as fases de análise e definição de arquitetura.
 
 A imagem a seguir ilustra os componentes envolvidos na arquitetura.
 
@@ -54,9 +54,9 @@ A imagem a seguir ilustra os componentes envolvidos na arquitetura.
 
 A visão de dados proporciona uma visão abstrata quanto aos dados. Isto é, o sistema acaba por ocultar determinados detalhes sobre a forma de armazenamento e manutenção desses dados. 
 
-O diagrama utilizado para está visão é o MER no qual descrever os objetos (entidades) envolvidos em um domínio de negócios, com suas características (atributos) e como elas se relacionam entre si (relacionamentos). Este modelo representa a estrutura que possuirá o banco de dados da aplicação. Mas, para o contexto do **EqLibra**, algumas dificuldades são encontradas para documentar este modelo e consequentemente esta visão.
+O diagrama utilizado para está visão é o MER no qual descreve os objetos (entidades) envolvidos em um domínio de negócios, com suas características (atributos) e como elas se relacionam entre si (relacionamentos). Este modelo representa a estrutura que possuirá o banco de dados da aplicação. Mas, para o contexto do **EqLibra**, algumas dificuldades são encontradas para documentar este modelo e consequentemente esta visão.
 
-A principal dificuldade em documento esta visão está no princípio de utilização do framework do DJango, no qual possui um padrão de estruturação de banco de dados interno muito sólida, o que acaba atrapalhando sua documentação uma vez que é difícil enxergar o MER no framework. No entanto, é uma arquitetura interna bem estável e útil.
+A principal dificuldade em documentar esta visão está no princípio de utilização do framework do Django, o qual possui um padrão de estruturação de banco de dados interno muito sólida, o que acaba atrapalhando sua documentação uma vez que é difícil enxergar o MER no framework. No entanto, é uma arquitetura interna bem estável e útil.
 
 A imagem a seguir ilustra o MER, Modelo Entidade Relacionamento, obtido a partir da abstração dos diagramas de classe e domínio.
 [[http://i.imgur.com/LT70Lru.png]]
@@ -70,8 +70,6 @@ Diagrama de Pacotes
 [[images/Packages.png]]
 
 Os pacotes "Atribuidor" e "Direcionador" foram pensados a partir da aplicação do padrão GRASP da Indireção, que evita o acoplamento direto. No caso do pacote "Atribuidor", foi pensado um novo arquivo, o "displays.py", responsável pela estruturação e exibição de informações. Os demais arquivos, "forms.py", "urls.py" e "admin.py" são implementações do framework Django. Como retratado anteriormente, uma abstração foi realizada para aplicação dos padrões GRASP, bem como adequação à um MVC mais formal.
-
-## Visão de Implementação
 
 A visão de implementação prevê como os componentes do aplicativo serão distribuídos em suas respectivas camadas. Essas camadas (View, Model e Controller) foram adotadas pelo fato de trazerem uma organização estrutural dos componentes do sistema como um todo, aumentando a coesão e diminuindo o acoplamento, além de prover facilidade na divisão de atividades e manutenibilidade, pois cria padrões bem definidos de implementação.
 
