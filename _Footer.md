@@ -1,1 +1,0 @@
-![Rodapé - EqLibra Wiki](http://i.imgur.com/6EV7Jeh.png)
