@@ -1,15 +1,15 @@
 O projeto será dividido em um total de 6 Sprints, sendo 5 de duas semanas e 1 de uma semana.
 
-> **04/04 a 17/04** - [Sprint 1: Modularização de código](https://github.com/DAS1-2016/Finpy/milestones/Sprint%201)
+> **04/04/16 a 10/04/16** - Sprint 0: Configuração de ambiente e planejamento das demais sprints
 
-> **18/04 a 01/05** - [Sprint 2: Testes unitários](https://github.com/DAS1-2016/Finpy/milestones/Sprint%202)
+> **11/04/16 a 24/04/16** - Sprint 1: Refatoração das views e documentação do código
 
-> **02/05 a 15/05** - Sprint 3: Testes unitários e funcionais
+> **25/04/16 a 08/05/16** - [Sprint 2: Modularização de código](https://github.com/DAS1-2016/Finpy/milestones/Sprint%201)
 
-> **16/05 a 29/05** - Sprint 4: Evolução do Sistema com TDD
+> **09/05/16 a 22/05/16** - [Sprint 3: Testes unitários](https://github.com/DAS1-2016/Finpy/milestones/Sprint%202)
 
-> **30/05 a 12/06** - Sprint 5: Evolução do Sistema com TDD
+> **23/05/16 a 05/05/16** - Sprint 4: Testes unitários e funcionais
 
-> **13/06 a 19/06** - Sprint 6: Adequação ao PEP8
+> **06/06 a 19/06** - Sprint 5: Adequação ao PEP8 e documentação do código
 
 > **21/06** - Entrega do trabalho
