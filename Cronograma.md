@@ -10,6 +10,6 @@ O projeto será dividido em um total de 6 Sprints, sendo 5 de duas semanas e 1 d
 
 > **23/05/16 a 05/05/16** - Sprint 4: Testes unitários e funcionais
 
-> **06/06 a 19/06** - Sprint 5: Adequação ao PEP8 e documentação do código
+> **06/06 a 19/06** - Sprint 5: Adequação ao PEP8
 
 > **21/06** - Entrega do trabalho
