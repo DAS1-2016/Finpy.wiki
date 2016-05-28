@@ -8,7 +8,7 @@ O projeto será dividido em um total de 6 Sprints, sendo 5 de duas semanas e 1 d
 
 > **09/05/16 a 22/05/16** - [Sprint 3: Testes unitários e TDD](https://github.com/DAS1-2016/Finpy/milestones/Sprint%203)
 
-> **23/05/16 a 05/05/16** - Sprint 4: Testes unitários e funcionais
+> **23/05/16 a 05/05/16** - [Sprint 4: Testes unitários e funcionais](https://github.com/DAS1-2016/Finpy/milestones/Sprint%204)
 
 > **06/06 a 19/06** - Sprint 5: Adequação ao PEP8
 
